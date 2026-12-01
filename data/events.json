@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T01:03:20+00:00",
+ "generated": "2026-12-01T06:46:56+00:00",
  "series": [
   {
    "id": "hackaday-prize",
@@ -12,7 +12,7 @@
    "url": "https://hackaday.io/prize",
    "blurb_zh": "全球开源硬件『奥斯卡』，校准『解决真实问题 + 可复现』",
    "blurb_en": "The open-hardware 'Oscars' — real problems, reproducible builds.",
-   "projects": 667,
+   "projects": 643,
    "winners": 0,
    "editions": [
     {
@@ -22,7 +22,7 @@
      "year": 2026,
      "url": "https://hackaday.io/submissions/retro-computing-contest/list",
      "state": "ended",
-     "projects": 63,
+     "projects": 44,
      "winners": 0
     },
     {
@@ -42,7 +42,7 @@
      "year": 2026,
      "url": "https://hackaday.io/submissions/green-powered-challenge/list",
      "state": "ended",
-     "projects": 23,
+     "projects": 24,
      "winners": 0
     },
     {
@@ -52,7 +52,7 @@
      "year": 2025,
      "url": "https://hackaday.io/submissions/component-abuse-challenge/list",
      "state": "ended",
-     "projects": 34,
+     "projects": 33,
      "winners": 0
     },
     {
@@ -62,7 +62,7 @@
      "year": 2025,
      "url": "https://hackaday.io/submissions/one-hertz-challenge/list",
      "state": "ended",
-     "projects": 32,
+     "projects": 35,
      "winners": 0
     },
     {
@@ -72,7 +72,7 @@
      "year": 2024,
      "url": "https://hackaday.io/submissions/supercon-8-sao-contest/list",
      "state": "ended",
-     "projects": 39,
+     "projects": 38,
      "winners": 0
     },
     {
@@ -102,7 +102,7 @@
      "year": 2024,
      "url": "https://hackaday.io/submissions/2024-business-card-contest/list",
      "state": "ended",
-     "projects": 50,
+     "projects": 46,
      "winners": 0
     },
     {
@@ -112,7 +112,7 @@
      "year": 2023,
      "url": "https://hackaday.io/submissions/prize2023/list",
      "state": "ended",
-     "projects": 110,
+     "projects": 105,
      "winners": 0
     },
     {
@@ -132,7 +132,7 @@
      "year": 2022,
      "url": "https://hackaday.io/submissions/prize2022/list",
      "state": "ended",
-     "projects": 97,
+     "projects": 102,
      "winners": 0
     },
     {
@@ -142,7 +142,7 @@
      "year": 2021,
      "url": "https://hackaday.io/submissions/prize2021/list",
      "state": "ended",
-     "projects": 111,
+     "projects": 108,
      "winners": 0
     }
    ]
@@ -1831,7 +1831,7 @@
      "url": "https://pennapps-xxv.devpost.com/",
      "gallery_url": "https://pennapps-xxv.devpost.com/project-gallery",
      "dates": "Sep 20 - 22, 2024",
-     "registrations": 362,
+     "registrations": 357,
      "state": "ended",
      "winners_announced": true,
      "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/003/000/040/datas/medium_square.png",
@@ -3543,7 +3543,7 @@
      "url": "https://hackharvard-2024.devpost.com/",
      "gallery_url": "https://hackharvard-2024.devpost.com/project-gallery",
      "dates": "Oct 11 - 13, 2024",
-     "registrations": 512,
+     "registrations": 507,
      "state": "ended",
      "winners_announced": true,
      "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/003/010/436/datas/medium_square.png",
