@@ -8,8 +8,8 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 [![Works](https://img.shields.io/badge/作品-4489-38BDF8?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
 [![Winners](https://img.shields.io/badge/获奖作品-1273-F59E0B?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
 [![Events](https://img.shields.io/badge/赛事系列-37%20·%20277%20届-10B981?style=flat-square)](#-赛事覆盖)
-[![New](https://img.shields.io/badge/本周新增-718-EC4899?style=flat-square)](#-本周新增)
-[![Updated](https://img.shields.io/badge/自动更新-2026--11--30-6366F1?style=flat-square)](.github/workflows/update.yml)
+[![New](https://img.shields.io/badge/本周新增-565-EC4899?style=flat-square)](#-本周新增)
+[![Updated](https://img.shields.io/badge/自动更新-2026--12--01-6366F1?style=flat-square)](.github/workflows/update.yml)
 
 ### 👉 [打开可视化作品库](https://hardware-hackathon-works.vercel.app/) · [RSS 订阅](https://hardware-hackathon-works.vercel.app/feed.xml) · [JSON 数据](data/projects.json)
 
@@ -42,12 +42,12 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 | 维度 | 分布 Top |
 | :-- | :-- |
-| **场景** Domain | 🩺健康医疗 572 · 🎮游戏娱乐 530 · 🌱环境可持续 526 · 🏠家居生活 436 · 🎓教育学习 394 · 🚲出行交通 353 |
-| **形态** Form factor | 📟桌面小装置 882 · ⌚可穿戴 411 · 🪑智能物件/家具 282 · ⚙️制造机器/机构 276 · 🥽XR/空间计算 223 · 🤖移动机器人 186 |
-| **交互** Interaction | 📡环境感知/自主 1080 · 👋视觉/手势 794 · 💡光与显示 681 · 🗣️语音对话 411 · 🎛️实体操控 234 · 🧠生理信号 161 |
-| **平台** Platform | ♾️Arduino 1924 · 🍓Raspberry Pi 782 · 📶ESP32/ESP8266 566 · 🔧其他 MCU 113 · 🟩NVIDIA Jetson 68 · 🛰️ROS 64 |
+| **场景** Domain | 🩺健康医疗 572 · 🎮游戏娱乐 526 · 🌱环境可持续 523 · 🏠家居生活 436 · 🎓教育学习 393 · 🚲出行交通 351 |
+| **形态** Form factor | 📟桌面小装置 882 · ⌚可穿戴 413 · 🪑智能物件/家具 279 · ⚙️制造机器/机构 275 · 🥽XR/空间计算 222 · 🤖移动机器人 187 |
+| **交互** Interaction | 📡环境感知/自主 1078 · 👋视觉/手势 794 · 💡光与显示 683 · 🗣️语音对话 411 · 🎛️实体操控 232 · 🧠生理信号 162 |
+| **平台** Platform | ♾️Arduino 1927 · 🍓Raspberry Pi 782 · 📶ESP32/ESP8266 566 · 🔧其他 MCU 113 · 🟩NVIDIA Jetson 68 · 🛰️ROS 64 |
 | **智能** AI capability | 👁️计算机视觉 653 · ✨大模型/生成式 529 · 📈机器学习 428 · 🎙️语音 AI 214 · 🦿机器人学习 53 · 🔋端侧 ML 35 |
-| **工艺** Fabrication | 🧱3D 打印 463 · 📐CAD 建模 395 · 🔦激光切割 234 · 🧵织物/手工 59 · 🟢PCB 设计 36 |
+| **工艺** Fabrication | 🧱3D 打印 464 · 📐CAD 建模 395 · 🔦激光切割 233 · 🧵织物/手工 59 · 🟢PCB 设计 36 |
 
 ### 「有意思指数」怎么算？（0–100）
 
@@ -88,7 +88,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>♿ 无障碍辅助 · Accessibility</b> — 332 件</summary>
+<details><summary><b>♿ 无障碍辅助 · Accessibility</b> — 330 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -100,7 +100,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🌱 环境可持续 · Sustainability</b> — 526 件</summary>
+<details><summary><b>🌱 环境可持续 · Sustainability</b> — 523 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -136,7 +136,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>⏱️ 效率与自律 · Productivity & Habits</b> — 230 件</summary>
+<details><summary><b>⏱️ 效率与自律 · Productivity & Habits</b> — 231 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -148,7 +148,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎓 教育学习 · Education</b> — 394 件</summary>
+<details><summary><b>🎓 教育学习 · Education</b> — 393 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -160,7 +160,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🛡️ 安全应急 · Safety & Security</b> — 286 件</summary>
+<details><summary><b>🛡️ 安全应急 · Safety & Security</b> — 285 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -172,7 +172,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🚲 出行交通 · Mobility & Transport</b> — 353 件</summary>
+<details><summary><b>🚲 出行交通 · Mobility & Transport</b> — 351 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -184,7 +184,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎨 艺术音乐 · Art & Music</b> — 303 件</summary>
+<details><summary><b>🎨 艺术音乐 · Art & Music</b> — 305 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -196,7 +196,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎮 游戏娱乐 · Games & Fun</b> — 530 件</summary>
+<details><summary><b>🎮 游戏娱乐 · Games & Fun</b> — 526 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -208,7 +208,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>💞 社交情感 · Social & Emotional</b> — 307 件</summary>
+<details><summary><b>💞 社交情感 · Social & Emotional</b> — 308 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -220,7 +220,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🛠️ 工具与制造 · Tools & Industry</b> — 318 件</summary>
+<details><summary><b>🛠️ 工具与制造 · Tools & Industry</b> — 321 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -282,21 +282,21 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 ## 🆕 本周新增
 
-- [Braille Printer](https://devpost.com/software/braille-printer) — A quick, affordable method to print braille. · Hack Western 3
-- [Speakeasy](https://devpost.com/software/speakeasy-5wl7z2) — Practice your speech in front of an audience and receive real time fe… · Reality Virtually Hackathon 2017 
-- [OrchestrAI](https://devpost.com/software/orchestrai) — An improvisational AI that unleashes the creative power of an entire… · MHacks 8
-- [Blink!](https://devpost.com/software/blink-9o2iln) — Easy, affordable, accurate communication for locked-in patients. · PennApps XVI
-- [lit](https://devpost.com/software/flick-8hsqc1) — with a flicka da wrist · HackPrinceton Spring 2016
-- [Gun Loc](https://devpost.com/software/gun-loc) — An IoT solution to complete home gun control that gives firearm-owner… ·  HackIllinois 2016
-- [Moonlens](https://devpost.com/software/moonlens) — An affordable VR platform for sharing personal experiences using spec… · TreeHacks 2017
-- [Sorty McSortface](https://devpost.com/software/sorty-mcsortface) — Automatic self-sorting recycling and trash bin powered by AI · PennApps XVI
-- [SpotMe](https://devpost.com/software/spotme-mix5b1) — Tracks muscle movements to identify poor lifting form and present met… · Cal Hacks 4.0
-- [Lact-o-Log](https://devpost.com/software/lact-o-log) — Breast-milk tracker and management system · PennApps XIII
-- [Relief Mesh](https://devpost.com/software/relief-mesh-zhp5yu) — Decentralized mesh network for disaster relief with chat, GPS, and cu… · HackHarvard 2018
 - [Whack-A-Fly](https://devpost.com/software/whack-a-fly) — Hunt a fly with a motion-sensing swatter through a LiDAR scan of your… · Hack Western 13
-- [parkBAND](https://devpost.com/software/parkband) — Helping track the progression of Parkinson's to ensure efficient and… · Cal Hacks 4.0
 - [BrightEye](https://devpost.com/software/brighteye) — Powered by QNX RTOS, this 30-second space arcade captures sub-200ms e… · Hack Western 13
-- [Chain Gun](https://devpost.com/software/chain-gun) — Chain Gun puts the location and time of every shot fired by a gun ont… · Hack Western 4
+- [FortIRL](https://devpost.com/software/fortirl) — The greatest game of all time is coming to life · Hack Western 13
+- [BlindBox](https://devpost.com/software/blindbox) — A hat that reads a punch as it starts and buzzes a blindfolded boxer… · Hack Western 13
+- [Obedient Clanker](https://devpost.com/software/useful-obedient-clanker) — A drone that does whatever you say. Except the dumb stuff. It has sta… · Hack Western 13
+- [Grabbit](https://devpost.com/software/grabbit-r5lucy) — Grabbit is a real-time robot arm on QNX. Point at something fragile:… · Hack Western 13
+- [Medusa](https://devpost.com/software/medusa-mdaqui) — Medusa catches the person reading over your shoulder: it hides your s… · Hack Western 13
+- [5 - DEADBEEF](https://devpost.com/software/passbridge) — PassBridge. Hardware password manager with an E-Ink display and a des… · Hackathon 2026
+- [Reup](https://devpost.com/software/reup-w583kr) — Your inventory management system sucks · Hack Western 13
+- [FinPet](https://devpost.com/software/acorntap) — Most students and young adults abandon budgeting apps within a week b… · Hack Western 13
+- [Ratatouille](https://devpost.com/software/ratatouille-u86zig) — Learn how to cook with your own wearable Remi · Hack Western 13
+- [HOUND](https://devpost.com/software/hound-hbuxap) — A Wi-Fi neural network that finds people trapped behind rubble, and t… · Arbiter Hacks V1
+- [Spidey Safety Hat](https://devpost.com/software/super-safety-hat) — A smarter hard hat for safer construction sites! · Hack Western 13
+- [BAC to the future](https://devpost.com/software/bac-to-the-future) — A four-player driving game where the driver  is only as sober as the… · CamHack 2026
+- [SmartBuoy (Team: SyntaxError)](https://devpost.com/software/syntaxerror-v7iukz) — SmartBuoy autonomously collects floating trash from rivers and lakes,… · WHAT THE HACK 2026
 
 ---
 
@@ -325,4 +325,4 @@ flowchart LR
 | 改进分类 | 编辑 [`config/taxonomy.toml`](config/taxonomy.toml) 后 `--reclassify` 看效果 |
 | 让 AI Agent 接力维护 | 把 [`AGENTS.md`](AGENTS.md) 发给它 |
 
-<div align="center"><sub>本页面由 <code>pipeline/render.py</code> 自动生成 · 最后更新 2026-11-30 · 作品版权归各自作者所有，本仓库仅做索引</sub></div>
+<div align="center"><sub>本页面由 <code>pipeline/render.py</code> 自动生成 · 最后更新 2026-12-01 · 作品版权归各自作者所有，本仓库仅做索引</sub></div>
