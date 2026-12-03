@@ -2,8 +2,22 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Hardware Hackathon Works · 硬件黑客松作品雷达</title>
 <link href="https://hardware-hackathon-works.vercel.app/"/>
-<updated>2026-12-03T01:00:05+00:00</updated>
+<updated>2026-12-03T06:47:34+00:00</updated>
 <id>https://hardware-hackathon-works.vercel.app/</id>
+<entry>
+<title>3D-printable double helical gear pump *watertight* · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/182068-3d-printable-double-helical-gear-pump-watertight"/>
+<id>hackaday:182068</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Fully 3D-printable hydraulics for all your robotics projects</summary>
+</entry>
+<entry>
+<title>DIY Arduino 1D Pong game with WS2812 Led strip · Tiny Games Challenge</title>
+<link href="https://hackaday.io/project/177028-diy-arduino-1d-pong-game-with-ws2812-led-strip"/>
+<id>hackaday:177028</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>1-dimensional version of the classic game ‘Pong’ made with NeoPixel LED strip.</summary>
+</entry>
 <entry>
 <title>eON INDOOR AIR QUALITY SENSOR · Hackaday Prize 2021</title>
 <link href="https://hackaday.io/project/180248-eon-indoor-air-quality-sensor"/>
@@ -19,6 +33,20 @@
 <summary>Miniature, modular pneumatics toolkit for control &amp; sensing of Soft Robots and Programmable Materials, developed at MIT Media Lab</summary>
 </entry>
 <entry>
+<title>SOL75 - a 3D customizer · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180741-sol75-a-3d-customizer"/>
+<id>hackaday:180741</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Reliable hardware designed by robots</summary>
+</entry>
+<entry>
+<title>breadWare · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180394-breadware"/>
+<id>hackaday:180394</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A jumperless breadboard</summary>
+</entry>
+<entry>
 <title>Business Card Bluetooth Speaker · Business Card Contest 2024</title>
 <link href="https://hackaday.io/project/196562-business-card-bluetooth-speaker"/>
 <id>hackaday:196562</id>
@@ -26,11 +54,40 @@
 <summary>ESP32 controlled business card that connects to your phone or laptop and plays sound on a built in speaker.</summary>
 </entry>
 <entry>
+<title>Green BMS · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181453-green-bms"/>
+<id>hackaday:181453</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Open source Bluetooth Smart Battery Management System</summary>
+</entry>
+<entry>
 <title>Morse Quest: An Arduino Nano-Based Text Adventure · Tiny Games Challenge</title>
 <link href="https://hackaday.io/project/197470-morse-quest-an-arduino-nano-based-text-adventure"/>
 <id>hackaday:197470</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>Engage in a minimalized text adventure game using Morse code via an LED and button on an Arduino Nano.</summary>
+</entry>
+<entry>
+<title>Non-contact touch panel · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192360-non-contact-touch-panel"/>
+<id>hackaday:192360</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Clean machine operation with non-contact touch panel.
+This sensor is a science fiction prototyping designed by imagining the future.</summary>
+</entry>
+<entry>
+<title>Quad-ROS-bot · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/178361-quad-ros-bot"/>
+<id>hackaday:178361</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Development platform for agricultural robots</summary>
+</entry>
+<entry>
+<title>SOL: Long-term solar intensity sensing · Green Powered Challenge</title>
+<link href="https://hackaday.io/project/158984-sol-long-term-solar-intensity-sensing"/>
+<id>hackaday:158984</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>SOL is a project to develop a solar powered, connected solar intensity sensor (also known as a pyranometer)</summary>
 </entry>
 <entry>
 <title>T1Duino · Tiny Games Challenge</title>
@@ -47,11 +104,25 @@
 <summary>I turned my 2-ton industrial robot into something it was never meant to be: a 3D-printer.</summary>
 </entry>
 <entry>
+<title>Universal CNC controller · Business Card Contest 2024</title>
+<link href="https://hackaday.io/project/196507-universal-cnc-controller"/>
+<id>hackaday:196507</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Neuron-1 is a universal CNC controller with a plug-and-play system that ensures secure and fast connections.</summary>
+</entry>
+<entry>
 <title>3D-printable strain wave gearbox - harmonic drive · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/187309-3d-printable-strain-wave-gearbox-harmonic-drive"/>
 <id>hackaday:187309</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>3D-printed strain wave gearbox strong enough to pull a car forwards.</summary>
+</entry>
+<entry>
+<title>8-100V to 5V-1A DC to DC Buck Converter using MP94 · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192596-8-100v-to-5v-1a-dc-to-dc-buck-converter-using-mp94"/>
+<id>hackaday:192596</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>8-100V to 5V-1A DC to DC Buck Converter using MP9486</summary>
 </entry>
 <entry>
 <title>A Very Annoying Business Card · Business Card Contest 2024</title>
@@ -61,11 +132,25 @@
 <summary>Solar powered business card designed to attract attention on a regular basis.</summary>
 </entry>
 <entry>
+<title>AI Coding Assistant for Microsoft QBasic · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/203972-ai-coding-assistant-for-microsoft-qbasic"/>
+<id>hackaday:203972</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Vibe coding has come to the Microsoft QBasic v1.1 IDE from 1991 with integrated LLM code completions and code generation.</summary>
+</entry>
+<entry>
 <title>APC Semi-Patchable SynthCard · Business Card Contest 2024</title>
 <link href="https://hackaday.io/project/196231-apc-semi-patchable-synthcard"/>
 <id>hackaday:196231</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>Classic Atari Punk Console with a 556 Core and 555 timer L.F.O in a portable Format for all your Buzzing Needs</summary>
+</entry>
+<entry>
+<title>ArmaLamp - Armageddon resistant night lamp · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/185116-armalamp-armageddon-resistant-night-lamp"/>
+<id>hackaday:185116</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Plastic covered photo cells + Supercapacitor with unlimited life</summary>
 </entry>
 <entry>
 <title>Blockchain Camera · Hackaday Prize 2023</title>
@@ -76,6 +161,63 @@
 This camera aims to prove with blockchain that a photo was taken with a camera.</summary>
 </entry>
 <entry>
+<title>Canta-Cart · Business Card Contest 2024</title>
+<link href="https://hackaday.io/project/196643-canta-cart"/>
+<id>hackaday:196643</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Low-cost card-sized musical instrument with touch keys</summary>
+</entry>
+<entry>
+<title>DC-DC Solar EV Charger · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/187634-dc-dc-solar-ev-charger"/>
+<id>hackaday:187634</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>The key component to transform the solar car from a backyard science experiment to cost effective practical transportation.</summary>
+</entry>
+<entry>
+<title>Deadbug Business Card · Business Card Contest 2024</title>
+<link href="https://hackaday.io/project/196782-deadbug-business-card"/>
+<id>hackaday:196782</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>The thinnest functional business card in this contest.
+&quot;Just make a QR code out of LEDs it&#x27;ll only take a couple of hours.&quot;</summary>
+</entry>
+<entry>
+<title>Digital Hacks for the Centennial Camera · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/186024-digital-hacks-for-the-centennial-camera"/>
+<id>hackaday:186024</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Let&#x27;s digitize a camera manufactured a hundred years ago and look at the present day through the eyes of a hundred years ago.</summary>
+</entry>
+<entry>
+<title>DIY Power for all - OwnTech · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/187559-diy-power-for-all-owntech"/>
+<id>hackaday:187559</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A fully open-source digital power electronics technology framework for fast prototyping switch-mode power supplies</summary>
+</entry>
+<entry>
+<title>EMES - Epic Minimalist Entertainment System · Tiny Games Challenge</title>
+<link href="https://hackaday.io/project/197826-emes-epic-minimalist-entertainment-system"/>
+<id>hackaday:197826</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A very minimalist handheld console powered by ATTiny10 MCU</summary>
+</entry>
+<entry>
+<title>Foxie CardClock 2.0 · Business Card Contest 2024</title>
+<link href="https://hackaday.io/project/195661-foxie-cardclock-20"/>
+<id>hackaday:195661</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A delightfully pixelated, programmable WiFi analog+digital clock... the size of a credit card</summary>
+</entry>
+<entry>
+<title>Long Range Machine Control System · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/184672-long-range-machine-control-system"/>
+<id>hackaday:184672</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>LoRa + ROS Full Duplex Peer to Peer Data Transceiver Array with Onboard High Precision Satellite Positioning</summary>
+</entry>
+<entry>
 <title>LTE Business card · Business Card Contest 2024</title>
 <link href="https://hackaday.io/project/196111-lte-business-card"/>
 <id>hackaday:196111</id>
@@ -83,11 +225,25 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>The idea is - a business card which is pre-programmed and will call to the business owner and you can talk from business card itself.</summary>
 </entry>
 <entry>
-<title>Persistence-of-Vision Business Creds · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196417-persistence-of-vision-business-creds"/>
-<id>hackaday:196417</id>
+<title>MicroSynth: Part Biz Card, Part Synth, All Analog · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181914-microsynth-part-biz-card-part-synth-all-analog"/>
+<id>hackaday:181914</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<summary>This business card utilizes Persistence of Vision to show my name and credentials</summary>
+<summary>A Tiny, Low Cost, Super Simple Synth for Fun and Learning</summary>
+</entry>
+<entry>
+<title>Mini weather station Efekta with e-paper display · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/177911-mini-weather-station-efekta-with-e-paper-display"/>
+<id>hackaday:177911</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Wireless device for measuring temperature, humidity and pressure with a e-paper display, with a weather forecast, batteries -operated</summary>
+</entry>
+<entry>
+<title>One-day project: Wibraboy · Tiny Games Challenge</title>
+<link href="https://hackaday.io/project/197391-one-day-project-wibraboy"/>
+<id>hackaday:197391</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>€2,50 &quot;brick game&quot; found at Wibra turned into an Arduboy clone in just one day.</summary>
 </entry>
 <entry>
 <title>Pixel Display · Hackaday Prize 2021</title>
@@ -95,6 +251,20 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <id>hackaday:18298</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>Beautifully framed retro style pixel display made up of 512 LEDs arranged in individual pixel square cells</summary>
+</entry>
+<entry>
+<title>Project Boondock Echo · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/186791-project-boondock-echo"/>
+<id>hackaday:186791</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Remote Radio Message Recording, Queueing, and Transmission (for Normal and Emergency Communications)</summary>
+</entry>
+<entry>
+<title>Restoring HP’s atomic clock that sync&#x27;ed the world · One Hertz Challenge</title>
+<link href="https://hackaday.io/project/203540-restoring-hps-atomic-clock-that-synced-the-world"/>
+<id>hackaday:203540</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>We restore an HP 115BR divider and clock. Its atomic-driven 1 second tick famously sync&#x27;ed the world&#x27;s second in 1964.</summary>
 </entry>
 <entry>
 <title>SoulCage - the Digital Trapped Soul Pendant · Component Abuse Challenge</title>
@@ -109,6 +279,13 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <id>hackaday:186823</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>Manufacture of photographic materials using home-made sputtering equipment.</summary>
+</entry>
+<entry>
+<title>Tiny OLED · Tiny Games Challenge</title>
+<link href="https://hackaday.io/project/197886-tiny-oled"/>
+<id>hackaday:197886</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Tiny handheld with OLED and XIAO.</summary>
 </entry>
 <entry>
 <title>TORLO · One Hertz Challenge</title>
@@ -132,25 +309,11 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>Automates a resistive water heater (aka geyser) to store excess solar power as hot water.</summary>
 </entry>
 <entry>
-<title>Weather Card · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196472-weather-card"/>
-<id>hackaday:196472</id>
+<title>CircuitScout · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192272-circuitscout"/>
+<id>hackaday:192272</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<summary>A solar weather display close to the size of a card!</summary>
-</entry>
-<entry>
-<title>WinDIY_2 - Horizontal Axis Wind Turbine · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/184849-windiy2-horizontal-axis-wind-turbine"/>
-<id>hackaday:184849</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Another mostly 3D printed windturbine</summary>
-</entry>
-<entry>
-<title>DIY Arduino 1D Pong game with WS2812 Led strip · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/177028-diy-arduino-1d-pong-game-with-ws2812-led-strip"/>
-<id>hackaday:177028</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>1-dimensional version of the classic game ‘Pong’ made with NeoPixel LED strip.</summary>
+<summary>A DIY Probe Testing system that helps with automatic PCB in-circuit debugging.</summary>
 </entry>
 <entry>
 <title>ESPager · Retrocomputing Contest</title>
@@ -160,11 +323,103 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>Bringing pagers back to life using an ESP32 C3 and the Pager&#x27;s Original Hardware, then sending pages through a web interface or using a pbx.</summary>
 </entry>
 <entry>
+<title>EtherCAT servodrive · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181058-ethercat-servodrive"/>
+<id>hackaday:181058</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Free CoE (CAN over EtherCAT) CiA402 servodrive on STM32. For open motor controllers like ODrive, STMBL, or your next thing.</summary>
+</entry>
+<entry>
+<title>Ethersweep · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/187187-ethersweep"/>
+<id>hackaday:187187</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>An Open Source Ethernet controllable stepper motor. Easy interfacing with JSON and UDP from any device on the network in any language.</summary>
+</entry>
+<entry>
+<title>Home Assistant Solar Tracker · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/184360-home-assistant-solar-tracker"/>
+<id>hackaday:184360</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Solar Tracker based on ESP32 with low cost actuators integrated on Home Assistant</summary>
+</entry>
+<entry>
+<title>Lu.i – educational neuron PCB · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190754-lui-educational-neuron-pcb"/>
+<id>hackaday:190754</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Lu.i is an electronic neuron circuit mimicking and illustrating the basic dynamics of real, biological neurons.</summary>
+</entry>
+<entry>
+<title>Minamil: a minimal CNC mill - HaDPrize 2021 · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181173-minamil-a-minimal-cnc-mill-hadprize-2021"/>
+<id>hackaday:181173</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Minamil: a minimal 3-axis CNC mill that works. Build from laser-cut hardboard with a screwdriver (mostly). Mill fine-pitch PCBs.</summary>
+</entry>
+<entry>
+<title>Project Bird Fish - Free Flight Robotics · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/176736-project-bird-fish-free-flight-robotics"/>
+<id>hackaday:176736</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Considerate conservation and climate science is on the horizon. These robots are developed to work in multi-species flocks for GOOD!</summary>
+</entry>
+<entry>
+<title>UChaser - Ultrasonic Following Control System · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190427-uchaser-ultrasonic-following-control-system"/>
+<id>hackaday:190427</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>An embeddable control system for creating robotic projects that follow a target.</summary>
+</entry>
+<entry>
+<title>Wifi Module For 3D Printer(ESP32) · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/187773-wifi-module-for-3d-printeresp32"/>
+<id>hackaday:187773</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>This module is based on esp32, uses arduino for programming, and the firmware is open source.
+It realizes the core functions of wifi transfe</summary>
+</entry>
+<entry>
+<title>3D printing in wood · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/185329-3d-printing-in-wood"/>
+<id>hackaday:185329</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Using wood waste to create 3D prints</summary>
+</entry>
+<entry>
+<title>Animabot - Advanced Hexapod Robot · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/168312-animabot-advanced-hexapod-robot"/>
+<id>hackaday:168312</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Animabot is a 3D printed hexapod robot created to be a daily life companion to interact with people and its environment.</summary>
+</entry>
+<entry>
+<title>Animated Ferrofluid Display Using Electromagnets · One Hertz Challenge</title>
+<link href="https://hackaday.io/project/203707-animated-ferrofluid-display-using-electromagnets"/>
+<id>hackaday:203707</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Flat Panel Ferrofluid Display updating at 1Hz inspired by Applied Procrastination&#x27;s original ferrofluid display</summary>
+</entry>
+<entry>
 <title>Arduino Space Invaders Game on 8x8 Homemade Matrix · Tiny Games Challenge</title>
 <link href="https://hackaday.io/project/178988-arduino-space-invaders-game-on-8x8-homemade-matrix"/>
 <id>hackaday:178988</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>Space Invaders is a 1978 arcade game created by Tomohiro Nishikado.</summary>
+</entry>
+<entry>
+<title>Assistive Robotic Manipulator and 6-DoF Controller · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181205-assistive-robotic-manipulator-and-6-dof-controller"/>
+<id>hackaday:181205</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A low-cost, 3D printable assistive robotic arm prototype.</summary>
+</entry>
+<entry>
+<title>Autonomous tracked robotic platform UGV · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181500-autonomous-tracked-robotic-platform-ugv"/>
+<id>hackaday:181500</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>One of my most advanced projects to date. A tracked robotic development platform that [hopefully] raises the bar for hobby robotics.</summary>
 </entry>
 <entry>
 <title>Autonomous UV Robot with SLAM · Hackaday Prize 2021</title>
@@ -174,6 +429,13 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>The affordable autonomous robot provides localization and mapping facilities and safely navigates the robot through the environment.</summary>
 </entry>
 <entry>
+<title>Badminton ACE Shuttle Launcher · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190336-badminton-ace-shuttle-launcher"/>
+<id>hackaday:190336</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A badminton shuttlecock launching robot.</summary>
+</entry>
+<entry>
 <title>Brushless Motor and Driver Business Card Kit · Business Card Contest 2024</title>
 <link href="https://hackaday.io/project/196576-brushless-motor-and-driver-business-card-kit"/>
 <id>hackaday:196576</id>
@@ -181,11 +443,18 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>Learn how to build your own brushless motor and control it with a Brushless Biz Card!</summary>
 </entry>
 <entry>
-<title>CM6 - Compliant 3D printed robotic arm · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180588-cm6-compliant-3d-printed-robotic-arm"/>
-<id>hackaday:180588</id>
+<title>CE-140F Emulator: SD Storage for Sharp Pocket PCs · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/186435-ce-140f-emulator-sd-storage-for-sharp-pocket-pcs"/>
+<id>hackaday:186435</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<summary>Cheap, Open-source, safe, and compliant 6 - Axis 3d printed robotic arm based on Quasi direct drive BLDC drives.</summary>
+<summary>Disk storage for the 1980s Sharp Pocket Computer family, using an SD card and an STM32 Nucleo board</summary>
+</entry>
+<entry>
+<title>DESERT EYE: Military Surveillance Robot · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181648-desert-eye-military-surveillance-robot"/>
+<id>hackaday:181648</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A tactical robot that can traverse the desert environment, video enemy locations and stream the feed back to soldiers on the ground in V.R.</summary>
 </entry>
 <entry>
 <title>DIY Arduino 2d motion racing  simulator · Tiny Games Challenge</title>
@@ -195,11 +464,53 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>Fun model Car Racing similator</summary>
 </entry>
 <entry>
+<title>DIY Spin Coater · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192036-diy-spin-coater"/>
+<id>hackaday:192036</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A spin coater is used to spread a thin layer of liquid on a flat surface to a very precise thickness, like photoresist on a PCB.</summary>
+</entry>
+<entry>
+<title>DIY SW , MW , Retro look Radio with ESP32/Si5351 · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/171475-diy-sw-mw-retro-look-radio-with-esp32si5351"/>
+<id>hackaday:171475</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>This radio receiver is capable of receiving all MW and SW bandwidth, and can also operate as an SDR receiver, so with the help of PC and app</summary>
+</entry>
+<entry>
+<title>DS-Pi | RP2040 Audio DSP Board · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/184811-ds-pi-rp2040-audio-dsp-board"/>
+<id>hackaday:184811</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>An audio DSP platform based on the Raspberry Pi RP2040</summary>
+</entry>
+<entry>
 <title>Environmental Toolkit for an Ecological Area · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/186547-environmental-toolkit-for-an-ecological-area"/>
 <id>hackaday:186547</id>
 <updated>2026-12-03T00:00:00Z</updated>
 <summary>LoRaWAN IoT system with the Arduino MKR WAN 1300, that help my community to monitor the air quality and water of our ecological area</summary>
+</entry>
+<entry>
+<title>Eye-to-Speech Module · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180893-eye-to-speech-module"/>
+<id>hackaday:180893</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>We want to help people who are unable to communicate verbally and cannot use sign language by providing a wearable “eye-to-speech&quot; solution.</summary>
+</entry>
+<entry>
+<title>Generative kAiboard · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192514-generative-kaiboard"/>
+<id>hackaday:192514</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Beyond Typing: An Adaptive Hardware Prompter for the Age of Generative-AI. Internet-connected. Built-in ChatGPT.</summary>
+</entry>
+<entry>
+<title>Infrared Mirror · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180101-infrared-mirror"/>
+<id>hackaday:180101</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>Who has the prettiest thermal radiation of them all?</summary>
 </entry>
 <entry>
 <title>MetaSense · Hackaday Prize 2021</title>
@@ -223,6 +534,13 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>Mini π is the first cost effective open-source bipedal robot for research and education</summary>
 </entry>
 <entry>
+<title>Neotron Pico · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180407-neotron-pico"/>
+<id>hackaday:180407</id>
+<updated>2026-12-03T00:00:00Z</updated>
+<summary>A microATX motherboard that uses a Raspberry Pi Pico as the CPU. SuperVGA output, stereo audio, a BIOS written in Rust and not much RAM!</summary>
+</entry>
+<entry>
 <title>nfc business card · Business Card Contest 2024</title>
 <link href="https://hackaday.io/project/196072-nfc-business-card"/>
 <id>hackaday:196072</id>
@@ -237,335 +555,17 @@ This camera aims to prove with blockchain that a photo was taken with a camera.<
 <summary>No-Si clock, with digital readout 0:00-11:59 TOTALLY WITHOUT SILICON.  No microcontrollers, no chips, no transistors. Valves/tubes!</summary>
 </entry>
 <entry>
-<title>Non-contact touch panel · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/192360-non-contact-touch-panel"/>
-<id>hackaday:192360</id>
+<title>One Handed Manual Solder Feeder · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/185813-one-handed-manual-solder-feeder"/>
+<id>hackaday:185813</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<summary>Clean machine operation with non-contact touch panel.
-This sensor is a science fiction prototyping designed by imagining the future.</summary>
+<summary>A contraption to help feed solder efficiently single handed.</summary>
 </entry>
 <entry>
-<title>Space Invaders on the Arduino · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/183483-space-invaders-on-the-arduino"/>
-<id>hackaday:183483</id>
+<title>PnPAssist · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/179878-pnpassist"/>
+<id>hackaday:179878</id>
 <updated>2026-12-03T00:00:00Z</updated>
-<summary>Possibly the smallest playable Space Invaders model in the world.</summary>
-</entry>
-<entry>
-<title>The Airman Rocket · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/185204-the-airman-rocket"/>
-<id>hackaday:185204</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>fin controlled rocket using PID implemented on a teensy 4.1. completely 3d printed airframe, open source educational kit</summary>
-</entry>
-<entry>
-<title>Vectron VGA Plus v2 · Retrocomputing Contest</title>
-<link href="https://hackaday.io/project/185085-vectron-vga-plus-v2"/>
-<id>hackaday:185085</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Vectron VGA Plus v2 generates a 640x480@60Hz VGA signal and has an interface that works with retro computers or Arduino.</summary>
-</entry>
-<entry>
-<title>ArmaLamp - Armageddon resistant night lamp · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/185116-armalamp-armageddon-resistant-night-lamp"/>
-<id>hackaday:185116</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Plastic covered photo cells + Supercapacitor with unlimited life</summary>
-</entry>
-<entry>
-<title>ATTINY Tetromino · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197839-attiny-tetromino"/>
-<id>hackaday:197839</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>An open-source super-tiny Tetris clone based on an attiny85</summary>
-</entry>
-<entry>
-<title>Business Card + Clock + ATtiny3227 Dev Board · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196294-business-card-clock-attiny3227-dev-board"/>
-<id>hackaday:196294</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A business card with a charlieplexed realtime clock and an ATtiny3227 development board.</summary>
-</entry>
-<entry>
-<title>Canta-Cart · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196643-canta-cart"/>
-<id>hackaday:196643</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Low-cost card-sized musical instrument with touch keys</summary>
-</entry>
-<entry>
-<title>CardTuber · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196639-cardtuber"/>
-<id>hackaday:196639</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Animated Avatar On a Business Card</summary>
-</entry>
-<entry>
-<title>Cardware synthesizer · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196281-cardware-synthesizer"/>
-<id>hackaday:196281</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>stm8 one octave synth with</summary>
-</entry>
-<entry>
-<title>CH32V003 Business Card · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196560-ch32v003-business-card"/>
-<id>hackaday:196560</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A colorful, interactive business card with an SMD parts cost of $1!</summary>
-</entry>
-<entry>
-<title>Credit Card-sized Reaction Time game · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197030-credit-card-sized-reaction-time-game"/>
-<id>hackaday:197030</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>To improve response time, eye and hand coordination, I created a small gaming device.</summary>
-</entry>
-<entry>
-<title>Deadbug Business Card · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196782-deadbug-business-card"/>
-<id>hackaday:196782</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>The thinnest functional business card in this contest.
-&quot;Just make a QR code out of LEDs it&#x27;ll only take a couple of hours.&quot;</summary>
-</entry>
-<entry>
-<title>Digital Hacks for the Centennial Camera · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/186024-digital-hacks-for-the-centennial-camera"/>
-<id>hackaday:186024</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Let&#x27;s digitize a camera manufactured a hundred years ago and look at the present day through the eyes of a hundred years ago.</summary>
-</entry>
-<entry>
-<title>Electronic CV · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/184273-electronic-cv"/>
-<id>hackaday:184273</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Yet another overly engineered business card, that probably I would never give a way, because it is too expensive.</summary>
-</entry>
-<entry>
-<title>EMES - Epic Minimalist Entertainment System · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197826-emes-epic-minimalist-entertainment-system"/>
-<id>hackaday:197826</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A very minimalist handheld console powered by ATTiny10 MCU</summary>
-</entry>
-<entry>
-<title>Game Card · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/178686-game-card"/>
-<id>hackaday:178686</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A $15 game console the size of a business card that plays multiple games via cartridges.</summary>
-</entry>
-<entry>
-<title>Glass Tube Solar Thermionic Converters · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/184951-glass-tube-solar-thermionic-converters"/>
-<id>hackaday:184951</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Thermionic energy conversion isn&#x27;t very efficient (it&#x27;s also nothing new) but they *are* photovoltaic devices you can build with a torch</summary>
-</entry>
-<entry>
-<title>Hexa U.T.C · One Hertz Challenge</title>
-<link href="https://hackaday.io/project/203435-hexa-utc"/>
-<id>hackaday:203435</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Unix Time Clock</summary>
-</entry>
-<entry>
-<title>Joytojoy · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/186678-joytojoy"/>
-<id>hackaday:186678</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>An Open assistive device design to add mouse or video game stick capabilities to your power wheelchair controller</summary>
-</entry>
-<entry>
-<title>Keychain Tiny Game · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197849-keychain-tiny-game"/>
-<id>hackaday:197849</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Keychain reaction game to kill time while you wait your turn at the dentist office.</summary>
-</entry>
-<entry>
-<title>Long Range Machine Control System · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/184672-long-range-machine-control-system"/>
-<id>hackaday:184672</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>LoRa + ROS Full Duplex Peer to Peer Data Transceiver Array with Onboard High Precision Satellite Positioning</summary>
-</entry>
-<entry>
-<title>MagiClick S3 - Mechanical Macro Keyboard with Disp · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/195460-magiclick-s3-mechanical-macro-keyboard-with-disp"/>
-<id>hackaday:195460</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A single-button keyboard, based on circuitpython</summary>
-</entry>
-<entry>
-<title>Micro One-Armed Bandit · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197850-micro-one-armed-bandit"/>
-<id>hackaday:197850</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A micro slot machine coded in #CircuitPython using the Adafruit 5×5 NeoBFF Led Matrix.</summary>
-</entry>
-<entry>
-<title>MicroSynth: Part Biz Card, Part Synth, All Analog · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181914-microsynth-part-biz-card-part-synth-all-analog"/>
-<id>hackaday:181914</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A Tiny, Low Cost, Super Simple Synth for Fun and Learning</summary>
-</entry>
-<entry>
-<title>MidiCard USB C Tiny Keyboard · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196436-midicard-usb-c-tiny-keyboard"/>
-<id>hackaday:196436</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>MidiCard is a USB-C Midi Keyboard with 18 keys, sustain, modulation, octave buttons, and volume buttons, available at makerproducts.art.</summary>
-</entry>
-<entry>
-<title>Need an Electrical Slip Ring? · Component Abuse Challenge</title>
-<link href="https://hackaday.io/project/204428-need-an-electrical-slip-ring"/>
-<id>hackaday:204428</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Hint: You likely have one in your spare parts bin</summary>
-</entry>
-<entry>
-<title>One-day project: Wibraboy · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197391-one-day-project-wibraboy"/>
-<id>hackaday:197391</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>€2,50 &quot;brick game&quot; found at Wibra turned into an Arduboy clone in just one day.</summary>
-</entry>
-<entry>
-<title>Power-free-NFC-Tag-Emulator · One Hertz Challenge</title>
-<link href="https://hackaday.io/project/203582-power-free-nfc-tag-emulator"/>
-<id>hackaday:203582</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A True NFC Tag Emulator</summary>
-</entry>
-<entry>
-<title>pxlDigit_24 - retro style character display · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180130-pxldigit24-retro-style-character-display"/>
-<id>hackaday:180130</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A 24-segment retro style character display</summary>
-</entry>
-<entry>
-<title>RetroBox Modem · Retrocomputing Contest</title>
-<link href="https://hackaday.io/project/206959-retrobox-modem"/>
-<id>hackaday:206959</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A Hayes-compatible WiFi modem for vintage and modern computers, with real BBS connections, AT commands and classic modem sounds.</summary>
-</entry>
-<entry>
-<title>Rugged Solar Generator 2.5kW · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180457-rugged-solar-generator-25kw"/>
-<id>hackaday:180457</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A 2.5kW solar generator designed for overlanding and outdoor adventures in mind.</summary>
-</entry>
-<entry>
-<title>Salsa ONE: Minimalist Game Console · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197328-salsa-one-minimalist-game-console"/>
-<id>hackaday:197328</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Salsa ONE is a single-button game console,  inspired by the Arduboy and and the ergonomic design of the SanDisk Sansa music player</summary>
-</entry>
-<entry>
-<title>Snake 1D · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197070-snake-1d"/>
-<id>hackaday:197070</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A snake game. In one dimension. With LEDs!</summary>
-</entry>
-<entry>
-<title>Solar Powered WiFi Weather Station V4.0 · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/187061-solar-powered-wifi-weather-station-v40"/>
-<id>hackaday:187061</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>An affordable Open Source Weather Station for Everyone</summary>
-</entry>
-<entry>
-<title>Solar-Hydro · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/184801-solar-hydro"/>
-<id>hackaday:184801</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Developing a method for solar power generation and storage without dependence on advanced technologies such as solar cells and batteries.</summary>
-</entry>
-<entry>
-<title>Story on the line · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/185561-story-on-the-line"/>
-<id>hackaday:185561</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>When old rotary dial phones tell you beautiful stories (or whatever you want)</summary>
-</entry>
-<entry>
-<title>Sub-Surface Simon · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197868-sub-surface-simon"/>
-<id>hackaday:197868</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A game of classic Simon fit (physically) into a single DIP-14 IC (attiny84) What&#x27;s more difficult than surface mount? SUB-surface mount!</summary>
-</entry>
-<entry>
-<title>Throne of Dev · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180418-throne-of-dev"/>
-<id>hackaday:180418</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Ultimate Work-from-home Workstation - optimized for days long sitting and coding / board layout work. Without taking much space</summary>
-</entry>
-<entry>
-<title>ThunderScope · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180090-thunderscope"/>
-<id>hackaday:180090</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>An Open Source Software Defined Oscilloscope</summary>
-</entry>
-<entry>
-<title>Tic-Tac-Toe on a Business Card · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/177224-tic-tac-toe-on-a-business-card"/>
-<id>hackaday:177224</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A business card that can play the classic game of Tic Tac Toe.</summary>
-</entry>
-<entry>
-<title>Tiny OLED · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197886-tiny-oled"/>
-<id>hackaday:197886</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Tiny handheld with OLED and XIAO.</summary>
-</entry>
-<entry>
-<title>Tiny2048 · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197115-tiny2048"/>
-<id>hackaday:197115</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A pocket sized RGB LED version of the 2048 game</summary>
-</entry>
-<entry>
-<title>Vectrex SAO · Supercon 8 Add-On Contest</title>
-<link href="https://hackaday.io/project/197854-vectrex-sao"/>
-<id>hackaday:197854</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Mini playable Vectrex SAO with charliplexed LED display</summary>
-</entry>
-<entry>
-<title>Xling · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/165726-xling"/>
-<id>hackaday:165726</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>A pocket demon named Exy.
-Luci? Haven&#x27;t heard about him.</summary>
-</entry>
-<entry>
-<title>YM3812 Synth Card · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196262-ym3812-synth-card"/>
-<id>hackaday:196262</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>Build a General MIDI YM3812 OPL2 Synthesizer the size of a business card using the SynthCard format. Great for Video Game music!</summary>
-</entry>
-<entry>
-<title>Zero Dimensional PONG · Tiny Games Challenge</title>
-<link href="https://hackaday.io/project/197163-zero-dimensional-pong"/>
-<id>hackaday:197163</id>
-<updated>2026-12-03T00:00:00Z</updated>
-<summary>1D PONG still has one dimension too many. PWM does the trick!</summary>
+<summary>PnPAssist is a tool that helps you to assemble PCB boards manually.</summary>
 </entry>
 </feed>
