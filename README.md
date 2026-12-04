@@ -5,11 +5,11 @@
 **自动收录全球硬件 / 机器人 / 具身交互赛事里最有意思的作品**
 MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hackaday · Hackster · 立创开源 · AdventureX …
 
-[![Works](https://img.shields.io/badge/作品-4456-38BDF8?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
+[![Works](https://img.shields.io/badge/作品-4400-38BDF8?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
 [![Winners](https://img.shields.io/badge/获奖作品-1271-F59E0B?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
 [![Events](https://img.shields.io/badge/赛事系列-37%20·%20277%20届-10B981?style=flat-square)](#-赛事覆盖)
-[![New](https://img.shields.io/badge/本周新增-523-EC4899?style=flat-square)](#-本周新增)
-[![Updated](https://img.shields.io/badge/自动更新-2026--12--03-6366F1?style=flat-square)](.github/workflows/update.yml)
+[![New](https://img.shields.io/badge/本周新增-454-EC4899?style=flat-square)](#-本周新增)
+[![Updated](https://img.shields.io/badge/自动更新-2026--12--04-6366F1?style=flat-square)](.github/workflows/update.yml)
 
 ### 👉 [打开可视化作品库](https://hardware-hackathon-works.vercel.app/) · [RSS 订阅](https://hardware-hackathon-works.vercel.app/feed.xml) · [JSON 数据](data/projects.json)
 
@@ -42,12 +42,12 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 | 维度 | 分布 Top |
 | :-- | :-- |
-| **场景** Domain | 🩺健康医疗 570 · 🎮游戏娱乐 524 · 🌱环境可持续 518 · 🏠家居生活 436 · 🎓教育学习 388 · 🚲出行交通 350 |
-| **形态** Form factor | 📟桌面小装置 875 · ⌚可穿戴 413 · 🪑智能物件/家具 279 · ⚙️制造机器/机构 273 · 🥽XR/空间计算 225 · 🤖移动机器人 183 |
-| **交互** Interaction | 📡环境感知/自主 1079 · 👋视觉/手势 793 · 💡光与显示 680 · 🗣️语音对话 412 · 🎛️实体操控 231 · 🧠生理信号 161 |
-| **平台** Platform | ♾️Arduino 1927 · 🍓Raspberry Pi 781 · 📶ESP32/ESP8266 562 · 🔧其他 MCU 111 · 🟩NVIDIA Jetson 68 · 🛰️ROS 64 |
-| **智能** AI capability | 👁️计算机视觉 652 · ✨大模型/生成式 528 · 📈机器学习 429 · 🎙️语音 AI 215 · 🦿机器人学习 53 · 🔋端侧 ML 36 |
-| **工艺** Fabrication | 🧱3D 打印 455 · 📐CAD 建模 394 · 🔦激光切割 234 · 🧵织物/手工 55 · 🟢PCB 设计 36 |
+| **场景** Domain | 🩺健康医疗 570 · 🎮游戏娱乐 527 · 🌱环境可持续 495 · 🏠家居生活 428 · 🎓教育学习 392 · 🚲出行交通 350 |
+| **形态** Form factor | 📟桌面小装置 859 · ⌚可穿戴 410 · 🪑智能物件/家具 273 · ⚙️制造机器/机构 267 · 🥽XR/空间计算 225 · 🤖移动机器人 185 |
+| **交互** Interaction | 📡环境感知/自主 1070 · 👋视觉/手势 791 · 💡光与显示 672 · 🗣️语音对话 413 · 🎛️实体操控 230 · 🧠生理信号 161 |
+| **平台** Platform | ♾️Arduino 1925 · 🍓Raspberry Pi 775 · 📶ESP32/ESP8266 560 · 🔧其他 MCU 111 · 🟩NVIDIA Jetson 68 · 🛰️ROS 64 |
+| **智能** AI capability | 👁️计算机视觉 652 · ✨大模型/生成式 529 · 📈机器学习 429 · 🎙️语音 AI 216 · 🦿机器人学习 53 · 🔋端侧 ML 36 |
+| **工艺** Fabrication | 🧱3D 打印 457 · 📐CAD 建模 394 · 🔦激光切割 233 · 🧵织物/手工 56 · 🟢PCB 设计 36 |
 
 ### 「有意思指数」怎么算？（0–100）
 
@@ -88,7 +88,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>♿ 无障碍辅助 · Accessibility</b> — 331 件</summary>
+<details><summary><b>♿ 无障碍辅助 · Accessibility</b> — 330 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -100,7 +100,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🌱 环境可持续 · Sustainability</b> — 518 件</summary>
+<details><summary><b>🌱 环境可持续 · Sustainability</b> — 495 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -112,7 +112,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🌾 农业食物 · Food & Agriculture</b> — 276 件</summary>
+<details><summary><b>🌾 农业食物 · Food & Agriculture</b> — 274 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -124,7 +124,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🏠 家居生活 · Home & Everyday</b> — 436 件</summary>
+<details><summary><b>🏠 家居生活 · Home & Everyday</b> — 428 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -136,7 +136,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>⏱️ 效率与自律 · Productivity & Habits</b> — 229 件</summary>
+<details><summary><b>⏱️ 效率与自律 · Productivity & Habits</b> — 231 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -148,7 +148,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎓 教育学习 · Education</b> — 388 件</summary>
+<details><summary><b>🎓 教育学习 · Education</b> — 392 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -184,7 +184,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎨 艺术音乐 · Art & Music</b> — 299 件</summary>
+<details><summary><b>🎨 艺术音乐 · Art & Music</b> — 297 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -196,7 +196,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎮 游戏娱乐 · Games & Fun</b> — 524 件</summary>
+<details><summary><b>🎮 游戏娱乐 · Games & Fun</b> — 527 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -208,7 +208,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>💞 社交情感 · Social & Emotional</b> — 308 件</summary>
+<details><summary><b>💞 社交情感 · Social & Emotional</b> — 309 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -220,7 +220,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🛠️ 工具与制造 · Tools & Industry</b> — 318 件</summary>
+<details><summary><b>🛠️ 工具与制造 · Tools & Industry</b> — 311 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -238,7 +238,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 | 赛事 | 类型 | 地区 | 收录届数 | 作品 | 获奖 |
 | :-- | :-- | :-- | --: | --: | --: |
-| [Hackaday 大奖与主题赛](https://hackaday.io/prize) | 长周期大奖 | Global | 13 | 636 | 0 |
+| [Hackaday 大奖与主题赛](https://hackaday.io/prize) | 长周期大奖 | Global | 13 | 579 | 0 |
 | [MakeUofT](https://makeuoft.ca/) | 造物赛 | North America | 8 | 514 | 81 |
 | [MakeMIT](https://makemit.org/) | 造物赛 | North America | 9 | 285 | 91 |
 | [IDEA Hacks（UCLA）](https://ideahacks.la/) | 造物赛 | North America | 8 | 227 | 49 |
@@ -290,13 +290,13 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 - [Pushin Pico Helper](https://devpost.com/software/pushin-pico-helper) — Using a physical Raspberry Pi Pico our team built a proactive voice h… · Agentic AI @ UIUC x ElevenLabs: Voice Agents Build Night
 - [BAC to the future](https://devpost.com/software/bac-to-the-future) — A four-player driving game where the driver  is only as sober as the… · CamHack 2026
 - [SmartBuoy (Team: SyntaxError)](https://devpost.com/software/syntaxerror-v7iukz) — SmartBuoy autonomously collects floating trash from rivers and lakes,… · WHAT THE HACK 2026
+- [Planchette](https://devpost.com/software/planchette-svinjy) — Planchette turns simple blinks into words, helping people who can’t s… · Kiroween 2026
 - [Clowie](https://devpost.com/software/clowie) — Based on abandoned companion software such as 'Clippy', we developed… · BC Hacks '26
 - [Wired Wonders](https://devpost.com/software/wired-wonders) — Build real circuits, write real code, and wake up a toy town: a hands… · Meta VR Start Developer Competition 2026
+- [CircuitScout](https://hackaday.io/project/192272-circuitscout) — A DIY Probe Testing system that helps with automatic PCB in-circuit d… · Hackaday Prize 2023
 - [CLN17 V2: $12 BoM Closed-Loop Driver for NEMA17](https://hackaday.io/project/192759-cln17-v2-12-bom-closed-loop-driver-for-nema17) — A compact, silent, high-performance open-source closed-loop (servo) s… · Hackaday Prize 2023
 - [DIY Arduino 1D Pong game with WS2812 Led strip](https://hackaday.io/project/177028-diy-arduino-1d-pong-game-with-ws2812-led-strip) — 1-dimensional version of the classic game ‘Pong’ made with NeoPixel L… · Tiny Games Challenge
 - [dRehmFlight VTOL](https://hackaday.io/project/174768-drehmflight-vtol) — Teensy/Arduino Flight Controller and Stabilization · Hackaday Prize 2023
-- [eON INDOOR AIR QUALITY SENSOR](https://hackaday.io/project/180248-eon-indoor-air-quality-sensor) — Miniature battery indoor air quality, climate and weather forecast se… · Hackaday Prize 2021
-- [FlowIO Platform](https://hackaday.io/project/179845-flowio-platform) — Miniature, modular pneumatics toolkit for control & sensing of Soft R… · Hackaday Prize 2021
 
 ---
 
@@ -325,4 +325,4 @@ flowchart LR
 | 改进分类 | 编辑 [`config/taxonomy.toml`](config/taxonomy.toml) 后 `--reclassify` 看效果 |
 | 让 AI Agent 接力维护 | 把 [`AGENTS.md`](AGENTS.md) 发给它 |
 
-<div align="center"><sub>本页面由 <code>pipeline/render.py</code> 自动生成 · 最后更新 2026-12-03 · 作品版权归各自作者所有，本仓库仅做索引</sub></div>
+<div align="center"><sub>本页面由 <code>pipeline/render.py</code> 自动生成 · 最后更新 2026-12-04 · 作品版权归各自作者所有，本仓库仅做索引</sub></div>
