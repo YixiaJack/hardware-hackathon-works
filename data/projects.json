@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T00:47:12+00:00",
- "count": 4492,
+ "generated": "2026-12-06T06:33:25+00:00",
+ "count": 4489,
  "projects": [
   {
    "id": "devpost:unsynthesizer-2jxeoy",
@@ -86872,6 +86872,80 @@
    "score": 36
   },
   {
+   "id": "devpost:aeroguard-6clr4u",
+   "title": "AeroGuard",
+   "tagline": "AeroGuard is a drone-assisted traffic prototype that spots vehicles, adapts a traffic light, flags possible crashes and estimates idling CO₂, helping cities build safer, greener streets.",
+   "description": "Inspiration In 2025, Peel Region recorded 40,682 motor vehicle collisions , 1,815 personal injury collisions and 20 traffic deaths (Peel Regional Police 2025 Annual Report). A crash can also block lanes and leave vehicles idling, burning fuel without moving. That made us see road safety and sustainability as connected problems. We asked: what if a city could send a temporary eye in the sky to a trouble spot and help the road respond? What it does AeroGuard is a drone-assisted traffic response prototype built around four steps. 1. See Reads a live drone camera feed Detects cars, motorcycles, buses and trucks Tracks each vehicle between frames Rates how congested the scene is 2. Control Drives a physical red, yellow and green traffic light Aims to give longer green time when queues build 3. Alert Flags a possible crash when vehicles overlap and suddenly slow, or one stalls Strobes the red light and sounds a buzzer Saves a snapshot and raises a simulated emergency alert Includes a manual trigger as a demo backup 4. Measure Estimates CO₂ from idling vehicles Shows vehicle counts, alerts and emissions on a dashboard How we built it Pipeline Drone camera → scrcpy → OpenCV → YOLO11 + ByteTrack → decision rules → Arduino + dashboard Video: the drone feed is mirrored to a laptop with scrcpy and captured from the screen Detection: a pretrained YOLO model identifies vehicle types Tracking: ByteTrack assigns IDs so we can follow movement Motion: changes in position between frames estima…",
+   "url": "https://devpost.com/software/aeroguard-6clr4u",
+   "source": "devpost",
+   "event_id": "dp-hack-the-ridge-2026",
+   "series_id": null,
+   "event_name": "Hack the Ridge 2026",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": "https://d112y698adiu2z.cloudfront.net/photos/production/software_thumbnail_photos/006/105/386/datas/medium.png",
+   "video": "https://www.youtube.com/watch?v=wI2W8-XvqP8",
+   "repo": "https://github.com/rugved-codes/aeroguard",
+   "links": [
+    "https://github.com/rugved-codes/aeroguard"
+   ],
+   "team": [
+    "John Nguyen",
+    "bigprogrammer Maheswari",
+    "Rugved S"
+   ],
+   "built_with": [
+    "arduino",
+    "bytetrack",
+    "c++",
+    "drone",
+    "mss",
+    "numpy",
+    "opencv",
+    "pandas",
+    "plotly",
+    "pyserial",
+    "python",
+    "scrcpy",
+    "twilio",
+    "ultralytics",
+    "yolo"
+   ],
+   "likes": 3,
+   "stars": 1,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "via": "stream",
+   "hw_score": 8,
+   "facets": {
+    "domain": [
+     "mobility",
+     "safety"
+    ],
+    "form": [
+     "drone",
+     "vehicle"
+    ],
+    "interaction": [
+     "vision-gesture",
+     "light-display"
+    ],
+    "platform": [
+     "arduino"
+    ],
+    "ai": [
+     "cv",
+     "classic-ml"
+    ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 36
+  },
+  {
    "id": "devpost:autonomous-jumper",
    "title": "Autonomous Jumper",
    "tagline": "An on-the-ground drone that is able to, by pure vision methods, jump over obstacles and try to do navigation",
@@ -137548,51 +137622,6 @@
    "score": 25
   },
   {
-   "id": "hackaday:177028",
-   "title": "DIY Arduino 1D Pong game with WS2812 Led strip",
-   "tagline": "1-dimensional version of the classic game ‘Pong’ made with NeoPixel LED strip.",
-   "description": "",
-   "url": "https://hackaday.io/project/177028-diy-arduino-1d-pong-game-with-ws2812-led-strip",
-   "source": "hackaday",
-   "event_id": "hackaday-tiny-games-challenge",
-   "series_id": "hackaday-prize",
-   "event_name": "Tiny Games Challenge",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/4514441611405829306.JPG",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "mircemk"
-   ],
-   "built_with": [],
-   "likes": 8,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-03",
-   "updated": "2026-12-06",
-   "hw_score": 6,
-   "facets": {
-    "domain": [
-     "games-fun"
-    ],
-    "form": [],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [
-     "arduino"
-    ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 25
-  },
-  {
    "id": "devpost:dodge-1",
    "title": "DODGE-1",
    "tagline": "DODGE-1: the AI suggests, QNX decides — real-time debris avoidance for satellites made on a Raspberry Pi.",
@@ -142027,93 +142056,6 @@
    "score": 25
   },
   {
-   "id": "hackaday:180534",
-   "title": "ZeroBug - DIY Hexapod Robot",
-   "tagline": "3D Printed Micro-Servo Hexapod",
-   "description": "",
-   "url": "https://hackaday.io/project/180534-zerobug-diy-hexapod-robot",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/8432491637447448874.JPG",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Max.K"
-   ],
-   "built_with": [],
-   "likes": 213,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 6,
-   "facets": {
-    "domain": [],
-    "form": [
-     "mobile-robot"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": [
-     "3d-print"
-    ]
-   },
-   "award_tier": 0,
-   "score": 25
-  },
-  {
-   "id": "hackaday:181376",
-   "title": "µ Spec Mk II",
-   "tagline": "Compact Scientific Multi Sensor Measurement Unit. \r\n19Ch Spectrometer - Thermal Imaging - audio & light Spectrum Analyzer - 2D LIDAR Imaging",
-   "description": "",
-   "url": "https://hackaday.io/project/181376-spec-mk-ii",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/2829331630410115027.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "j"
-   ],
-   "built_with": [],
-   "likes": 71,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-11-28",
-   "updated": "2026-12-06",
-   "hw_score": 6,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [],
-    "interaction": [
-     "light-display",
-     "ambient"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 25
-  },
-  {
    "id": "devpost:bro-look-at-my-wheat-fetty-wap-drone",
    "title": "\"Bro, Look at My Wheat\" (Fetty Wap Drone)",
    "tagline": "Text your drone to survey wheat, spot crop issues, and send field insights back to your phone.",
@@ -142274,40 +142216,43 @@
    "score": 24
   },
   {
-   "id": "hackaday:186431",
-   "title": "[HDP 2022] Put an RPi CM4 into an original iPad",
-   "tagline": "Open up a 2010 iPad, remove its logic board, and fabricate a new board based around the Raspberry Pi CM4.",
+   "id": "hackaday:206154",
+   "title": "8-bit Workbench ED: hands-on with number systems",
+   "tagline": "Explore the computer byte with this educational easy-to-solder kit. Toggle in 8 bits and see their decimal, hex or octal value. With game!",
    "description": "",
-   "url": "https://hackaday.io/project/186431-hdp-2022-put-an-rpi-cm4-into-an-original-ipad",
+   "url": "https://hackaday.io/project/206154-8-bit-workbench-ed-hands-on-with-number-systems",
    "source": "hackaday",
-   "event_id": "hackaday-prize2022",
+   "event_id": "hackaday-retro-computing-contest",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
    "awards": [],
    "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/3409551666529718894.jpg",
+   "image": "https://cdn.hackaday.io/images/resize/600x600/6417551784573048785.jpg",
    "video": null,
    "repo": null,
    "links": [],
    "team": [
-    "Evan"
+    "Nijssen"
    ],
    "built_with": [],
-   "likes": 18,
+   "likes": 12,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 3,
    "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [
-     "raspberry-pi"
+    "domain": [
+     "games-fun",
+     "education"
     ],
+    "form": [],
+    "interaction": [
+     "tangible"
+    ],
+    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -143884,6 +143829,51 @@
    "score": 24
   },
   {
+   "id": "hackaday:180171",
+   "title": "ChatGPT Robot Kit: Unlock your AI Dream Job",
+   "tagline": "ChatGPT+Gemini+Claude | Open Source | ROS2 | Assembly within 1 hour | Quickstart",
+   "description": "",
+   "url": "https://hackaday.io/project/180171-chatgpt-robot-kit-unlock-your-ai-dream-job",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/9057431658483472998.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Afreez Gan"
+   ],
+   "built_with": [],
+   "likes": 213,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "tools-industry"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [
+     "ros"
+    ],
+    "ai": [
+     "llm"
+    ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
    "id": "devpost:checkin-1xauyr",
    "title": "CheckIn",
    "tagline": "Our web application allows the user to input their daily goals and plans in the beginning of the day, and then complete a check-in with themselves at the end of the day. There is also space to journal",
@@ -144033,6 +144023,49 @@
    "score": 24
   },
   {
+   "id": "hackaday:180588",
+   "title": "CM6 - Compliant 3D printed robotic arm",
+   "tagline": "Cheap, Open-source, safe, and compliant 6 - Axis 3d printed robotic arm based on Quasi direct drive BLDC drives.",
+   "description": "",
+   "url": "https://hackaday.io/project/180588-cm6-compliant-3d-printed-robotic-arm",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/501561715355607015.png",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Petar Crnjak"
+   ],
+   "built_with": [],
+   "likes": 109,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [
+     "arm-manipulator"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": [
+     "3d-print"
+    ]
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
    "id": "devpost:compost-mate",
    "title": "Compost-Mate",
    "tagline": "A compost monitor that allow's people to turn any bin into a digital compost bin.",
@@ -144161,47 +144194,6 @@
      "llm",
      "speech-ai"
     ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 24
-  },
-  {
-   "id": "hackaday:5880",
-   "title": "Crazy Clock",
-   "tagline": "A replacement controller for Lavet stepper clock movements",
-   "description": "",
-   "url": "https://hackaday.io/project/5880-crazy-clock",
-   "source": "hackaday",
-   "event_id": "hackaday-one-hertz-challenge",
-   "series_id": "hackaday-prize",
-   "event_name": "One Hertz Challenge",
-   "year": 2025,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/2852281436578188242.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Nick Sayer"
-   ],
-   "built_with": [],
-   "likes": 54,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-11-26",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -144543,48 +144535,6 @@
     "ai": [
      "llm"
     ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 24
-  },
-  {
-   "id": "hackaday:181648",
-   "title": "DESERT EYE: Military Surveillance Robot",
-   "tagline": "A tactical robot that can traverse the desert environment, video enemy locations and stream the feed back to soldiers on the ground in V.R.",
-   "description": "",
-   "url": "https://hackaday.io/project/181648-desert-eye-military-surveillance-robot",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/294601632494169009.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Aviv Butvinik"
-   ],
-   "built_with": [],
-   "likes": 132,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "sustainability",
-     "safety"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -145103,6 +145053,54 @@
     "interaction": [],
     "platform": [
      "arduino"
+    ],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
+   "id": "hackaday:190743",
+   "title": "ESP32 Powered Smart Plant Monitor",
+   "tagline": "With E-Ink display and capacitive, replaceable soil probes",
+   "description": "",
+   "url": "https://hackaday.io/project/190743-esp32-powered-smart-plant-monitor",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/948201687333457755.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Ovidiu"
+   ],
+   "built_with": [],
+   "likes": 18,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "food-agri"
+    ],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "light-display",
+     "haptic"
+    ],
+    "platform": [
+     "esp32"
     ],
     "ai": [],
     "fab": []
@@ -145929,6 +145927,47 @@
     "ai": [
      "cv"
     ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
+   "id": "hackaday:181453",
+   "title": "Green BMS",
+   "tagline": "Open source Bluetooth Smart Battery Management System",
+   "description": "",
+   "url": "https://hackaday.io/project/181453-green-bms",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/3464811633006181047.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Sergio Ghirardelli"
+   ],
+   "built_with": [],
+   "likes": 39,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -147561,6 +147600,47 @@
    "score": 24
   },
   {
+   "id": "hackaday:181689",
+   "title": "Modular Open Source Humanoid AI Robot",
+   "tagline": "All the sections required to make a full size humanoid robot with integrated AI models - an open source response to corporate robots",
+   "description": "",
+   "url": "https://hackaday.io/project/181689-modular-open-source-humanoid-ai-robot",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/6109191631603184349.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "therobotstudio"
+   ],
+   "built_with": [],
+   "likes": 25,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [
+     "mobile-robot"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
    "id": "hackaday:197470",
    "title": "Morse Quest: An Arduino Nano-Based Text Adventure",
    "tagline": "Engage in a minimalized text adventure game using Morse code via an LED and button on an Arduino Nano.",
@@ -147726,6 +147806,47 @@
      "light-display"
     ],
     "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
+   "id": "hackaday:180407",
+   "title": "Neotron Pico",
+   "tagline": "A microATX motherboard that uses a Raspberry Pi Pico as the CPU. SuperVGA output, stereo audio, a BIOS written in Rust and not much RAM!",
+   "description": "",
+   "url": "https://hackaday.io/project/180407-neotron-pico",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/9635641678042829087.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Jonathan 'theJPster' Pallant"
+   ],
+   "built_with": [],
+   "likes": 25,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [
+     "raspberry-pi"
+    ],
     "ai": [],
     "fab": []
    },
@@ -148366,6 +148487,48 @@
    "score": 24
   },
   {
+   "id": "hackaday:180154",
+   "title": "PCB for HandWired Keyboards",
+   "tagline": "Ergonomic typing, back in style",
+   "description": "",
+   "url": "https://hackaday.io/project/180154-pcb-for-handwired-keyboards",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/2814161622674010003.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Pedro Barbero"
+   ],
+   "built_with": [],
+   "likes": 31,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget",
+     "board"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
    "id": "hackaday:198272",
    "title": "Persistence of Vision POV Display SAO",
    "tagline": "Accelerometer-based Hand-waved POV display with front and back LEDs, creating a 5 pixel x 12 char display. Message customizable via I2C.",
@@ -148830,27 +148993,27 @@
    "score": 24
   },
   {
-   "id": "hackaday:181861",
-   "title": "PuppyPi Quadruped Robot",
-   "tagline": "A quadrupted robot with first person vision powered by RasperryPi 4B",
+   "id": "hackaday:177256",
+   "title": "Put a Raspberry Pi CM4 into an original iPad",
+   "tagline": "Open up a 2010 iPad, remove its logic board, and fabricate a new board based around the Raspberry Pi CM4.",
    "description": "",
-   "url": "https://hackaday.io/project/181861-puppypi-quadruped-robot",
+   "url": "https://hackaday.io/project/177256-put-a-raspberry-pi-cm4-into-an-original-ipad",
    "source": "hackaday",
-   "event_id": "hackaday-prize2021",
+   "event_id": "hackaday-prize2022",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
    "awards": [],
    "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/4755771632542058430.png",
+   "image": "https://cdn.hackaday.io/images/resize/600x600/3333021665818023677.jpg",
    "video": null,
    "repo": null,
    "links": [],
    "team": [
-    "undefined"
+    "Evan"
    ],
    "built_with": [],
-   "likes": 27,
+   "likes": 133,
    "stars": 0,
    "comments": 0,
    "lang": "en",
@@ -148859,11 +149022,11 @@
    "hw_score": 3,
    "facets": {
     "domain": [],
-    "form": [
-     "mobile-robot"
-    ],
+    "form": [],
     "interaction": [],
-    "platform": [],
+    "platform": [
+     "raspberry-pi"
+    ],
     "ai": [],
     "fab": []
    },
@@ -149725,45 +149888,6 @@
     "fab": [
      "3d-print"
     ]
-   },
-   "award_tier": 0,
-   "score": 24
-  },
-  {
-   "id": "hackaday:181111",
-   "title": "Robotics Ground Control Station",
-   "tagline": "Yet another overkill project. An attempt at building a portable and versatile GCS for robotics.",
-   "description": "",
-   "url": "https://hackaday.io/project/181111-robotics-ground-control-station",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/2152661628300130325.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Maximiliano Palay"
-   ],
-   "built_with": [],
-   "likes": 71,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
    },
    "award_tier": 0,
    "score": 24
@@ -151111,90 +151235,6 @@
    "score": 24
   },
   {
-   "id": "hackaday:203607",
-   "title": "Square Wave Generator for Breadboards",
-   "tagline": "A breadboard compatible free running square wave generator for your timing and clock projects.",
-   "description": "",
-   "url": "https://hackaday.io/project/203607-square-wave-generator-for-breadboards",
-   "source": "hackaday",
-   "event_id": "hackaday-one-hertz-challenge",
-   "series_id": "hackaday-prize",
-   "event_name": "One Hertz Challenge",
-   "year": 2025,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/2930971753420321800.png",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Rupin Chheda"
-   ],
-   "built_with": [],
-   "likes": 14,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-11-26",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 24
-  },
-  {
-   "id": "hackaday:181344",
-   "title": "Stack-chan -  JavaScript driven super-kawaii robot",
-   "tagline": "An easy-to-build and companion robot for everyone",
-   "description": "",
-   "url": "https://hackaday.io/project/181344-stack-chan-javascript-driven-super-kawaii-robot",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/6756371637223357925.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Shinya Ishikawa"
-   ],
-   "built_with": [],
-   "likes": 228,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "social-emotion"
-    ],
-    "form": [
-     "companion-toy"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 24
-  },
-  {
    "id": "hackaday:180044",
    "title": "Stereo Ninja",
    "tagline": "A DIY digital stereo-microscope. Low cost. Open source software and hardware. For electronics inspection, soldering work and more.",
@@ -151837,6 +151877,54 @@
     "platform": [],
     "ai": [],
     "fab": []
+   },
+   "award_tier": 0,
+   "score": 24
+  },
+  {
+   "id": "hackaday:185204",
+   "title": "The Airman Rocket",
+   "tagline": "fin controlled rocket using PID implemented on a teensy 4.1. completely 3d printed airframe, open source educational kit",
+   "description": "",
+   "url": "https://hackaday.io/project/185204-the-airman-rocket",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/9093011651459144219.png",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Hunter Santana"
+   ],
+   "built_with": [],
+   "likes": 15,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "tools-industry",
+     "education"
+    ],
+    "form": [
+     "drone"
+    ],
+    "interaction": [],
+    "platform": [
+     "mcu-other"
+    ],
+    "ai": [],
+    "fab": [
+     "3d-print"
+    ]
    },
    "award_tier": 0,
    "score": 24
@@ -152987,54 +153075,6 @@
    "score": 24
   },
   {
-   "id": "hackaday:180008",
-   "title": "Volumetric Display using Acoustically Trapped Ball",
-   "tagline": "This project uses a phased arrray of ultrasonic transducers to levitate and move a 1mm foam ball to draw in mid-air using the POV effect.",
-   "description": "",
-   "url": "https://hackaday.io/project/180008-volumetric-display-using-acoustically-trapped-ball",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/7329321621990347275.JPG",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Dan Foisy"
-   ],
-   "built_with": [],
-   "likes": 56,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "art-music"
-    ],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "light-display",
-     "ambient"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": [
-     "textile-craft"
-    ]
-   },
-   "award_tier": 0,
-   "score": 24
-  },
-  {
    "id": "hackaday:165989",
    "title": "Wall-E",
    "tagline": "A small-size, low-cost, Wall-E robot. Remote controlled from a HTML5 interface, through WiFi websockets.",
@@ -153345,47 +153385,6 @@
    },
    "award_tier": 0,
    "score": 24
-  },
-  {
-   "id": "hackaday:190591",
-   "title": "\"Mercator Origins\": Sat Nav & Telemetry for Divers",
-   "tagline": "Want to map your dive? Want to navigate like a pro? Even if you are vision-impaired, this will empower you to navigate our underwater world.",
-   "description": "",
-   "url": "https://hackaday.io/project/190591-mercator-origins-sat-nav-telemetry-for-divers",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/4493351683017787190.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Mark B Jones"
-   ],
-   "built_with": [],
-   "likes": 20,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
   },
   {
    "id": "hackaday:196753",
@@ -153813,6 +153812,45 @@
    "score": 23
   },
   {
+   "id": "hackaday:177988",
+   "title": "68k-MBC: a 3 ICs 68008 homebrew computer",
+   "tagline": "An easy to build homebrew SBC with a 68008 CPU. Two HW options: Lite and Full. Lite allows to build a 3 ICs 68008 system running CP/M-68K.",
+   "description": "",
+   "url": "https://hackaday.io/project/177988-68k-mbc-a-3-ics-68008-homebrew-computer",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/7040761617548217084.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Just4Fun"
+   ],
+   "built_with": [],
+   "likes": 100,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:190760",
    "title": "8Bit Educational computer",
    "tagline": "A remake of ben eater's 8 bit architecture with some more added functionalities",
@@ -153995,7 +154033,7 @@
     "PP"
    ],
    "built_with": [],
-   "likes": 9,
+   "likes": 10,
    "stars": 0,
    "comments": 0,
    "lang": "en",
@@ -154325,6 +154363,49 @@
    "score": 23
   },
   {
+   "id": "hackaday:202330",
+   "title": "AEFC - Ambient Energy Field Converter",
+   "tagline": "Autonomous ambient energy accumulation capable of powering brief data bursts from simple electronics.",
+   "description": "",
+   "url": "https://hackaday.io/project/202330-aefc-ambient-energy-field-converter",
+   "source": "hackaday",
+   "event_id": "hackaday-component-abuse-challenge",
+   "series_id": "hackaday-prize",
+   "event_name": "Component Abuse Challenge",
+   "year": 2025,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/2387751738702349344.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Rhea Rae"
+   ],
+   "built_with": [],
+   "likes": 38,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [
+     "ambient"
+    ],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:184945",
    "title": "Affordable bionic prosthesis",
    "tagline": "This project aims to create an affordable lower limb prosthesis for above knee amputees using hobby grade components.",
@@ -154406,6 +154487,47 @@
     "ai": [
      "classic-ml",
      "edge-ml"
+    ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:203972",
+   "title": "AI Coding Assistant for Microsoft QBasic",
+   "tagline": "Vibe coding has come to the Microsoft QBasic v1.1 IDE from 1991 with integrated LLM code completions and code generation.",
+   "description": "",
+   "url": "https://hackaday.io/project/203972-ai-coding-assistant-for-microsoft-qbasic",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/5640661757336738635.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Nick Bild"
+   ],
+   "built_with": [],
+   "likes": 13,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [
+     "llm"
     ],
     "fab": []
    },
@@ -154844,6 +154966,45 @@
     "domain": [
      "games-fun"
     ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:191403",
+   "title": "Atomic Force Microscope - from ground up",
+   "tagline": "The aim of this project is to make high grade DIY or turnkey AFM.",
+   "description": "",
+   "url": "https://hackaday.io/project/191403-atomic-force-microscope-from-ground-up",
+   "source": "hackaday",
+   "event_id": "hackaday-component-abuse-challenge",
+   "series_id": "hackaday-prize",
+   "event_name": "Component Abuse Challenge",
+   "year": 2025,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/1581171742228970101.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Quasi Scientist"
+   ],
+   "built_with": [],
+   "likes": 44,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
     "form": [],
     "interaction": [],
     "platform": [],
@@ -155328,38 +155489,38 @@
    "score": 23
   },
   {
-   "id": "hackaday:178997",
-   "title": "BioAmp EXG Pill v1.0b",
-   "tagline": "BioPotential amplification on your finger tip!",
+   "id": "hackaday:202170",
+   "title": "BEZICRON",
+   "tagline": "A 3dprinted electro-mechechical clock with flexible digits",
    "description": "",
-   "url": "https://hackaday.io/project/178997-bioamp-exg-pill-v10b",
+   "url": "https://hackaday.io/project/202170-bezicron",
    "source": "hackaday",
-   "event_id": "hackaday-prize2021",
+   "event_id": "hackaday-one-hertz-challenge",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
+   "event_name": "One Hertz Challenge",
+   "year": 2025,
    "awards": [],
    "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/9024171629656182266.png",
+   "image": "https://cdn.hackaday.io/images/resize/600x600/6676411736481580032.JPG",
    "video": null,
    "repo": null,
    "links": [],
    "team": [
-    "Deepak Khatri"
+    "ekaggrat singh kalsi"
    ],
    "built_with": [],
-   "likes": 93,
+   "likes": 89,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-04",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
-    "domain": [
-     "health"
+    "domain": [],
+    "form": [
+     "gadget"
     ],
-    "form": [],
     "interaction": [],
     "platform": [],
     "ai": [],
@@ -155410,47 +155571,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:198371",
-   "title": "Blinkencap",
-   "tagline": "The world s most difficult to manufacture blinkenlight.\r\nSAO using the massive overkill that is an ASIC to control a single RGB LED.",
-   "description": "",
-   "url": "https://hackaday.io/project/198371-blinkencap",
-   "source": "hackaday",
-   "event_id": "hackaday-supercon-8-sao-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Supercon 8 Add-On Contest",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/1734611728502988959.png",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Pat Deegan"
-   ],
-   "built_with": [],
-   "likes": 8,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-11-25",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "hackaday:169140",
    "title": "Blinkencard - Pocket Altair 8800",
    "tagline": "'70s microcomputer meets '80s handheld game",
@@ -155486,6 +155606,49 @@
      "gadget"
     ],
     "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:192538",
+   "title": "Blockchain Camera",
+   "tagline": "A photo taken with this camera will instantly become a NFT.\r\nThis camera aims to prove with blockchain that a photo was taken with a camera.",
+   "description": "",
+   "url": "https://hackaday.io/project/192538-blockchain-camera",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/4675931694269232746.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Human Controller"
+   ],
+   "built_with": [],
+   "likes": 26,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "vision-gesture"
+    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -155993,6 +156156,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:196281",
+   "title": "Cardware synthesizer",
+   "tagline": "stm8 one octave synth with",
+   "description": "",
+   "url": "https://hackaday.io/project/196281-cardware-synthesizer",
+   "source": "hackaday",
+   "event_id": "hackaday-2024-business-card-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Business Card Contest 2024",
+   "year": 2024,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/200171717363898208.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "The-Devil-Itself"
+   ],
+   "built_with": [],
+   "likes": 18,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "art-music"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "devpost:cd-spoofing-and-overclocking",
    "title": "CD Spoofing and Overclocking",
    "tagline": "Implement CD Red Book audio on a microcontroller to inject our own sound.",
@@ -156176,6 +156380,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:186389",
+   "title": "Climate Resilient Communiti - Power Cube",
+   "tagline": "An attempt at the Climate Resilient Community challenge, featuring a self-powered Pi or ESP in a compact cube design.",
+   "description": "",
+   "url": "https://hackaday.io/project/186389-climate-resilient-communiti-power-cube",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/2136861660671291984.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Tanguy"
+   ],
+   "built_with": [],
+   "likes": 16,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "devpost:common-sense-hlz12v",
    "title": "Common Sense",
    "tagline": "IoT Agent/Server Framework for Horizontal/Vertical scaling with an approach to sensing from common buses and protocols.",
@@ -156304,6 +156549,45 @@
     "domain": [
      "games-fun"
     ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:204482",
+   "title": "CPU running Basic",
+   "tagline": "Celebrating 50 years of Tiny Basic by implementing a custom micro-coded 16/32-bit CPU that executes it directly (up to 100MHz)",
+   "description": "",
+   "url": "https://hackaday.io/project/204482-cpu-running-basic",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/8802881773332154672.PNG",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "zpekic"
+   ],
+   "built_with": [],
+   "likes": 13,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
     "form": [],
     "interaction": [],
     "platform": [],
@@ -157310,47 +157594,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:187559",
-   "title": "DIY Power for all - OwnTech",
-   "tagline": "A fully open-source digital power electronics technology framework for fast prototyping switch-mode power supplies",
-   "description": "",
-   "url": "https://hackaday.io/project/187559-diy-power-for-all-owntech",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/8538871664887539744.JPG",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Jean Alinei"
-   ],
-   "built_with": [],
-   "likes": 71,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [
-     "tangible"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "hackaday:185994",
    "title": "DIY Retro Audio Player",
    "tagline": "Portable MP3 Player for Music and Audiobooks",
@@ -157638,6 +157881,45 @@
     "domain": [
      "productivity"
     ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:198918",
+   "title": "duckGLOW SAO",
+   "tagline": "SAOs with glowing rubber duckies",
+   "description": "",
+   "url": "https://hackaday.io/project/198918-duckglow-sao",
+   "source": "hackaday",
+   "event_id": "hackaday-supercon-8-sao-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Supercon 8 Add-On Contest",
+   "year": 2024,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/4461131729450935222.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Adrian Studer"
+   ],
+   "built_with": [],
+   "likes": 16,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
     "form": [],
     "interaction": [],
     "platform": [],
@@ -159180,6 +159462,51 @@
    "score": 23
   },
   {
+   "id": "hackaday:185831",
+   "title": "HACKtablet: Crestron TSS-752 Teardown + Rebuild",
+   "tagline": "Tearing down a Crestron display conference room controller, the second. And making it into a CircuitPython device.",
+   "description": "",
+   "url": "https://hackaday.io/project/185831-hacktablet-crestron-tss-752-teardown-rebuild",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/7319721654893571370.jpeg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "kmatch98"
+   ],
+   "built_with": [],
+   "likes": 18,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "home"
+    ],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "light-display"
+    ],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:203452",
    "title": "Ham Radio foxhunt transmitter",
    "tagline": "Ham Radio foxhunt transmitter",
@@ -160586,6 +160913,49 @@
    "score": 23
   },
   {
+   "id": "hackaday:174394",
+   "title": "L2 Camera",
+   "tagline": "Fully manual twin-lens reflex instant film camera",
+   "description": "",
+   "url": "https://hackaday.io/project/174394-l2-camera",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/7903071615183451708.jpeg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Vladimir Gorshenin"
+   ],
+   "built_with": [],
+   "likes": 26,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "vision-gesture"
+    ],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:194245",
    "title": "LangCard",
    "tagline": "A full keyboard development board for learning programming languages such as CircuitPython, MicroPython, C++, uLisp, etc",
@@ -160831,45 +161201,6 @@
      "voice",
      "light-display"
     ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:180219",
-   "title": "Live-A-Little",
-   "tagline": "Live bolder knowing that life does not last forever.",
-   "description": "",
-   "url": "https://hackaday.io/project/180219-live-a-little",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/3933701623435927323.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "John Opsahl"
-   ],
-   "built_with": [],
-   "likes": 42,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -161262,50 +161593,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:180984",
-   "title": "Low-cost seismograph using optical mouse",
-   "tagline": "Hack an optical mouse to detect seismic vibrations with a simple laser source, a hacked mouse lens and a physical cantilever arm setup.",
-   "description": "",
-   "url": "https://hackaday.io/project/180984-low-cost-seismograph-using-optical-mouse",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/6438011627555981800.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Subir Bhaduri"
-   ],
-   "built_with": [],
-   "likes": 36,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [
-     "arm-manipulator"
-    ],
-    "interaction": [
-     "haptic",
-     "ambient"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "hackaday:196111",
    "title": "LTE Business card",
    "tagline": "The idea is - a business card which is pre-programmed and will call to the business owner and you can talk from business card itself.",
@@ -161339,6 +161626,45 @@
     "interaction": [
      "voice"
     ],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:204632",
+   "title": "Lunar Lander for the PDP-1",
+   "tagline": "My PDP-1 Replica (PiDP-1) from Obsolescence Guaranteed has arrived and I want to do something cool with it.",
+   "description": "",
+   "url": "https://hackaday.io/project/204632-lunar-lander-for-the-pdp-1",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/3355031764982885039.png",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Michael Gardi"
+   ],
+   "built_with": [],
+   "likes": 14,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -161502,47 +161828,6 @@
     "interaction": [
      "tangible"
     ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:184598",
-   "title": "Maker Your Own Professional  Bench Power Supply",
-   "tagline": "Maker Your Own DIY Professional  Bench Power Supply Using A Old Computer PSU.",
-   "description": "",
-   "url": "https://hackaday.io/project/184598-maker-your-own-professional-bench-power-supply",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/3019171648475864298.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Mukesh Sankhla"
-   ],
-   "built_with": [],
-   "likes": 146,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [],
-    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -162066,49 +162351,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:181257",
-   "title": "Mini Hyperloop - Magnetic Levitation Train",
-   "tagline": "Magnetically Levitating and driving small scale version of a Hyperloop",
-   "description": "",
-   "url": "https://hackaday.io/project/181257-mini-hyperloop-magnetic-levitation-train",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/8492621693350050976.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Adrian Prinz"
-   ],
-   "built_with": [],
-   "likes": 49,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "mobility"
-    ],
-    "form": [],
-    "interaction": [
-     "tangible"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "hackaday:197769",
    "title": "Mini OLED SAO",
    "tagline": "A 0.66\" I2C OLED display as a Simple Add-on.",
@@ -162358,6 +162600,47 @@
    ],
    "built_with": [],
    "likes": 15,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-04",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "tools-industry"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:181065",
+   "title": "Modular differential probe",
+   "tagline": "100 MHz differential probe for oscilloscopes, with modular accessories to suit both high and low voltage use.",
+   "description": "",
+   "url": "https://hackaday.io/project/181065-modular-differential-probe",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/157611628157555514.png",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Petteri Aimonen"
+   ],
+   "built_with": [],
+   "likes": 39,
    "stars": 0,
    "comments": 0,
    "lang": "en",
@@ -163133,6 +163416,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:196439",
+   "title": "NoiseCard",
+   "tagline": "Solar-powered decibel measuring business card",
+   "description": "",
+   "url": "https://hackaday.io/project/196439-noisecard",
+   "source": "hackaday",
+   "event_id": "hackaday-2024-business-card-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Business Card Contest 2024",
+   "year": 2024,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/3328371717965203245.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Clyne"
+   ],
+   "built_with": [],
+   "likes": 28,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:191882",
    "title": "North American Cyberarms Cyberdeck",
    "tagline": "Cyberdeck from an old pistol case for the 2023 contest",
@@ -163244,6 +163568,49 @@
     ],
     "form": [],
     "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:191229",
+   "title": "OHMni-Stick",
+   "tagline": "Ultra Low Force and Displacement Assistive Tech Joystick",
+   "description": "",
+   "url": "https://hackaday.io/project/191229-ohmni-stick",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/4777121684985196906.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "oneohm"
+   ],
+   "built_with": [],
+   "likes": 25,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "accessibility"
+    ],
+    "form": [],
+    "interaction": [
+     "tangible"
+    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -163613,19 +163980,19 @@
    "score": 23
   },
   {
-   "id": "hackaday:191213",
-   "title": "OpenMotion",
-   "tagline": "low-cost, modular motion stages",
+   "id": "hackaday:185224",
+   "title": "OpenDendrometer",
+   "tagline": "monitor the health of trees and fruit",
    "description": "",
-   "url": "https://hackaday.io/project/191213-openmotion",
+   "url": "https://hackaday.io/project/185224-opendendrometer",
    "source": "hackaday",
-   "event_id": "hackaday-prize2023",
+   "event_id": "hackaday-prize2022",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
    "awards": [],
    "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/9702751689911693145.jpg",
+   "image": "https://cdn.hackaday.io/images/resize/600x600/6024611666294529585.jpg",
    "video": null,
    "repo": null,
    "links": [],
@@ -163633,7 +164000,7 @@
     "John Opsahl"
    ],
    "built_with": [],
-   "likes": 13,
+   "likes": 55,
    "stars": 0,
    "comments": 0,
    "lang": "en",
@@ -163641,9 +164008,14 @@
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
-    "domain": [],
+    "domain": [
+     "health",
+     "food-agri"
+    ],
     "form": [],
-    "interaction": [],
+    "interaction": [
+     "ambient"
+    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -164163,6 +164535,51 @@
     "form": [],
     "interaction": [],
     "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:20937",
+   "title": "Pi0CKET - Clicker",
+   "tagline": "To get the true Pi zero experience in your pocket, we are gonna need some buttons!!",
+   "description": "",
+   "url": "https://hackaday.io/project/20937-pi0cket-clicker",
+   "source": "hackaday",
+   "event_id": "hackaday-cyberdeck-2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Cyberdeck Contest 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/8524101691399673534.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "moosepr"
+   ],
+   "built_with": [],
+   "likes": 84,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "tangible"
+    ],
+    "platform": [
+     "raspberry-pi"
+    ],
     "ai": [],
     "fab": []
    },
@@ -164975,47 +165392,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:184850",
-   "title": "Printon Turbine - 3D printed pelton turbine",
-   "tagline": "A mostly 3D printed pelton turbine",
-   "description": "",
-   "url": "https://hackaday.io/project/184850-printon-turbine-3d-printed-pelton-turbine",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/9266251650992774194.png",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Fabian"
-   ],
-   "built_with": [],
-   "likes": 30,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": [
-     "3d-print"
-    ]
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "devpost:project-resonance-qvogu7",
    "title": "Project Resonance",
    "tagline": "Project Resonance is a wearable fall detector using accelerometer and heart-rate data to alert caregivers via haptic feedback, with zero internet dependency.",
@@ -165074,51 +165450,6 @@
     "fab": [
      "3d-print"
     ]
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:180023",
-   "title": "pxlBlck - An unobtrusive home information display",
-   "tagline": "A multifunctional home display and optical notification system for everyone",
-   "description": "",
-   "url": "https://hackaday.io/project/180023-pxlblck-an-unobtrusive-home-information-display",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/9624851622046745218.JPG",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Fabian"
-   ],
-   "built_with": [],
-   "likes": 41,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-11-30",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "home"
-    ],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
    },
    "award_tier": 0,
    "score": 23
@@ -165210,45 +165541,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:185133",
-   "title": "Rave in a briefcase",
-   "tagline": "Thrifted briefcase, dumpster dived rails, electronics out of an old skiff, panel lasercutted out of a broken frame",
-   "description": "",
-   "url": "https://hackaday.io/project/185133-rave-in-a-briefcase",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/7101211652098346867.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Tillo"
-   ],
-   "built_with": [],
-   "likes": 27,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "hackaday:168014",
    "title": "RC-Z8BASIC: a Z8 BASIC/DEBUG homebrew computer",
    "tagline": "Some months ago I found a \"forgotten\" Z8 BASIC/DEBUG (Z8671 aka Z0867108) MCU, so I decided to give it a new \"home\" (a board...)",
@@ -165281,6 +165573,50 @@
      "home"
     ],
     "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:205276",
+   "title": "RCKid",
+   "tagline": "The first truly personal device for kids — designed to grow with them from drawing sprites to writing C++",
+   "description": "",
+   "url": "https://hackaday.io/project/205276-rckid",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/6193711773785797843.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Zduka"
+   ],
+   "built_with": [],
+   "likes": 8,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "education",
+     "art-music"
+    ],
+    "form": [
+     "gadget"
+    ],
     "interaction": [],
     "platform": [],
     "ai": [],
@@ -165667,49 +166003,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:197034",
-   "title": "Retro Racing Game on a 16x2 Character LCD",
-   "tagline": "Implementing an animated classical game on 1602 character LCD.",
-   "description": "",
-   "url": "https://hackaday.io/project/197034-retro-racing-game-on-a-16x2-character-lcd",
-   "source": "hackaday",
-   "event_id": "hackaday-tiny-games-challenge",
-   "series_id": "hackaday-prize",
-   "event_name": "Tiny Games Challenge",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/999991721671712114.png",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "arduinocelentano"
-   ],
-   "built_with": [],
-   "likes": 19,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-02",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "games-fun"
-    ],
-    "form": [],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "hackaday:202970",
    "title": "Retro Terminal Control Panel for Bartop Arcade Cab",
    "tagline": "A modular, swappable control panel which transforms my bartop arcade cabinet into a retro-styled terminal and computer emulator",
@@ -165931,37 +166224,41 @@
    "score": 23
   },
   {
-   "id": "hackaday:190977",
-   "title": "Roktrack - Pylon Guided Mower",
-   "tagline": "A mower not only for your yard, but also for your community.",
+   "id": "hackaday:202450",
+   "title": "Rimer SBC",
+   "tagline": "A real single-board computer: complete stand-alone Cortex-M4 playground.\r\nBased on ATSAMD51J20A, with 320x240 LCD and 40-key keyboard.",
    "description": "",
-   "url": "https://hackaday.io/project/190977-roktrack-pylon-guided-mower",
+   "url": "https://hackaday.io/project/202450-rimer-sbc",
    "source": "hackaday",
-   "event_id": "hackaday-prize2023",
+   "event_id": "hackaday-retro-computing-contest",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
    "awards": [],
    "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/8247621694530457224.jpg",
+   "image": "https://cdn.hackaday.io/images/resize/600x600/3709341739850032557.tiff",
    "video": null,
    "repo": null,
    "links": [],
    "team": [
-    "Yuta Suito"
+    "Sergey"
    ],
    "built_with": [],
-   "likes": 65,
+   "likes": 55,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-05",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
     "domain": [],
-    "form": [],
-    "interaction": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "light-display"
+    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -166797,6 +167094,45 @@
    "score": 23
   },
   {
+   "id": "hackaday:186309",
+   "title": "Simple Universal Modem",
+   "tagline": "Can it save audio? It can save data too!",
+   "description": "",
+   "url": "https://hackaday.io/project/186309-simple-universal-modem",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/9558041666086922601.jpeg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Anders Nielsen"
+   ],
+   "built_with": [],
+   "likes": 43,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:194587",
    "title": "Single Chip Computer",
    "tagline": "Simple Single Chip Computer running MCS BASIC-52 with wireless connectivity between PC or Phone. No external crystal, latch or RAM required!",
@@ -166969,6 +167305,47 @@
     "platform": [
      "arduino"
     ],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:191412",
+   "title": "Smart Garden",
+   "tagline": "Gardening Made Smarter, Easier, and Greener!",
+   "description": "",
+   "url": "https://hackaday.io/project/191412-smart-garden",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/8079681685891831394.JPG",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Jon"
+   ],
+   "built_with": [],
+   "likes": 34,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "food-agri"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -167577,6 +167954,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:185640",
+   "title": "SolarSens - 3D printable solar weatherstation",
+   "tagline": "A 3D printable modular wifi weatherstation.",
+   "description": "",
+   "url": "https://hackaday.io/project/185640-solarsens-3d-printable-solar-weatherstation",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/6131861654015538851.png",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Fabian"
+   ],
+   "built_with": [],
+   "likes": 44,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:204019",
    "title": "SolMate",
    "tagline": "a sleek, solar-powered charger that keeps your devices energized wherever you roam",
@@ -168146,6 +168564,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:185991",
+   "title": "The 8bit keyboard.",
+   "tagline": "This keyboard inputs characters in 8bits.",
+   "description": "",
+   "url": "https://hackaday.io/project/185991-the-8bit-keyboard",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/8793901655727025202.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "HIGEDARUMA"
+   ],
+   "built_with": [],
+   "likes": 23,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:196598",
    "title": "The [original] AI Business Card",
    "tagline": "Remaking my business card to run Eliza on a cheap ARM SOC.",
@@ -168679,6 +169138,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:191290",
+   "title": "The simplest 4-bit RISC CPU",
+   "tagline": "In this project, I built a very simple 4 bit RISC CPU.\r\n*Sponsored by PCBway",
+   "description": "",
+   "url": "https://hackaday.io/project/191290-the-simplest-4-bit-risc-cpu",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/9826271685218131016.png",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Mars"
+   ],
+   "built_with": [],
+   "likes": 25,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": [
+     "pcb-design"
+    ]
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:191818",
    "title": "The Solar Box",
    "tagline": "A cyberdeck housed in a bamboo clamshell case and powered with solar engery",
@@ -168712,49 +169212,6 @@
     ],
     "form": [
      "gadget"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:185691",
-   "title": "The Trash Printer - Version 3",
-   "tagline": "An open-source, low-cost, large-format 3D printer that can print directly from shredded plastic trash instead of filament",
-   "description": "",
-   "url": "https://hackaday.io/project/185691-the-trash-printer-version-3",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/6327351654226121140.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Sam Smith"
-   ],
-   "built_with": [],
-   "likes": 77,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability"
-    ],
-    "form": [
-     "machine"
     ],
     "interaction": [],
     "platform": [],
@@ -169473,6 +169930,47 @@
    "score": 23
   },
   {
+   "id": "hackaday:192333",
+   "title": "UHAB - Cyberdeck",
+   "tagline": "This cyberdeck build is the control center of the shore. It will connect to our underwater habitat, providing comms and power.",
+   "description": "",
+   "url": "https://hackaday.io/project/192333-uhab-cyberdeck",
+   "source": "hackaday",
+   "event_id": "hackaday-cyberdeck-2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Cyberdeck Contest 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/5481461692060947765.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Marius Venø Bendsen"
+   ],
+   "built_with": [],
+   "likes": 14,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "tools-industry"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
    "id": "hackaday:192375",
    "title": "Ultra Low-powered Linux Computer using MCU",
    "tagline": "A portable computer that runs on a Linux operating system can fit in your pocket.",
@@ -169537,6 +170035,45 @@
    "comments": 0,
    "lang": "en",
    "first_seen": "2026-11-20",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 23
+  },
+  {
+   "id": "hackaday:186829",
+   "title": "UltraTower",
+   "tagline": "Grow vegetables with ultraponics tower",
+   "description": "",
+   "url": "https://hackaday.io/project/186829-ultratower",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": "https://cdn.hackaday.io/images/resize/600x600/4088341665233689358.jpg",
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "J Gleyzes"
+   ],
+   "built_with": [],
+   "likes": 60,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-05",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
@@ -169856,38 +170393,38 @@
    "score": 23
   },
   {
-   "id": "hackaday:203457",
-   "title": "Valvano Clock",
-   "tagline": "There are 86,400 seconds in a day....",
+   "id": "hackaday:206568",
+   "title": "Vacuum Tube Computer",
+   "tagline": "This is an 8 bit vacuum tube computer I built using recycled 1950s Vacuum Tubes I found in Eastern Europe a few years ago.",
    "description": "",
-   "url": "https://hackaday.io/project/203457-valvano-clock",
+   "url": "https://hackaday.io/project/206568-vacuum-tube-computer",
    "source": "hackaday",
-   "event_id": "hackaday-one-hertz-challenge",
+   "event_id": "hackaday-retro-computing-contest",
    "series_id": "hackaday-prize",
-   "event_name": "One Hertz Challenge",
-   "year": 2025,
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
    "awards": [],
    "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/7770161751858574444.jpg",
+   "image": "https://cdn.hackaday.io/images/resize/600x600/5801431788345336881.png",
    "video": null,
    "repo": null,
    "links": [],
    "team": [
-    "danjovic"
+    "Mike"
    ],
    "built_with": [],
-   "likes": 14,
+   "likes": 26,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-11-26",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
+    "domain": [
+     "home"
     ],
+    "form": [],
     "interaction": [],
     "platform": [],
     "ai": [],
@@ -169932,47 +170469,6 @@
     "interaction": [
      "light-display"
     ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:186086",
-   "title": "Vectron 65 Plus",
-   "tagline": "A 6502 CPU-based computer with keyboard support that can run BASIC. It is highly extensible via 32 GPIO pins.",
-   "description": "",
-   "url": "https://hackaday.io/project/186086-vectron-65-plus",
-   "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/7716921656333309514.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Nick Bild"
-   ],
-   "built_with": [],
-   "likes": 8,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -170091,50 +170587,6 @@
     "ai": [
      "llm"
     ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:197669",
-   "title": "Video Button SAO",
-   "tagline": "Building a SAO with off-the-shelf parts and hot glue",
-   "description": "",
-   "url": "https://hackaday.io/project/197669-video-button-sao",
-   "source": "hackaday",
-   "event_id": "hackaday-supercon-8-sao-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Supercon 8 Add-On Contest",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/1815071730526613311.jpg",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Ben Combee"
-   ],
-   "built_with": [],
-   "likes": 12,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-11-25",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [
-     "smart-object",
-     "gadget"
-    ],
-    "interaction": [
-     "tangible"
-    ],
-    "platform": [],
-    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -170455,45 +170907,6 @@
    "score": 23
   },
   {
-   "id": "hackaday:179970",
-   "title": "WiFi Wart",
-   "tagline": "The WiFi Wart is a wall charger with a monster inside.",
-   "description": "",
-   "url": "https://hackaday.io/project/179970-wifi-wart",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/8967431623861228433.png",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Machinehum (Ryan Walker)"
-   ],
-   "built_with": [],
-   "likes": 40,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-02",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
    "id": "devpost:makeuoft_wildfirepredictor",
    "title": "Wildfire Predictor",
    "tagline": "MakeUofT project, uses temperature, light and humidity information and processes into a machine learning model to predict future wildfires.",
@@ -170557,49 +170970,6 @@
      "classic-ml"
     ],
     "fab": []
-   },
-   "award_tier": 0,
-   "score": 23
-  },
-  {
-   "id": "hackaday:184849",
-   "title": "WinDIY_2 - Horizontal Axis Wind Turbine",
-   "tagline": "Another mostly 3D printed windturbine",
-   "description": "",
-   "url": "https://hackaday.io/project/184849-windiy2-horizontal-axis-wind-turbine",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": "https://cdn.hackaday.io/images/resize/600x600/5112431651254750833.png",
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Fabian"
-   ],
-   "built_with": [],
-   "likes": 43,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": [
-     "3d-print"
-    ]
    },
    "award_tier": 0,
    "score": 23
@@ -177616,51 +177986,6 @@
    "score": 22
   },
   {
-   "id": "hackaday:180843",
-   "title": "TapV2",
-   "tagline": "ESP32-Pico based, sensor-packed, kinda-silly wearable for not-every-day use!",
-   "description": "",
-   "url": "https://hackaday.io/project/180843-tapv2",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Xasin"
-   ],
-   "built_with": [],
-   "likes": 26,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 6,
-   "facets": {
-    "domain": [
-     "games-fun"
-    ],
-    "form": [
-     "wearable"
-    ],
-    "interaction": [],
-    "platform": [
-     "esp32"
-    ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 22
-  },
-  {
    "id": "devpost:tele-operated-robot-for-assistance-in-hazardous-environments",
    "title": "Tele Operated Robot for assistance in hazardous environments",
    "tagline": "To eliminate hazardous work and conditions , we propose a teleoperated solution where the operator can control the robot remotely and work safely.",
@@ -178696,6 +179021,50 @@
    "score": 21
   },
   {
+   "id": "hackaday:185329",
+   "title": "3D printing in wood",
+   "tagline": "Using wood waste to create 3D prints",
+   "description": "",
+   "url": "https://hackaday.io/project/185329-3d-printing-in-wood",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Yvo de Haas"
+   ],
+   "built_with": [],
+   "likes": 25,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": [
+     "3d-print",
+     "textile-craft"
+    ]
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "devpost:alarm-x",
    "title": "Alarm-X",
    "tagline": "Rise to the Extreme!",
@@ -179211,6 +179580,50 @@
    "score": 21
   },
   {
+   "id": "hackaday:181205",
+   "title": "Assistive Robotic Manipulator and 6-DoF Controller",
+   "tagline": "A low-cost, 3D printable assistive robotic arm prototype.",
+   "description": "",
+   "url": "https://hackaday.io/project/181205-assistive-robotic-manipulator-and-6-dof-controller",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Michael Laffin"
+   ],
+   "built_with": [],
+   "likes": 30,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "accessibility"
+    ],
+    "form": [
+     "arm-manipulator",
+     "gadget"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "devpost:automato-n89ogb",
    "title": "AuTomato",
    "tagline": "A smart vending machine for all your produce needs.",
@@ -179302,6 +179715,51 @@
    "facets": {
     "domain": [],
     "form": [],
+    "interaction": [
+     "ambient"
+    ],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
+   "id": "hackaday:180015",
+   "title": "Autonomous UV Robot with SLAM",
+   "tagline": "The affordable autonomous robot provides localization and mapping facilities and safely navigates the robot through the environment.",
+   "description": "",
+   "url": "https://hackaday.io/project/180015-autonomous-uv-robot-with-slam",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Alex M Sunny"
+   ],
+   "built_with": [],
+   "likes": 20,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [
+     "mobile-robot"
+    ],
     "interaction": [
      "ambient"
     ],
@@ -179410,6 +179868,47 @@
    "score": 21
   },
   {
+   "id": "hackaday:190336",
+   "title": "Badminton ACE Shuttle Launcher",
+   "tagline": "A badminton shuttlecock launching robot.",
+   "description": "",
+   "url": "https://hackaday.io/project/190336-badminton-ace-shuttle-launcher",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Peter Sinclair"
+   ],
+   "built_with": [],
+   "likes": 27,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [
+     "machine"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "hackaday:181449",
    "title": "Basic Farm Robot 2021",
    "tagline": "Minimal 'no frills' development platform for farm robots",
@@ -179486,6 +179985,51 @@
     "interaction": [],
     "platform": [],
     "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
+   "id": "hackaday:187089",
+   "title": "Beehive Monitoring and Tracking",
+   "tagline": "Add and monitor sensors in a beehive to follow bees life.",
+   "description": "",
+   "url": "https://hackaday.io/project/187089-beehive-monitoring-and-tracking",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Gouttebroze"
+   ],
+   "built_with": [],
+   "likes": 15,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "food-agri"
+    ],
+    "form": [],
+    "interaction": [
+     "ambient"
+    ],
+    "platform": [],
+    "ai": [
+     "cv"
+    ],
     "fab": []
    },
    "award_tier": 0,
@@ -179753,6 +180297,45 @@
     "ai": [
      "cv"
     ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
+   "id": "hackaday:180394",
+   "title": "breadWare",
+   "tagline": "A jumperless breadboard",
+   "description": "",
+   "url": "https://hackaday.io/project/180394-breadware",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Kevin Santo Cappuccio"
+   ],
+   "built_with": [],
+   "likes": 83,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -180090,94 +180673,6 @@
    "score": 21
   },
   {
-   "id": "hackaday:175489",
-   "title": "CHANGER - a toolchanger new interpreted",
-   "tagline": "CHANGER -  a motion system which can be used for advanced 3D-Printing with up to four materials, PnP, PCB-Milling, Layer inspection, etc...",
-   "description": "",
-   "url": "https://hackaday.io/project/175489-changer-a-toolchanger-new-interpreted",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Simon Wirz"
-   ],
-   "built_with": [],
-   "likes": 42,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [
-     "board"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:180171",
-   "title": "ChatGPT Robot Kit: Unlock your AI Dream Job",
-   "tagline": "ChatGPT+Gemini+Claude | Open Source | ROS2 | Assembly within 1 hour | Quickstart",
-   "description": "",
-   "url": "https://hackaday.io/project/180171-chatgpt-robot-kit-unlock-your-ai-dream-job",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Afreez Gan"
-   ],
-   "built_with": [],
-   "likes": 213,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [
-     "ros"
-    ],
-    "ai": [
-     "llm"
-    ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
    "id": "devpost:placeholder-05px96",
    "title": "Chord Clamp",
    "tagline": "Need a Placeholder? Try Strumming with Chord Clamp!",
@@ -180280,49 +180775,6 @@
      "llm"
     ],
     "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:180588",
-   "title": "CM6 - Compliant 3D printed robotic arm",
-   "tagline": "Cheap, Open-source, safe, and compliant 6 - Axis 3d printed robotic arm based on Quasi direct drive BLDC drives.",
-   "description": "",
-   "url": "https://hackaday.io/project/180588-cm6-compliant-3d-printed-robotic-arm",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Petar Crnjak"
-   ],
-   "built_with": [],
-   "likes": 109,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "arm-manipulator"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": [
-     "3d-print"
-    ]
    },
    "award_tier": 0,
    "score": 21
@@ -180770,6 +181222,47 @@
    "score": 21
   },
   {
+   "id": "hackaday:192036",
+   "title": "DIY Spin Coater",
+   "tagline": "A spin coater is used to spread a thin layer of liquid on a flat surface to a very precise thickness, like photoresist on a PCB.",
+   "description": "",
+   "url": "https://hackaday.io/project/192036-diy-spin-coater",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2023",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Jeroen Delcour"
+   ],
+   "built_with": [],
+   "likes": 40,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [
+     "board"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "devpost:home-drone-security",
    "title": "DroneBox: Plug and play drone security",
    "tagline": "Professional drone based security without the high cost, made for everyone!",
@@ -181200,54 +181693,6 @@
    "score": 21
   },
   {
-   "id": "hackaday:190743",
-   "title": "ESP32 Powered Smart Plant Monitor",
-   "tagline": "With E-Ink display and capacitive, replaceable soil probes",
-   "description": "",
-   "url": "https://hackaday.io/project/190743-esp32-powered-smart-plant-monitor",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Ovidiu"
-   ],
-   "built_with": [],
-   "likes": 18,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "food-agri"
-    ],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "light-display",
-     "haptic"
-    ],
-    "platform": [
-     "esp32"
-    ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
    "id": "devpost:evocalit",
    "title": "Evocalit",
    "tagline": "A memory patter sensor game designed to keep the brains active of those at risk of Alzheimer's.",
@@ -181605,6 +182050,47 @@
    "score": 21
   },
   {
+   "id": "hackaday:181882",
+   "title": "Flexible circuit wind generator",
+   "tagline": "A new way to generate wind energy using only polyester film based flexible circuits",
+   "description": "",
+   "url": "https://hackaday.io/project/181882-flexible-circuit-wind-generator",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Stuart MacKenzie"
+   ],
+   "built_with": [],
+   "likes": 51,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "hackaday:176053",
    "title": "FM Receiver/Radio using Arduino and TEA5767",
    "tagline": "A Digital FM Receiver with Arduino (Including 3W+3W Class-D Stereo Amplifier)",
@@ -181691,47 +182177,6 @@
     "platform": [
      "raspberry-pi"
     ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:181453",
-   "title": "Green BMS",
-   "tagline": "Open source Bluetooth Smart Battery Management System",
-   "description": "",
-   "url": "https://hackaday.io/project/181453-green-bms",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Sergio Ghirardelli"
-   ],
-   "built_with": [],
-   "likes": 39,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "sustainability"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -182839,6 +183284,49 @@
    "score": 21
   },
   {
+   "id": "hackaday:180723",
+   "title": "KEEP CLEAR",
+   "tagline": "Bicycle rear warning sign activated by ultra sonic sensor",
+   "description": "",
+   "url": "https://hackaday.io/project/180723-keep-clear",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "GOAT INDUSTRIES"
+   ],
+   "built_with": [],
+   "likes": 20,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "mobility"
+    ],
+    "form": [
+     "vehicle"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "devpost:kestral-desk",
    "title": "Kestral Desk",
    "tagline": "AI finance team for a $137M drone maker: checks every invoice and paycheck, can't move a dollar on its own, and learns the company's unwritten rules. 20/20 problems caught, 41% fewer escalations.",
@@ -183145,6 +183633,49 @@
    "score": 21
   },
   {
+   "id": "hackaday:204229",
+   "title": "Loko IoT Data Collection Station — Solar Powered",
+   "tagline": "Open-source LoRa station for IoT — receives sensor data via LoRa and forwards it to the internet over 4G/LTE.",
+   "description": "",
+   "url": "https://hackaday.io/project/204229-loko-iot-data-collection-station-solar-powered",
+   "source": "hackaday",
+   "event_id": "hackaday-green-powered-challenge",
+   "series_id": "hackaday-prize",
+   "event_name": "Green Powered Challenge",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Akio Sato"
+   ],
+   "built_with": [],
+   "likes": 21,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [],
+    "interaction": [
+     "ambient"
+    ],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "github:samethanmathew/lola_autonomous-3d-mapping-robot",
    "title": "LOLA Autonomous 3D Mapping Robot",
    "tagline": "This repository contains our team’s project for the 2026 Build18 event. The system leverages LiDAR, SLAM, and CUT3R to autonomously reconstruct detailed 3D models of indoor environments.",
@@ -183193,50 +183724,6 @@
     "fab": [
      "3d-print"
     ]
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:179843",
-   "title": "Low cost Augmented Reality VR for microcontroller",
-   "tagline": "Optimized for use microcontrollers and SPI displays\r\npopular ST7789 1.3\" IPS 240x240\r\nFEEL LIKE IRON MAN !!!!!",
-   "description": "",
-   "url": "https://hackaday.io/project/179843-low-cost-augmented-reality-vr-for-microcontroller",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "bobricius"
-   ],
-   "built_with": [],
-   "likes": 95,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "xr",
-     "gadget"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
    },
    "award_tier": 0,
    "score": 21
@@ -183327,49 +183814,6 @@
      "esp32",
      "arduino"
     ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:172400",
-   "title": "Make It So! The Star Trek TNG Mini Display",
-   "tagline": "A microcontroller-based Star Trek TNG operational display",
-   "description": "",
-   "url": "https://hackaday.io/project/172400-make-it-so-the-star-trek-tng-mini-display",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Darian Johnson"
-   ],
-   "built_with": [],
-   "likes": 48,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -183857,47 +184301,6 @@
    "score": 21
   },
   {
-   "id": "hackaday:181689",
-   "title": "Modular Open Source Humanoid AI Robot",
-   "tagline": "All the sections required to make a full size humanoid robot with integrated AI models - an open source response to corporate robots",
-   "description": "",
-   "url": "https://hackaday.io/project/181689-modular-open-source-humanoid-ai-robot",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "therobotstudio"
-   ],
-   "built_with": [],
-   "likes": 25,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "mobile-robot"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
    "id": "hackaday:181347",
    "title": "mutantC V4 - Easy to Build, Modular Handheld PC",
    "tagline": "A small Handheld PC with a physical 56 key keyboard, 4inch Display and Expansion header for add-on boards (Like Arduino Shield).",
@@ -184154,47 +184557,6 @@
     "form": [],
     "interaction": [],
     "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:180407",
-   "title": "Neotron Pico",
-   "tagline": "A microATX motherboard that uses a Raspberry Pi Pico as the CPU. SuperVGA output, stereo audio, a BIOS written in Rust and not much RAM!",
-   "description": "",
-   "url": "https://hackaday.io/project/180407-neotron-pico",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Jonathan 'theJPster' Pallant"
-   ],
-   "built_with": [],
-   "likes": 25,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [
-     "raspberry-pi"
-    ],
     "ai": [],
     "fab": []
    },
@@ -184534,6 +184896,96 @@
    "score": 21
   },
   {
+   "id": "hackaday:185130",
+   "title": "Open Concentrating PV Solar Tracker Controller",
+   "tagline": "Achieve better than 0.1° sun tracking accuracy with a compass a tilt sensor and a shading beam sun sensor.",
+   "description": "",
+   "url": "https://hackaday.io/project/185130-open-concentrating-pv-solar-tracker-controller",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Ruediger F. Loeckenhoff"
+   ],
+   "built_with": [],
+   "likes": 24,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "ambient"
+    ],
+    "platform": [],
+    "ai": [
+     "cv"
+    ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
+   "id": "hackaday:181875",
+   "title": "Open6X robot arm",
+   "tagline": "open source, 3d printed, 6-axis robot arm",
+   "description": "",
+   "url": "https://hackaday.io/project/181875-open6x-robot-arm",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "James Kariuki"
+   ],
+   "built_with": [],
+   "likes": 35,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [],
+    "form": [
+     "arm-manipulator"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": [
+     "3d-print"
+    ]
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
    "id": "devpost:ml-blockchain-training-research-development-rover",
    "title": "OpenAI Gym: Martian Rover Dynamic Environment",
    "tagline": "OpenAI Gym is a standard framework for training reinforcement learning (RL) agents (i.e. virtual robots) in different environments. We created a dynamic environment as a new RL benchmark.",
@@ -184617,6 +185069,47 @@
    "hw_score": 3,
    "facets": {
     "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
+   "id": "hackaday:179969",
+   "title": "Ozirma - near infrared spectrometer",
+   "tagline": "A small infrared spectrometer to help plastic recycling. Dedicated to micro-factories around the world.",
+   "description": "",
+   "url": "https://hackaday.io/project/179969-ozirma-near-infrared-spectrometer",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Vivien Henry"
+   ],
+   "built_with": [],
+   "likes": 39,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "sustainability"
+    ],
     "form": [],
     "interaction": [],
     "platform": [],
@@ -184744,48 +185237,6 @@
     "ai": [
      "cv"
     ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:180154",
-   "title": "PCB for HandWired Keyboards",
-   "tagline": "Ergonomic typing, back in style",
-   "description": "",
-   "url": "https://hackaday.io/project/180154-pcb-for-handwired-keyboards",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Pedro Barbero"
-   ],
-   "built_with": [],
-   "likes": 31,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget",
-     "board"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -185344,47 +185795,6 @@
      "classic-ml",
      "cv"
     ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:177256",
-   "title": "Put a Raspberry Pi CM4 into an original iPad",
-   "tagline": "Open up a 2010 iPad, remove its logic board, and fabricate a new board based around the Raspberry Pi CM4.",
-   "description": "",
-   "url": "https://hackaday.io/project/177256-put-a-raspberry-pi-cm4-into-an-original-ipad",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Evan"
-   ],
-   "built_with": [],
-   "likes": 133,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [
-     "raspberry-pi"
-    ],
-    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -186571,16 +186981,16 @@
    "score": 21
   },
   {
-   "id": "hackaday:186782",
-   "title": "Solar harvesting Wi-Fi camera",
-   "tagline": "Compact and waterproof camera based on ESP32 usable for short periods of time, powered by solar energy.",
+   "id": "hackaday:182052",
+   "title": "Solar Powered WiFi Weather Station V3.0",
+   "tagline": "ESP32 based Open Source Weather Station",
    "description": "",
-   "url": "https://hackaday.io/project/186782-solar-harvesting-wi-fi-camera",
+   "url": "https://hackaday.io/project/182052-solar-powered-wifi-weather-station-v30",
    "source": "hackaday",
-   "event_id": "hackaday-prize2022",
+   "event_id": "hackaday-prize2021",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
    "awards": [],
    "winner": false,
    "image": null,
@@ -186588,26 +186998,22 @@
    "repo": null,
    "links": [],
    "team": [
-    "alberto nunez"
+    "Open Green Energy"
    ],
    "built_with": [],
-   "likes": 22,
+   "likes": 31,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 3,
    "facets": {
     "domain": [
      "sustainability"
     ],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "vision-gesture"
-    ],
+    "form": [],
+    "interaction": [],
     "platform": [
      "esp32"
     ],
@@ -186695,53 +187101,6 @@
     "platform": [
      "esp32"
     ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:176180",
-   "title": "Spine desk lamp",
-   "tagline": "a project for my work-from-home desk, with CNC cut profiles, addressable LEDs, with tentacle kinematics",
-   "description": "",
-   "url": "https://hackaday.io/project/176180-spine-desk-lamp",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "sebsplane"
-   ],
-   "built_with": [],
-   "likes": 50,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "home",
-     "productivity"
-    ],
-    "form": [
-     "smart-object",
-     "machine"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -187143,101 +187502,6 @@
      "classic-ml"
     ],
     "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:181159",
-   "title": "The 603-200 watch",
-   "tagline": "This watch has 200 leds and an ESP32 pico for superb light shows",
-   "description": "",
-   "url": "https://hackaday.io/project/181159-the-603-200-watch",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "pcadic"
-   ],
-   "built_with": [],
-   "likes": 104,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "art-music"
-    ],
-    "form": [
-     "wearable"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [
-     "esp32"
-    ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 21
-  },
-  {
-   "id": "hackaday:185204",
-   "title": "The Airman Rocket",
-   "tagline": "fin controlled rocket using PID implemented on a teensy 4.1. completely 3d printed airframe, open source educational kit",
-   "description": "",
-   "url": "https://hackaday.io/project/185204-the-airman-rocket",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Hunter Santana"
-   ],
-   "built_with": [],
-   "likes": 15,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 3,
-   "facets": {
-    "domain": [
-     "tools-industry",
-     "education"
-    ],
-    "form": [
-     "drone"
-    ],
-    "interaction": [],
-    "platform": [
-     "mcu-other"
-    ],
-    "ai": [],
-    "fab": [
-     "3d-print"
-    ]
    },
    "award_tier": 0,
    "score": 21
@@ -188020,6 +188284,50 @@
     "platform": [
      "arduino"
     ],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 21
+  },
+  {
+   "id": "hackaday:196507",
+   "title": "Universal CNC controller",
+   "tagline": "Neuron-1 is a universal CNC controller with a plug-and-play system that ensures secure and fast connections.",
+   "description": "",
+   "url": "https://hackaday.io/project/196507-universal-cnc-controller",
+   "source": "hackaday",
+   "event_id": "hackaday-2024-business-card-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Business Card Contest 2024",
+   "year": 2024,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Cortex Automations"
+   ],
+   "built_with": [],
+   "likes": 11,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 3,
+   "facets": {
+    "domain": [
+     "games-fun"
+    ],
+    "form": [
+     "machine",
+     "gadget"
+    ],
+    "interaction": [],
+    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -188864,16 +189172,16 @@
    "score": 20
   },
   {
-   "id": "hackaday:185070",
-   "title": "3D PRINTED PORTABLE WIND TURBINE",
-   "tagline": "A small Portable Wind Turbine, mostly 3D printed!",
+   "id": "hackaday:181021",
+   "title": "3D-printable 1x1x1m 5-axis machine, 3D-printer",
+   "tagline": "Combining the best of both worlds into 1 giant machine.",
    "description": "",
-   "url": "https://hackaday.io/project/185070-3d-printed-portable-wind-turbine",
+   "url": "https://hackaday.io/project/181021-3d-printable-1x1x1m-5-axis-machine-3d-printer",
    "source": "hackaday",
-   "event_id": "hackaday-prize2022",
+   "event_id": "hackaday-prize2021",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
    "awards": [],
    "winner": false,
    "image": null,
@@ -188881,27 +189189,25 @@
    "repo": null,
    "links": [],
    "team": [
-    "adriancubas"
+    "Brian Brocken"
    ],
    "built_with": [],
-   "likes": 388,
+   "likes": 33,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
-    "domain": [
-     "sustainability"
+    "domain": [],
+    "form": [
+     "machine"
     ],
-    "form": [],
     "interaction": [],
     "platform": [],
     "ai": [],
-    "fab": [
-     "3d-print"
-    ]
+    "fab": []
    },
    "award_tier": 0,
    "score": 20
@@ -188938,45 +189244,6 @@
     "domain": [
      "education"
     ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:177988",
-   "title": "68k-MBC: a 3 ICs 68008 homebrew computer",
-   "tagline": "An easy to build homebrew SBC with a 68008 CPU. Two HW options: Lite and Full. Lite allows to build a 3 ICs 68008 system running CP/M-68K.",
-   "description": "",
-   "url": "https://hackaday.io/project/177988-68k-mbc-a-3-ics-68008-homebrew-computer",
-   "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Just4Fun"
-   ],
-   "built_with": [],
-   "likes": 100,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
     "form": [],
     "interaction": [],
     "platform": [],
@@ -189108,15 +189375,15 @@
    "score": 20
   },
   {
-   "id": "hackaday:202330",
-   "title": "AEFC - Ambient Energy Field Converter",
-   "tagline": "Autonomous ambient energy accumulation capable of powering brief data bursts from simple electronics.",
+   "id": "hackaday:203536",
+   "title": "Abstract ATtiny85 Aircraft Sculpture",
+   "tagline": "It just sits there and pretends to be an aircraft at night with a 1hz strobe.",
    "description": "",
-   "url": "https://hackaday.io/project/202330-aefc-ambient-energy-field-converter",
+   "url": "https://hackaday.io/project/203536-abstract-attiny85-aircraft-sculpture",
    "source": "hackaday",
-   "event_id": "hackaday-component-abuse-challenge",
+   "event_id": "hackaday-one-hertz-challenge",
    "series_id": "hackaday-prize",
-   "event_name": "Component Abuse Challenge",
+   "event_name": "One Hertz Challenge",
    "year": 2025,
    "awards": [],
    "winner": false,
@@ -189125,111 +189392,24 @@
    "repo": null,
    "links": [],
    "team": [
-    "Rhea Rae"
+    "The Baiko"
    ],
    "built_with": [],
-   "likes": 38,
+   "likes": 11,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
     "domain": [
-     "sustainability"
-    ],
-    "form": [],
-    "interaction": [
-     "ambient"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:203972",
-   "title": "AI Coding Assistant for Microsoft QBasic",
-   "tagline": "Vibe coding has come to the Microsoft QBasic v1.1 IDE from 1991 with integrated LLM code completions and code generation.",
-   "description": "",
-   "url": "https://hackaday.io/project/203972-ai-coding-assistant-for-microsoft-qbasic",
-   "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Nick Bild"
-   ],
-   "built_with": [],
-   "likes": 13,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [
-     "llm"
-    ],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:191794",
-   "title": "AlgaLite",
-   "tagline": "A living lamp for climate-conscious homes. It uses microalgae to create sustainable light while improving indoor air quality naturally",
-   "description": "",
-   "url": "https://hackaday.io/project/191794-algalite",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Keenan Pinto"
-   ],
-   "built_with": [],
-   "likes": 31,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability",
-     "home"
+     "art-music"
     ],
     "form": [
-     "smart-object"
+     "installation"
     ],
-    "interaction": [
-     "light-display"
-    ],
+    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -190108,47 +190288,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:196281",
-   "title": "Cardware synthesizer",
-   "tagline": "stm8 one octave synth with",
-   "description": "",
-   "url": "https://hackaday.io/project/196281-cardware-synthesizer",
-   "source": "hackaday",
-   "event_id": "hackaday-2024-business-card-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Business Card Contest 2024",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "The-Devil-Itself"
-   ],
-   "built_with": [],
-   "likes": 18,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "art-music"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "hackaday:181629",
    "title": "CB2 micro",
    "tagline": "Perhaps, the cheapest and easiest to build color opensource microcomputer in the world!",
@@ -190292,45 +190431,6 @@
     "fab": [
      "laser"
     ]
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:204482",
-   "title": "CPU running Basic",
-   "tagline": "Celebrating 50 years of Tiny Basic by implementing a custom micro-coded 16/32-bit CPU that executes it directly (up to 100MHz)",
-   "description": "",
-   "url": "https://hackaday.io/project/204482-cpu-running-basic",
-   "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "zpekic"
-   ],
-   "built_with": [],
-   "likes": 13,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
    },
    "award_tier": 0,
    "score": 20
@@ -190480,6 +190580,45 @@
    "score": 20
   },
   {
+   "id": "hackaday:168558",
+   "title": "CyL3D",
+   "tagline": "Rethinking POV : what about 3D?",
+   "description": "",
+   "url": "https://hackaday.io/project/168558-cyl3d",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Alexis"
+   ],
+   "built_with": [],
+   "likes": 24,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
    "id": "devpost:dance-buddy",
    "title": "Dance Buddy™",
    "tagline": "Dance Buddy™ is the perfect way to SPICE up any party. This majestic piece of art sports a portable speaker/ light show combination, with an interactive surprise.",
@@ -190577,6 +190716,45 @@
     "fab": [
      "3d-print"
     ]
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:180779",
+   "title": "DIY Mini UPS for WiFi Router",
+   "tagline": "A DIY uninterrupted power supply that can power up  a WiFi-Router/Modem",
+   "description": "",
+   "url": "https://hackaday.io/project/180779-diy-mini-ups-for-wifi-router",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Open Green Energy"
+   ],
+   "built_with": [],
+   "likes": 45,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
    },
    "award_tier": 0,
    "score": 20
@@ -190720,45 +190898,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:198918",
-   "title": "duckGLOW SAO",
-   "tagline": "SAOs with glowing rubber duckies",
-   "description": "",
-   "url": "https://hackaday.io/project/198918-duckglow-sao",
-   "source": "hackaday",
-   "event_id": "hackaday-supercon-8-sao-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Supercon 8 Add-On Contest",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Adrian Studer"
-   ],
-   "built_with": [],
-   "likes": 16,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "devpost:ducktor",
    "title": "Ducktor",
    "tagline": "We envision a future where AI brings affordable and accessible telehealth to all, via our medical assistant for initial diagnosis/prognosis/home remedies and relaying key vitals.",
@@ -190892,6 +191031,45 @@
     "ai": [
      "classic-ml"
     ],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:203425",
+   "title": "Electronic Jumping Bean",
+   "tagline": "Remember Jumping Beans? They are back - Sort of.",
+   "description": "",
+   "url": "https://hackaday.io/project/203425-electronic-jumping-bean",
+   "source": "hackaday",
+   "event_id": "hackaday-one-hertz-challenge",
+   "series_id": "hackaday-prize",
+   "event_name": "One Hertz Challenge",
+   "year": 2025,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "ExpensivePlasticCrap"
+   ],
+   "built_with": [],
+   "likes": 10,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
     "fab": []
    },
    "award_tier": 0,
@@ -191300,6 +191478,48 @@
    "score": 20
   },
   {
+   "id": "hackaday:184310",
+   "title": "Fresh air automation by RF usb dongle",
+   "tagline": "Wireless USB dongle (868MHz) for home automation to improve the indoor air quality (IAQ)",
+   "description": "",
+   "url": "https://hackaday.io/project/184310-fresh-air-automation-by-rf-usb-dongle",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Marcel"
+   ],
+   "built_with": [],
+   "likes": 27,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "sustainability",
+     "home"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
    "id": "devpost:fridge-assist",
    "title": "Fridge Assist",
    "tagline": "Keep track of everything you have in your fridge, save money, save time and save the environment.",
@@ -191428,91 +191648,6 @@
     "interaction": [
      "ambient"
     ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:190789",
-   "title": "Gen5X Generatively Designed 5-Axis 3D Printer",
-   "tagline": "An educational 5-axis 3D printer that teaches Generative Design, Additive Manufacturing, and 5-Axis Machining.",
-   "description": "",
-   "url": "https://hackaday.io/project/190789-gen5x-generatively-designed-5-axis-3d-printer",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Ric Real"
-   ],
-   "built_with": [],
-   "likes": 40,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "education",
-     "tools-industry"
-    ],
-    "form": [
-     "machine"
-    ],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:176659",
-   "title": "GETULA",
-   "tagline": "Morphing clock",
-   "description": "",
-   "url": "https://hackaday.io/project/176659-getula",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "ekaggrat singh kalsi"
-   ],
-   "built_with": [],
-   "likes": 70,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -191660,51 +191795,6 @@
      "cad",
      "3d-print"
     ]
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:185831",
-   "title": "HACKtablet: Crestron TSS-752 Teardown + Rebuild",
-   "tagline": "Tearing down a Crestron display conference room controller, the second. And making it into a CircuitPython device.",
-   "description": "",
-   "url": "https://hackaday.io/project/185831-hacktablet-crestron-tss-752-teardown-rebuild",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "kmatch98"
-   ],
-   "built_with": [],
-   "likes": 18,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "home"
-    ],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
    },
    "award_tier": 0,
    "score": 20
@@ -191903,6 +191993,47 @@
      "cad",
      "3d-print"
     ]
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:203435",
+   "title": "Hexa U.T.C",
+   "tagline": "Unix Time Clock",
+   "description": "",
+   "url": "https://hackaday.io/project/203435-hexa-utc",
+   "source": "hackaday",
+   "event_id": "hackaday-one-hertz-challenge",
+   "series_id": "hackaday-prize",
+   "event_name": "One Hertz Challenge",
+   "year": 2025,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "danjovic"
+   ],
+   "built_with": [],
+   "likes": 13,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
    },
    "award_tier": 0,
    "score": 20
@@ -192165,6 +192296,48 @@
     "platform": [
      "jetson"
     ],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:179890",
+   "title": "India Navi",
+   "tagline": "old school new tech outdoor navigation system",
+   "description": "",
+   "url": "https://hackaday.io/project/179890-india-navi",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2021",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Platinenmacher"
+   ],
+   "built_with": [],
+   "likes": 223,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "mobility",
+     "education"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -192561,6 +192734,47 @@
    "score": 20
   },
   {
+   "id": "hackaday:185645",
+   "title": "Linkia",
+   "tagline": "Tiny Linux handheld with LoRa+WiFI+BT connectivity.",
+   "description": "",
+   "url": "https://hackaday.io/project/185645-linkia",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Reimu NotMoe"
+   ],
+   "built_with": [],
+   "likes": 149,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
    "id": "devpost:live-internet-of-things-parking-map",
    "title": "Live Internet-of-Things Parking Map",
    "tagline": "Prototype for an implementation of a parking map to improve efficiency and decrease drivers' wait times",
@@ -192605,6 +192819,45 @@
      "arduino",
      "mcu-other"
     ],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:165246",
+   "title": "LM80C Color Computer",
+   "tagline": "A Z80 homebrew computer with 64KB SRAM & 32KB ROM (with BASIC), TMS9918A VDP (video) and AY-3-8910 PSG (audio)",
+   "description": "",
+   "url": "https://hackaday.io/project/165246-lm80c-color-computer",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Leonardo Miliani"
+   ],
+   "built_with": [],
+   "likes": 66,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -192712,16 +192965,16 @@
    "score": 20
   },
   {
-   "id": "hackaday:204632",
-   "title": "Lunar Lander for the PDP-1",
-   "tagline": "My PDP-1 Replica (PiDP-1) from Obsolescence Guaranteed has arrived and I want to do something cool with it.",
+   "id": "hackaday:192166",
+   "title": "Low Cost Universal Tensile Testing Machine",
+   "tagline": "An extremely low cost universal tensile testing machine made from 3D printed and commercial materials",
    "description": "",
-   "url": "https://hackaday.io/project/204632-lunar-lander-for-the-pdp-1",
+   "url": "https://hackaday.io/project/192166-low-cost-universal-tensile-testing-machine",
    "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
+   "event_id": "hackaday-prize2023",
    "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
+   "event_name": "Hackaday Prize 2023",
+   "year": 2023,
    "awards": [],
    "winner": false,
    "image": null,
@@ -192729,23 +192982,27 @@
    "repo": null,
    "links": [],
    "team": [
-    "Michael Gardi"
+    "Xieshi Zhang"
    ],
    "built_with": [],
-   "likes": 14,
+   "likes": 19,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
     "domain": [],
-    "form": [],
+    "form": [
+     "machine"
+    ],
     "interaction": [],
     "platform": [],
     "ai": [],
-    "fab": []
+    "fab": [
+     "3d-print"
+    ]
    },
    "award_tier": 0,
    "score": 20
@@ -193436,47 +193693,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:181065",
-   "title": "Modular differential probe",
-   "tagline": "100 MHz differential probe for oscilloscopes, with modular accessories to suit both high and low voltage use.",
-   "description": "",
-   "url": "https://hackaday.io/project/181065-modular-differential-probe",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Petteri Aimonen"
-   ],
-   "built_with": [],
-   "likes": 39,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "hackaday:185108",
    "title": "Moss Microbial Fuel Cell",
    "tagline": "Harvesting electricity with the help of moss dwelling microorganisms!",
@@ -193506,6 +193722,90 @@
    "hw_score": 0,
    "facets": {
     "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:206816",
+   "title": "MP3 Player Cassette",
+   "tagline": "A device that plays MP3 files looks like a cassette that fits into a cassette player or your pocket.",
+   "description": "",
+   "url": "https://hackaday.io/project/206816-mp3-player-cassette",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "uk4dshouse"
+   ],
+   "built_with": [],
+   "likes": 14,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "games-fun"
+    ],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:206697",
+   "title": "Mp3 player that only plays on real tape decks",
+   "tagline": "I made an mp3 player that only plays on real tape decks. It reads the takeup wheel motion to start and stop playing with a small encoder",
+   "description": "",
+   "url": "https://hackaday.io/project/206697-mp3-player-that-only-plays-on-real-tape-decks",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Jonathan Rowny"
+   ],
+   "built_with": [],
+   "likes": 20,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "games-fun"
+    ],
     "form": [],
     "interaction": [],
     "platform": [],
@@ -193551,6 +193851,52 @@
      "gadget"
     ],
     "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
+   "id": "hackaday:185259",
+   "title": "Multispectral imaging smartphone camera",
+   "tagline": "A smartphone imaging system for art conservation analysis",
+   "description": "",
+   "url": "https://hackaday.io/project/185259-multispectral-imaging-smartphone-camera",
+   "source": "hackaday",
+   "event_id": "hackaday-prize2022",
+   "series_id": "hackaday-prize",
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Sean Billups"
+   ],
+   "built_with": [],
+   "likes": 52,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "sustainability",
+     "art-music"
+    ],
+    "form": [
+     "gadget"
+    ],
+    "interaction": [
+     "vision-gesture"
+    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -193651,47 +193997,6 @@
     "platform": [
      "arduino"
     ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:196439",
-   "title": "NoiseCard",
-   "tagline": "Solar-powered decibel measuring business card",
-   "description": "",
-   "url": "https://hackaday.io/project/196439-noisecard",
-   "source": "hackaday",
-   "event_id": "hackaday-2024-business-card-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Business Card Contest 2024",
-   "year": 2024,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Clyne"
-   ],
-   "built_with": [],
-   "likes": 28,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -193851,49 +194156,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:191229",
-   "title": "OHMni-Stick",
-   "tagline": "Ultra Low Force and Displacement Assistive Tech Joystick",
-   "description": "",
-   "url": "https://hackaday.io/project/191229-ohmni-stick",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "oneohm"
-   ],
-   "built_with": [],
-   "likes": 25,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "accessibility"
-    ],
-    "form": [],
-    "interaction": [
-     "tangible"
-    ],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "hackaday:206720",
    "title": "Oldputer",
    "tagline": "Modern eInk in retro case",
@@ -193970,50 +194232,6 @@
      "vehicle"
     ],
     "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:185224",
-   "title": "OpenDendrometer",
-   "tagline": "monitor the health of trees and fruit",
-   "description": "",
-   "url": "https://hackaday.io/project/185224-opendendrometer",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "John Opsahl"
-   ],
-   "built_with": [],
-   "likes": 55,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "health",
-     "food-agri"
-    ],
-    "form": [],
-    "interaction": [
-     "ambient"
-    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -194658,6 +194876,49 @@
    "score": 20
   },
   {
+   "id": "hackaday:197168",
+   "title": "Pong in 160umx100um - TinyTapeout",
+   "tagline": "I've submitted pong-like games to TinyTapeout 5 and TinyTapeout 6\r\n It's written entirely in Verilog and fits into a single tile.",
+   "description": "",
+   "url": "https://hackaday.io/project/197168-pong-in-160umx100um-tinytapeout",
+   "source": "hackaday",
+   "event_id": "hackaday-tiny-games-challenge",
+   "series_id": "hackaday-prize",
+   "event_name": "Tiny Games Challenge",
+   "year": 2024,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "TomKeddie"
+   ],
+   "built_with": [],
+   "likes": 9,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [
+     "games-fun"
+    ],
+    "form": [],
+    "interaction": [],
+    "platform": [
+     "fpga"
+    ],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
    "id": "hackaday:204115",
    "title": "Portable Data Node",
    "tagline": "A cyberpunk multi-tool for immersive experiences",
@@ -194699,16 +194960,16 @@
    "score": 20
   },
   {
-   "id": "hackaday:180017",
-   "title": "Portable Foldable Scoreboard",
-   "tagline": "A portable, scalable and foldable display, that can be used as a Scoreboard or Timekeeper in outdoor sport events, with minimal setup",
+   "id": "hackaday:186791",
+   "title": "Project Boondock Echo",
+   "tagline": "Remote Radio Message Recording, Queueing, and Transmission (for Normal and Emergency Communications)",
    "description": "",
-   "url": "https://hackaday.io/project/180017-portable-foldable-scoreboard",
+   "url": "https://hackaday.io/project/186791-project-boondock-echo",
    "source": "hackaday",
-   "event_id": "hackaday-prize2021",
+   "event_id": "hackaday-prize2022",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
+   "event_name": "Hackaday Prize 2022",
+   "year": 2022,
    "awards": [],
    "winner": false,
    "image": null,
@@ -194716,24 +194977,24 @@
    "repo": null,
    "links": [],
    "team": [
-    "LordGuilly"
+    "Mark J Hughes"
    ],
    "built_with": [],
-   "likes": 28,
+   "likes": 56,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
-    "domain": [],
+    "domain": [
+     "safety"
+    ],
     "form": [
      "gadget"
     ],
-    "interaction": [
-     "light-display"
-    ],
+    "interaction": [],
     "platform": [],
     "ai": [],
     "fab": []
@@ -195180,6 +195441,45 @@
    "score": 20
   },
   {
+   "id": "hackaday:206597",
+   "title": "RHYTHM",
+   "tagline": "Open-source Hi-res Digital Audio Player",
+   "description": "",
+   "url": "https://hackaday.io/project/206597-rhythm",
+   "source": "hackaday",
+   "event_id": "hackaday-retro-computing-contest",
+   "series_id": "hackaday-prize",
+   "event_name": "Retrocomputing Contest",
+   "year": 2026,
+   "awards": [],
+   "winner": false,
+   "image": null,
+   "video": null,
+   "repo": null,
+   "links": [],
+   "team": [
+    "Mithilesh Gupta Konda"
+   ],
+   "built_with": [],
+   "likes": 54,
+   "stars": 0,
+   "comments": 0,
+   "lang": "en",
+   "first_seen": "2026-12-06",
+   "updated": "2026-12-06",
+   "hw_score": 0,
+   "facets": {
+    "domain": [],
+    "form": [],
+    "interaction": [],
+    "platform": [],
+    "ai": [],
+    "fab": []
+   },
+   "award_tier": 0,
+   "score": 20
+  },
+  {
    "id": "devpost:rhythmaster",
    "title": "Rhythmaster",
    "tagline": "Want to learn to play Polyrhythms, and impress your audience with complex combinations of two or more rhythms played simultaneously? Attach Rhythmaster to any drum set, practice and become perfect!",
@@ -195226,49 +195526,6 @@
     "platform": [
      "arduino"
     ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:202450",
-   "title": "Rimer SBC",
-   "tagline": "A real single-board computer: complete stand-alone Cortex-M4 playground.\r\nBased on ATSAMD51J20A, with 320x240 LCD and 40-key keyboard.",
-   "description": "",
-   "url": "https://hackaday.io/project/202450-rimer-sbc",
-   "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Sergey"
-   ],
-   "built_with": [],
-   "likes": 55,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget"
-    ],
-    "interaction": [
-     "light-display"
-    ],
-    "platform": [],
     "ai": [],
     "fab": []
    },
@@ -195366,47 +195623,6 @@
     "domain": [
      "sustainability",
      "mobility"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:180457",
-   "title": "Rugged Solar Generator 2.5kW",
-   "tagline": "A 2.5kW solar generator designed for overlanding and outdoor adventures in mind.",
-   "description": "",
-   "url": "https://hackaday.io/project/180457-rugged-solar-generator-25kw",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Philip Ian Haasnoot"
-   ],
-   "built_with": [],
-   "likes": 84,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability"
     ],
     "form": [],
     "interaction": [],
@@ -195742,16 +195958,16 @@
    "score": 20
   },
   {
-   "id": "hackaday:186309",
-   "title": "Simple Universal Modem",
-   "tagline": "Can it save audio? It can save data too!",
+   "id": "hackaday:170429",
+   "title": "ShockBIT",
+   "tagline": "A Cheap Disposable PPE Device for low to moderate risk areas",
    "description": "",
-   "url": "https://hackaday.io/project/186309-simple-universal-modem",
+   "url": "https://hackaday.io/project/170429-shockbit",
    "source": "hackaday",
-   "event_id": "hackaday-prize2022",
+   "event_id": "hackaday-prize2021",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
+   "event_name": "Hackaday Prize 2021",
+   "year": 2021,
    "awards": [],
    "winner": false,
    "image": null,
@@ -195759,19 +195975,21 @@
    "repo": null,
    "links": [],
    "team": [
-    "Anders Nielsen"
+    "John Loeffler"
    ],
    "built_with": [],
-   "likes": 43,
+   "likes": 40,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
     "domain": [],
-    "form": [],
+    "form": [
+     "gadget"
+    ],
     "interaction": [],
     "platform": [],
     "ai": [],
@@ -195953,47 +196171,6 @@
      "cad",
      "laser"
     ]
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:191412",
-   "title": "Smart Garden",
-   "tagline": "Gardening Made Smarter, Easier, and Greener!",
-   "description": "",
-   "url": "https://hackaday.io/project/191412-smart-garden",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Jon"
-   ],
-   "built_with": [],
-   "likes": 34,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "food-agri"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
    },
    "award_tier": 0,
    "score": 20
@@ -196390,88 +196567,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:177910",
-   "title": "Solar powered Bluetooth Thermometer with Supercap",
-   "tagline": "Run Xiaomi Thermometer LYWSD03MMC with a supercapacitor and mini solarpanel.",
-   "description": "",
-   "url": "https://hackaday.io/project/177910-solar-powered-bluetooth-thermometer-with-supercap",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "MartMet"
-   ],
-   "built_with": [],
-   "likes": 29,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:187061",
-   "title": "Solar Powered WiFi Weather Station V4.0",
-   "tagline": "An affordable Open Source Weather Station for Everyone",
-   "description": "",
-   "url": "https://hackaday.io/project/187061-solar-powered-wifi-weather-station-v40",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Open Green Energy"
-   ],
-   "built_with": [],
-   "likes": 124,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-04",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "sustainability"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "hackaday:184801",
    "title": "Solar-Hydro",
    "tagline": "Developing a method for solar power generation and storage without dependence on advanced technologies such as solar cells and batteries.",
@@ -196752,50 +196847,6 @@
     ],
     "form": [],
     "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:179977",
-   "title": "Standalone T9 Predictive Keyboard",
-   "tagline": "Fast, tactile, one-handed typing with a T9 powered macropad. Runs CircuitPython, so you can drag/drop your own custom dictionary.",
-   "description": "",
-   "url": "https://hackaday.io/project/179977-standalone-t9-predictive-keyboard",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2021",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2021",
-   "year": 2021,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Guy Dupont"
-   ],
-   "built_with": [],
-   "likes": 58,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-06",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [
-     "gadget",
-     "board"
-    ],
-    "interaction": [
-     "haptic"
-    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -197329,16 +197380,16 @@
    "score": 20
   },
   {
-   "id": "hackaday:185991",
-   "title": "The 8bit keyboard.",
-   "tagline": "This keyboard inputs characters in 8bits.",
+   "id": "hackaday:203484",
+   "title": "The (analog) 1Hz sinewave generator",
+   "tagline": "The most ridiculous, overengineered, stupid way to create a 1Hz sinewave using OP-amps ..... (and a timer)",
    "description": "",
-   "url": "https://hackaday.io/project/185991-the-8bit-keyboard",
+   "url": "https://hackaday.io/project/203484-the-analog-1hz-sinewave-generator",
    "source": "hackaday",
-   "event_id": "hackaday-prize2023",
+   "event_id": "hackaday-one-hertz-challenge",
    "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
+   "event_name": "One Hertz Challenge",
+   "year": 2025,
    "awards": [],
    "winner": false,
    "image": null,
@@ -197346,21 +197397,19 @@
    "repo": null,
    "links": [],
    "team": [
-    "HIGEDARUMA"
+    "Phil Weasel"
    ],
    "built_with": [],
-   "likes": 23,
+   "likes": 8,
    "stars": 0,
    "comments": 0,
    "lang": "en",
-   "first_seen": "2026-12-05",
+   "first_seen": "2026-12-06",
    "updated": "2026-12-06",
    "hw_score": 0,
    "facets": {
     "domain": [],
-    "form": [
-     "gadget"
-    ],
+    "form": [],
     "interaction": [],
     "platform": [],
     "ai": [],
@@ -197724,47 +197773,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:191290",
-   "title": "The simplest 4-bit RISC CPU",
-   "tagline": "In this project, I built a very simple 4 bit RISC CPU.\r\n*Sponsored by PCBway",
-   "description": "",
-   "url": "https://hackaday.io/project/191290-the-simplest-4-bit-risc-cpu",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Mars"
-   ],
-   "built_with": [],
-   "likes": 25,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": [
-     "pcb-design"
-    ]
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "devpost:the-world-computer",
    "title": "The World Computer",
    "tagline": "A device that contains no major internal hardware components, but is able to perform just as well as any fully rigged computer by taking advantage of both 5G and decentralized networks.",
@@ -197851,49 +197859,6 @@
     ],
     "form": [],
     "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:206090",
-   "title": "Towers of Hanoi meet the Kosmos CP1 in the Matrix",
-   "tagline": "Let's add a beautiful LED RGB Matrix to my Towers of Hanoi program for the 1983 Kosmos CP1 educational computer!",
-   "description": "",
-   "url": "https://hackaday.io/project/206090-towers-of-hanoi-meet-the-kosmos-cp1-in-the-matrix",
-   "source": "hackaday",
-   "event_id": "hackaday-retro-computing-contest",
-   "series_id": "hackaday-prize",
-   "event_name": "Retrocomputing Contest",
-   "year": 2026,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Michael Wessel"
-   ],
-   "built_with": [],
-   "likes": 8,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "education"
-    ],
-    "form": [],
-    "interaction": [
-     "light-display"
-    ],
     "platform": [],
     "ai": [],
     "fab": []
@@ -198056,47 +198021,6 @@
    "score": 20
   },
   {
-   "id": "hackaday:192333",
-   "title": "UHAB - Cyberdeck",
-   "tagline": "This cyberdeck build is the control center of the shore. It will connect to our underwater habitat, providing comms and power.",
-   "description": "",
-   "url": "https://hackaday.io/project/192333-uhab-cyberdeck",
-   "source": "hackaday",
-   "event_id": "hackaday-cyberdeck-2023",
-   "series_id": "hackaday-prize",
-   "event_name": "Cyberdeck Contest 2023",
-   "year": 2023,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "Marius Venø Bendsen"
-   ],
-   "built_with": [],
-   "likes": 14,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [
-     "tools-industry"
-    ],
-    "form": [],
-    "interaction": [],
-    "platform": [],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
    "id": "devpost:ultrasonic-autofocus",
    "title": "Ultrasonic Autofocus",
    "tagline": "An ultrasonic-based autofocus system for DSLRs without autofocus",
@@ -198193,45 +198117,6 @@
     "platform": [
      "arduino"
     ],
-    "ai": [],
-    "fab": []
-   },
-   "award_tier": 0,
-   "score": 20
-  },
-  {
-   "id": "hackaday:186829",
-   "title": "UltraTower",
-   "tagline": "Grow vegetables with ultraponics tower",
-   "description": "",
-   "url": "https://hackaday.io/project/186829-ultratower",
-   "source": "hackaday",
-   "event_id": "hackaday-prize2022",
-   "series_id": "hackaday-prize",
-   "event_name": "Hackaday Prize 2022",
-   "year": 2022,
-   "awards": [],
-   "winner": false,
-   "image": null,
-   "video": null,
-   "repo": null,
-   "links": [],
-   "team": [
-    "J Gleyzes"
-   ],
-   "built_with": [],
-   "likes": 60,
-   "stars": 0,
-   "comments": 0,
-   "lang": "en",
-   "first_seen": "2026-12-05",
-   "updated": "2026-12-06",
-   "hw_score": 0,
-   "facets": {
-    "domain": [],
-    "form": [],
-    "interaction": [],
-    "platform": [],
     "ai": [],
     "fab": []
    },
