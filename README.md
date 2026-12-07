@@ -5,11 +5,11 @@
 **自动收录全球硬件 / 机器人 / 具身交互赛事里最有意思的作品**
 MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hackaday · Hackster · 立创开源 · AdventureX …
 
-[![Works](https://img.shields.io/badge/作品-4453-38BDF8?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
-[![Winners](https://img.shields.io/badge/获奖作品-1271-F59E0B?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
+[![Works](https://img.shields.io/badge/作品-4477-38BDF8?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
+[![Winners](https://img.shields.io/badge/获奖作品-1272-F59E0B?style=flat-square)](https://hardware-hackathon-works.vercel.app/)
 [![Events](https://img.shields.io/badge/赛事系列-37%20·%20277%20届-10B981?style=flat-square)](#-赛事覆盖)
-[![New](https://img.shields.io/badge/本周新增-526-EC4899?style=flat-square)](#-本周新增)
-[![Updated](https://img.shields.io/badge/自动更新-2026--12--06-6366F1?style=flat-square)](.github/workflows/update.yml)
+[![New](https://img.shields.io/badge/本周新增-537-EC4899?style=flat-square)](#-本周新增)
+[![Updated](https://img.shields.io/badge/自动更新-2026--12--07-6366F1?style=flat-square)](.github/workflows/update.yml)
 
 ### 👉 [打开可视化作品库](https://hardware-hackathon-works.vercel.app/) · [RSS 订阅](https://hardware-hackathon-works.vercel.app/feed.xml) · [JSON 数据](data/projects.json)
 
@@ -42,12 +42,12 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 | 维度 | 分布 Top |
 | :-- | :-- |
-| **场景** Domain | 🩺健康医疗 571 · 🎮游戏娱乐 527 · 🌱环境可持续 524 · 🏠家居生活 432 · 🎓教育学习 394 · 🚲出行交通 350 |
-| **形态** Form factor | 📟桌面小装置 866 · ⌚可穿戴 411 · 🪑智能物件/家具 281 · ⚙️制造机器/机构 277 · 🥽XR/空间计算 224 · 🤖移动机器人 186 |
-| **交互** Interaction | 📡环境感知/自主 1076 · 👋视觉/手势 796 · 💡光与显示 669 · 🗣️语音对话 412 · 🎛️实体操控 230 · 🧠生理信号 160 |
-| **平台** Platform | ♾️Arduino 1925 · 🍓Raspberry Pi 777 · 📶ESP32/ESP8266 561 · 🔧其他 MCU 111 · 🟩NVIDIA Jetson 68 · 🛰️ROS 64 |
-| **智能** AI capability | 👁️计算机视觉 656 · ✨大模型/生成式 526 · 📈机器学习 430 · 🎙️语音 AI 215 · 🦿机器人学习 53 · 🔋端侧 ML 36 |
-| **工艺** Fabrication | 🧱3D 打印 461 · 📐CAD 建模 393 · 🔦激光切割 234 · 🧵织物/手工 56 · 🟢PCB 设计 36 |
+| **场景** Domain | 🩺健康医疗 572 · 🎮游戏娱乐 526 · 🌱环境可持续 523 · 🏠家居生活 437 · 🎓教育学习 391 · 🚲出行交通 351 |
+| **形态** Form factor | 📟桌面小装置 871 · ⌚可穿戴 412 · 🪑智能物件/家具 283 · ⚙️制造机器/机构 276 · 🥽XR/空间计算 225 · 🤖移动机器人 187 |
+| **交互** Interaction | 📡环境感知/自主 1076 · 👋视觉/手势 795 · 💡光与显示 678 · 🗣️语音对话 413 · 🎛️实体操控 230 · 🧠生理信号 159 |
+| **平台** Platform | ♾️Arduino 1929 · 🍓Raspberry Pi 776 · 📶ESP32/ESP8266 562 · 🔧其他 MCU 112 · 🟩NVIDIA Jetson 68 · 🛰️ROS 66 |
+| **智能** AI capability | 👁️计算机视觉 655 · ✨大模型/生成式 530 · 📈机器学习 430 · 🎙️语音 AI 216 · 🦿机器人学习 53 · 🔋端侧 ML 36 |
+| **工艺** Fabrication | 🧱3D 打印 464 · 📐CAD 建模 393 · 🔦激光切割 234 · 🧵织物/手工 58 · 🟢PCB 设计 36 |
 
 ### 「有意思指数」怎么算？（0–100）
 
@@ -76,7 +76,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 ## 🗂️ 按场景浏览（每类 Top 5）
 
-<details><summary><b>🩺 健康医疗 · Health & Medical</b> — 571 件</summary>
+<details><summary><b>🩺 健康医疗 · Health & Medical</b> — 572 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -100,7 +100,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🌱 环境可持续 · Sustainability</b> — 524 件</summary>
+<details><summary><b>🌱 环境可持续 · Sustainability</b> — 523 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -112,7 +112,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🌾 农业食物 · Food & Agriculture</b> — 275 件</summary>
+<details><summary><b>🌾 农业食物 · Food & Agriculture</b> — 274 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -124,7 +124,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🏠 家居生活 · Home & Everyday</b> — 432 件</summary>
+<details><summary><b>🏠 家居生活 · Home & Everyday</b> — 437 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -136,7 +136,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>⏱️ 效率与自律 · Productivity & Habits</b> — 231 件</summary>
+<details><summary><b>⏱️ 效率与自律 · Productivity & Habits</b> — 229 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -148,7 +148,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎓 教育学习 · Education</b> — 394 件</summary>
+<details><summary><b>🎓 教育学习 · Education</b> — 391 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -160,7 +160,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🛡️ 安全应急 · Safety & Security</b> — 285 件</summary>
+<details><summary><b>🛡️ 安全应急 · Safety & Security</b> — 286 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -172,7 +172,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🚲 出行交通 · Mobility & Transport</b> — 350 件</summary>
+<details><summary><b>🚲 出行交通 · Mobility & Transport</b> — 351 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -184,7 +184,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎨 艺术音乐 · Art & Music</b> — 302 件</summary>
+<details><summary><b>🎨 艺术音乐 · Art & Music</b> — 301 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -196,7 +196,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🎮 游戏娱乐 · Games & Fun</b> — 527 件</summary>
+<details><summary><b>🎮 游戏娱乐 · Games & Fun</b> — 526 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -208,7 +208,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>💞 社交情感 · Social & Emotional</b> — 308 件</summary>
+<details><summary><b>💞 社交情感 · Social & Emotional</b> — 309 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -220,7 +220,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 </details>
 
-<details><summary><b>🛠️ 工具与制造 · Tools & Industry</b> — 317 件</summary>
+<details><summary><b>🛠️ 工具与制造 · Tools & Industry</b> — 322 件</summary>
 
 | 作品 | 一句话 | 赛事 | 标签 | 指数 |
 | :-- | :-- | :-- | :-- | --: |
@@ -238,7 +238,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 | 赛事 | 类型 | 地区 | 收录届数 | 作品 | 获奖 |
 | :-- | :-- | :-- | --: | --: | --: |
-| [Hackaday 大奖与主题赛](https://hackaday.io/prize) | 长周期大奖 | Global | 13 | 635 | 0 |
+| [Hackaday 大奖与主题赛](https://hackaday.io/prize) | 长周期大奖 | Global | 13 | 656 | 0 |
 | [MakeUofT](https://makeuoft.ca/) | 造物赛 | North America | 8 | 514 | 81 |
 | [MakeMIT](https://makemit.org/) | 造物赛 | North America | 9 | 285 | 91 |
 | [IDEA Hacks（UCLA）](https://ideahacks.la/) | 造物赛 | North America | 8 | 227 | 49 |
@@ -274,7 +274,7 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 | [HARD MODE（MIT 硬件 × AI 黑客松）](https://hardmode.media.mit.edu/) | 造物赛 | North America | 1 | 23 | 12 |
 | [IEEE UofT Hardware Hack](https://hardwarehack.ca/) | 造物赛 | North America | 1 | 21 | 4 |
 | [LA Hacks](https://lahacks.com/) | 综合黑客松 ·硬件赛道 | North America | 2 | 15 | 9 |
-| [地瓜机器人黑客松](https://hackathon.d-robotics.cc/) | 综合黑客松 | China | — | 6 | 0 |
+| [地瓜机器人黑客松](https://hackathon.d-robotics.cc/) | 综合黑客松 | China | — | 8 | 0 |
 
 新一届比赛只要上了 Devpost，就会被**自动发现并收录**；新增一个赛事系列只需在 [`config/events.toml`](config/events.toml) 里加一段。
 
@@ -282,15 +282,15 @@ MakeMIT · Build18 · MakeUofT · Reality Hack · HARD MODE · TreeHacks · Hack
 
 ## 🆕 本周新增
 
-- [FortIRL](https://devpost.com/software/fortirl) — The greatest game of all time is coming to life · Hack Western 13
+- [Nihon no Tairu (日本のタイル)](https://devpost.com/software/nihon-tairu) — 🇯🇵 Japan is turning footsteps into electricity! ⚡ · Hack the Ridge 2026
 - [Medusa](https://devpost.com/software/medusa-mdaqui) — Medusa catches the person reading over your shoulder: it hides your s… · Hack Western 13
 - [Reup](https://devpost.com/software/reup-w583kr) — Your inventory management system sucks · Hack Western 13
 - [PyroGate - Stop Battery Fires Before They Start](https://devpost.com/software/pyrogate-stop-battery-fires-before-they-start) — One discarded battery can ignite an entire recycling facility. PyroGa… · Arbiter Hacks V1
 - [SensorKit](https://devpost.com/software/sensorkit) — Vibe-code real hardware with Kiro — build, test, and debug physical d… · Kiroween 2026
 - [AeroGuard](https://devpost.com/software/aeroguard-6clr4u) — AeroGuard is a drone-assisted traffic prototype that spots vehicles,… · Hack the Ridge 2026
 - [Planchette](https://devpost.com/software/planchette-svinjy) — Planchette turns simple eye blinks into words, helping people who can… · Kiroween 2026
-- [SmartBuoy (Team: SyntaxError)](https://devpost.com/software/syntaxerror-v7iukz) — SmartBuoy autonomously collects floating trash from rivers and lakes,… · WHAT THE HACK 2026
 - [Clowie](https://devpost.com/software/clowie) — Based on abandoned companion software such as 'Clippy', we developed… · BC Hacks '26
+- [$10 Robot!](https://hackaday.io/project/190769-10-robot) — A super cheap educational robotics platform. Everything you need to b… · Hackaday Prize 2023
 - [CircuitScout](https://hackaday.io/project/192272-circuitscout) — A DIY Probe Testing system that helps with automatic PCB in-circuit d… · Hackaday Prize 2023
 - [CLN17 V2: $12 BoM Closed-Loop Driver for NEMA17](https://hackaday.io/project/192759-cln17-v2-12-bom-closed-loop-driver-for-nema17) — A compact, silent, high-performance open-source closed-loop (servo) s… · Hackaday Prize 2023
 - [Dynamic 6-Axis Robot from scratch](https://hackaday.io/project/179783-dynamic-6-axis-robot-from-scratch) — I developed a 6 axis robot with half a meter reach and 3kg payload. I… · Hackaday Prize 2023
@@ -325,4 +325,4 @@ flowchart LR
 | 改进分类 | 编辑 [`config/taxonomy.toml`](config/taxonomy.toml) 后 `--reclassify` 看效果 |
 | 让 AI Agent 接力维护 | 把 [`AGENTS.md`](AGENTS.md) 发给它 |
 
-<div align="center"><sub>本页面由 <code>pipeline/render.py</code> 自动生成 · 最后更新 2026-12-06 · 作品版权归各自作者所有，本仓库仅做索引</sub></div>
+<div align="center"><sub>本页面由 <code>pipeline/render.py</code> 自动生成 · 最后更新 2026-12-07 · 作品版权归各自作者所有，本仓库仅做索引</sub></div>
