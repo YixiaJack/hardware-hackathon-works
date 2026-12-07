@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T00:48:51+00:00",
+ "generated": "2026-12-07T06:44:45+00:00",
  "series": [
   {
    "id": "hackaday-prize",
@@ -12,7 +12,7 @@
    "url": "https://hackaday.io/prize",
    "blurb_zh": "全球开源硬件『奥斯卡』，校准『解决真实问题 + 可复现』",
    "blurb_en": "The open-hardware 'Oscars' — real problems, reproducible builds.",
-   "projects": 656,
+   "projects": 633,
    "winners": 0,
    "editions": [
     {
@@ -22,7 +22,7 @@
      "year": 2026,
      "url": "https://hackaday.io/submissions/retro-computing-contest/list",
      "state": "ended",
-     "projects": 68,
+     "projects": 66,
      "winners": 0
     },
     {
@@ -52,7 +52,7 @@
      "year": 2025,
      "url": "https://hackaday.io/submissions/component-abuse-challenge/list",
      "state": "ended",
-     "projects": 35,
+     "projects": 34,
      "winners": 0
     },
     {
@@ -62,7 +62,7 @@
      "year": 2025,
      "url": "https://hackaday.io/submissions/one-hertz-challenge/list",
      "state": "ended",
-     "projects": 31,
+     "projects": 34,
      "winners": 0
     },
     {
@@ -92,7 +92,7 @@
      "year": 2024,
      "url": "https://hackaday.io/submissions/tiny-games-challenge/list",
      "state": "ended",
-     "projects": 28,
+     "projects": 26,
      "winners": 0
     },
     {
@@ -102,7 +102,7 @@
      "year": 2024,
      "url": "https://hackaday.io/submissions/2024-business-card-contest/list",
      "state": "ended",
-     "projects": 46,
+     "projects": 47,
      "winners": 0
     },
     {
@@ -112,7 +112,7 @@
      "year": 2023,
      "url": "https://hackaday.io/submissions/prize2023/list",
      "state": "ended",
-     "projects": 96,
+     "projects": 108,
      "winners": 0
     },
     {
@@ -132,7 +132,7 @@
      "year": 2022,
      "url": "https://hackaday.io/submissions/prize2022/list",
      "state": "ended",
-     "projects": 95,
+     "projects": 96,
      "winners": 0
     },
     {
@@ -142,7 +142,7 @@
      "year": 2021,
      "url": "https://hackaday.io/submissions/prize2021/list",
      "state": "ended",
-     "projects": 113,
+     "projects": 78,
      "winners": 0
     }
    ]
@@ -249,7 +249,7 @@
      "url": "https://makeuoft-2021.devpost.com/",
      "gallery_url": "https://makeuoft-2021.devpost.com/project-gallery",
      "dates": "Feb 06 - 20, 2021",
-     "registrations": 153,
+     "registrations": 146,
      "state": "ended",
      "winners_announced": true,
      "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/001/322/973/datas/medium_square.jpg",
@@ -3040,6 +3040,16 @@
    "winners": 40,
    "editions": [
     {
+     "id": "advx-gathering-light-2026",
+     "series_id": "adventurex",
+     "name": "Gathering Light",
+     "year": 2026,
+     "url": "https://gallery.adventure-x.cn/",
+     "state": "ended",
+     "projects": 0,
+     "winners": 0
+    },
+    {
      "id": "advx-advx-2026",
      "series_id": "adventurex",
      "name": "AdventureX 2026",
@@ -3057,6 +3067,16 @@
      "url": "https://gallery.adventure-x.cn/",
      "state": "ended",
      "projects": 2,
+     "winners": 0
+    },
+    {
+     "id": "advx-5th-element",
+     "series_id": "adventurex",
+     "name": "第五元素 · 杭州",
+     "year": 2026,
+     "url": "https://gallery.adventure-x.cn/",
+     "state": "ended",
+     "projects": 0,
      "winners": 0
     },
     {
@@ -3093,16 +3113,6 @@
      "id": "advx-vibehacks-06",
      "series_id": "adventurex",
      "name": "VibeHacks #06",
-     "year": 2026,
-     "url": "https://gallery.adventure-x.cn/",
-     "state": "ended",
-     "projects": 0,
-     "winners": 0
-    },
-    {
-     "id": "advx-5th-element",
-     "series_id": "adventurex",
-     "name": "第五元素 · 杭州",
      "year": 2026,
      "url": "https://gallery.adventure-x.cn/",
      "state": "ended",
@@ -4129,7 +4139,7 @@
      "url": "https://hack-western-8.devpost.com/",
      "gallery_url": "https://hack-western-8.devpost.com/project-gallery",
      "dates": "Nov 19 - 21, 2021",
-     "registrations": 340,
+     "registrations": 339,
      "state": "ended",
      "winners_announced": true,
      "thumbnail": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/001/740/738/datas/medium_square.png",
@@ -5382,7 +5392,7 @@
    "url": "https://hackathon.d-robotics.cc/",
    "blurb_zh": "RDK 端侧算力 + 真机（机器狗/机械臂）的具身交互赛",
    "blurb_en": "Embodied-AI hackathon on D-Robotics RDK boards with real robots.",
-   "projects": 8,
+   "projects": 11,
    "winners": 0,
    "editions": []
   },
