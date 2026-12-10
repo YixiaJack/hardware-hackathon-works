@@ -2,8 +2,15 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
 <title>Hardware Hackathon Works · 硬件黑客松作品雷达</title>
 <link href="https://hardware-hackathon-works.vercel.app/"/>
-<updated>2026-12-10T00:52:32+00:00</updated>
+<updated>2026-12-10T06:41:54+00:00</updated>
 <id>https://hardware-hackathon-works.vercel.app/</id>
+<entry>
+<title>$10 Robot! · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190769-10-robot"/>
+<id>hackaday:190769</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A super cheap educational robotics platform. Everything you need to build and program a simple robot.</summary>
+</entry>
 <entry>
 <title>FlowIO Platform · Hackaday Prize 2021</title>
 <link href="https://hackaday.io/project/179845-flowio-platform"/>
@@ -19,6 +26,13 @@
 <summary>A Universal multi-channal FOC controller for robot systems or Multi-motor collaborative control</summary>
 </entry>
 <entry>
+<title>uMyo - wearable EMG sensor with wet/dry electrodes · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/186038-umyo-wearable-emg-sensor-with-wetdry-electrodes"/>
+<id>hackaday:186038</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>EMG sensors for controlling devices and PC with muscle commands</summary>
+</entry>
+<entry>
 <title>CRT-Style Pi Portable — Pi Terminal · Cyberdeck Contest 2023</title>
 <link href="https://hackaday.io/project/189558-crt-style-pi-portable-pi-terminal"/>
 <id>hackaday:189558</id>
@@ -27,11 +41,18 @@
 8in 4:3 Screen, UPS, HDMI Switch and a low profile cooler.</summary>
 </entry>
 <entry>
-<title>Hardware boot selection switch · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/179539-hardware-boot-selection-switch"/>
-<id>hackaday:179539</id>
+<title>DESERT EYE: Military Surveillance Robot · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181648-desert-eye-military-surveillance-robot"/>
+<id>hackaday:181648</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>A physical switch for my computer to choose between Linux and Windows</summary>
+<summary>A tactical robot that can traverse the desert environment, video enemy locations and stream the feed back to soldiers on the ground in V.R.</summary>
+</entry>
+<entry>
+<title>Environmental Toolkit for an Ecological Area · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/186547-environmental-toolkit-for-an-ecological-area"/>
+<id>hackaday:186547</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>LoRaWAN IoT system with the Arduino MKR WAN 1300, that help my community to monitor the air quality and water of our ecological area</summary>
 </entry>
 <entry>
 <title>Parallel Printer (SPP) Emulator Shield · Retrocomputing Contest</title>
@@ -39,6 +60,34 @@
 <id>hackaday:194029</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>A low cost and easy to build SPP (Standard Parallel Port) Printer Emulator Shield for Arduino UNO</summary>
+</entry>
+<entry>
+<title>PuppyPi Quadruped Robot · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181861-puppypi-quadruped-robot"/>
+<id>hackaday:181861</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A quadrupted robot with first person vision powered by RasperryPi 4B</summary>
+</entry>
+<entry>
+<title>10mbps over 1km on a single pair of wires · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/179020-10mbps-over-1km-on-a-single-pair-of-wires"/>
+<id>hackaday:179020</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A simple 46mmx22.5mm module to route power and differential signals (RS-485) over RJ-45</summary>
+</entry>
+<entry>
+<title>68k-MBC: a 3 ICs 68008 homebrew computer · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/177988-68k-mbc-a-3-ics-68008-homebrew-computer"/>
+<id>hackaday:177988</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>An easy to build homebrew SBC with a 68008 CPU. Two HW options: Lite and Full. Lite allows to build a 3 ICs 68008 system running CP/M-68K.</summary>
+</entry>
+<entry>
+<title>BioAmp EXG Pill v1.0b · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/178997-bioamp-exg-pill-v10b"/>
+<id>hackaday:178997</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>BioPotential amplification on your finger tip!</summary>
 </entry>
 <entry>
 <title>Braiding Machine - Maypole Braider and bobbins · Hackaday Prize 2021</title>
@@ -55,6 +104,27 @@
 <summary>I made an mp3 player that only plays on real tape decks. It reads the takeup wheel motion to start and stop playing with a small encoder</summary>
 </entry>
 <entry>
+<title>Nintendo 8-Bit Homebrew Clone Console · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/190004-nintendo-8-bit-homebrew-clone-console"/>
+<id>hackaday:190004</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Yeah... I built my own Nintendo 8-Bit clone console...</summary>
+</entry>
+<entry>
+<title>PIPBOY AR Mark 6000 · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/206580-pipboy-ar-mark-6000"/>
+<id>hackaday:206580</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Made my own Working Version of PIPBOY from Fallout.</summary>
+</entry>
+<entry>
+<title>Sesenta: Open source tileable  acoustic camera · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192750-sesenta-open-source-tileable-acoustic-camera"/>
+<id>hackaday:192750</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Modular open-source microphone array for the development of acoustic camera, direction of arrival and beamforming algorithm exploration</summary>
+</entry>
+<entry>
 <title>SMART Response XE LINUX · Hackaday Prize 2021</title>
 <link href="https://hackaday.io/project/180910-smart-response-xe-linux"/>
 <id>hackaday:180910</id>
@@ -69,11 +139,25 @@
 <summary>A 3D printable modular wifi weatherstation.</summary>
 </entry>
 <entry>
-<title>$10 Robot! · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/190769-10-robot"/>
-<id>hackaday:190769</id>
+<title>Tardygrade · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180210-tardygrade"/>
+<id>hackaday:180210</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>A super cheap educational robotics platform. Everything you need to build and program a simple robot.</summary>
+<summary>3D printed quadruped with a tiny BOM</summary>
+</entry>
+<entry>
+<title>Water pomodoro · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180593-water-pomodoro"/>
+<id>hackaday:180593</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>An automated mini-water dispenser that will remind you to stay hydrated through your workday</summary>
+</entry>
+<entry>
+<title>CLN17 V2: $12 BoM Closed-Loop Driver for NEMA17 · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192759-cln17-v2-12-bom-closed-loop-driver-for-nema17"/>
+<id>hackaday:192759</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A compact, silent, high-performance open-source closed-loop (servo) stepper motor driver with USB, CAN-FD and 48V support</summary>
 </entry>
 <entry>
 <title>Delta Robot One · Hackaday Prize 2021</title>
@@ -83,11 +167,33 @@
 <summary>Smart open source robotics project for makers and students. Combines electronics, mechanics and informatics in one system.</summary>
 </entry>
 <entry>
+<title>Dynamic 6-Axis Robot from scratch · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/179783-dynamic-6-axis-robot-from-scratch"/>
+<id>hackaday:179783</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>I developed a 6 axis robot with half a meter reach and 3kg payload. It is servo driven and features absolut encoders on all axis.</summary>
+</entry>
+<entry>
 <title>Rosmo robot · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/183129-rosmo-robot"/>
 <id>hackaday:183129</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>Modular open hardware robot for uROS2 &amp; Microblocks</summary>
+</entry>
+<entry>
+<title>UChaser - Ultrasonic Following Control System · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190427-uchaser-ultrasonic-following-control-system"/>
+<id>hackaday:190427</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>An embeddable control system for creating robotic projects that follow a target.</summary>
+</entry>
+<entry>
+<title>Wifi Module For 3D Printer(ESP32) · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/187773-wifi-module-for-3d-printeresp32"/>
+<id>hackaday:187773</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>This module is based on esp32, uses arduino for programming, and the firmware is open source.
+It realizes the core functions of wifi transfe</summary>
 </entry>
 <entry>
 <title>µ Spec Mk II · Hackaday Prize 2021</title>
@@ -96,6 +202,20 @@
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>Compact Scientific Multi Sensor Measurement Unit. 
 19Ch Spectrometer - Thermal Imaging - audio &amp; light Spectrum Analyzer - 2D LIDAR Imaging</summary>
+</entry>
+<entry>
+<title>3D printing in wood · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/185329-3d-printing-in-wood"/>
+<id>hackaday:185329</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Using wood waste to create 3D prints</summary>
+</entry>
+<entry>
+<title>Agricoltura - IO · Home Sweet Home Automation 2024</title>
+<link href="https://hackaday.io/project/173362-agricoltura-io"/>
+<id>hackaday:173362</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A connected control system for all agriculture applications based on RS485 control nodes and multiple wireless sensor networks</summary>
 </entry>
 <entry>
 <title>breadWare · Hackaday Prize 2021</title>
@@ -112,11 +232,11 @@
 <summary>ChatGPT+Gemini+Claude | Open Source | ROS2 | Assembly within 1 hour | Quickstart</summary>
 </entry>
 <entry>
-<title>Environmental Toolkit for an Ecological Area · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/186547-environmental-toolkit-for-an-ecological-area"/>
-<id>hackaday:186547</id>
+<title>Lightup breadboard · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190765-lightup-breadboard"/>
+<id>hackaday:190765</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>LoRaWAN IoT system with the Arduino MKR WAN 1300, that help my community to monitor the air quality and water of our ecological area</summary>
+<summary>Each line of the breadboard has an LED that glows based on the voltage on that line</summary>
 </entry>
 <entry>
 <title>Modular Open Source Humanoid AI Robot · Hackaday Prize 2021</title>
@@ -133,18 +253,25 @@
 <summary>A microATX motherboard that uses a Raspberry Pi Pico as the CPU. SuperVGA output, stereo audio, a BIOS written in Rust and not much RAM!</summary>
 </entry>
 <entry>
+<title>Ozirma - near infrared spectrometer · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/179969-ozirma-near-infrared-spectrometer"/>
+<id>hackaday:179969</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A small infrared spectrometer to help plastic recycling. Dedicated to micro-factories around the world.</summary>
+</entry>
+<entry>
+<title>PCB for HandWired Keyboards · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180154-pcb-for-handwired-keyboards"/>
+<id>hackaday:180154</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Ergonomic typing, back in style</summary>
+</entry>
+<entry>
 <title>Put a Raspberry Pi CM4 into an original iPad · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/177256-put-a-raspberry-pi-cm4-into-an-original-ipad"/>
 <id>hackaday:177256</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>Open up a 2010 iPad, remove its logic board, and fabricate a new board based around the Raspberry Pi CM4.</summary>
-</entry>
-<entry>
-<title>QingStation, Ultrasonic Anemometer/Weather Station · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180079-qingstation-ultrasonic-anemometerweather-station"/>
-<id>hackaday:180079</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<summary>An opensource compact ultrasonic anemometer/weather station</summary>
 </entry>
 <entry>
 <title>Rain Barrel Pump · Hackaday Prize 2022</title>
@@ -168,6 +295,20 @@
 <summary>An open hardware reading device rooted in Adafruit&#x27;s Feather ecosystem</summary>
 </entry>
 <entry>
+<title>Ubo Pod: Build Apps with Rich UX on Raspberry Pi · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190742-ubo-pod-build-apps-with-rich-ux-on-raspberry-pi"/>
+<id>hackaday:190742</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>An open source dev kit to build Raspberry Pi app with rich UI&amp;#x2F;UX with an easy to use SDK</summary>
+</entry>
+<entry>
+<title>uEMG - small 4-channel EMG wearable device · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/167916-uemg-small-4-channel-emg-wearable-device"/>
+<id>hackaday:167916</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A 4-channel EMG wearable (with a bracelet!) to control stuff with it.</summary>
+</entry>
+<entry>
 <title>A plastic 400W alternator for smalll wind-turbine · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/3218-a-plastic-400w-alternator-for-smalll-wind-turbine"/>
 <id>hackaday:3218</id>
@@ -189,6 +330,13 @@
 <summary>LVDS, eDP, connectors and controllers - let&#x27;s learn it all</summary>
 </entry>
 <entry>
+<title>An open-source fermenter · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/186650-an-open-source-fermenter"/>
+<id>hackaday:186650</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A device to promote plant-based protein and open-source tools so that everyone can make them at home for the benefit of our planet</summary>
+</entry>
+<entry>
 <title>Automatic Construction: Inflatable Building · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/187663-automatic-construction-inflatable-building"/>
 <id>hackaday:187663</id>
@@ -196,18 +344,32 @@
 <summary>Automatic Construction inflates concrete buildings that sequester CO2. Cheap but durable buildings that save the world</summary>
 </entry>
 <entry>
-<title>BioAmp EXG Pill v1.0b · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/178997-bioamp-exg-pill-v10b"/>
-<id>hackaday:178997</id>
+<title>CRYPTOiNK · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/179951-cryptoink"/>
+<id>hackaday:179951</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>BioPotential amplification on your finger tip!</summary>
+<summary>Uses an E-ink Display to Realtime Update Select Crypto Currencys</summary>
 </entry>
 <entry>
-<title>DIY Power for all - OwnTech · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/187559-diy-power-for-all-owntech"/>
-<id>hackaday:187559</id>
+<title>Disco Containment Unit · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/176811-disco-containment-unit"/>
+<id>hackaday:176811</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>A fully open-source digital power electronics technology framework for fast prototyping switch-mode power supplies</summary>
+<summary>A quarantine-friendly party machine</summary>
+</entry>
+<entry>
+<title>DIY Home Automation · Home Sweet Home Automation 2024</title>
+<link href="https://hackaday.io/project/14862-diy-home-automation"/>
+<id>hackaday:14862</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A DIY smart home system the SCADA way...</summary>
+</entry>
+<entry>
+<title>DIY Mini UPS for WiFi Router · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180779-diy-mini-ups-for-wifi-router"/>
+<id>hackaday:180779</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A DIY uninterrupted power supply that can power up  a WiFi-Router/Modem</summary>
 </entry>
 <entry>
 <title>Electroluminescent portable retro computer · Retrocomputing Contest</title>
@@ -215,6 +377,34 @@
 <id>hackaday:205409</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>Make a in the EL portable retro computer</summary>
+</entry>
+<entry>
+<title>EPTAORA · One Hertz Challenge</title>
+<link href="https://hackaday.io/project/187684-eptaora"/>
+<id>hackaday:187684</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>7 segment clock</summary>
+</entry>
+<entry>
+<title>FLORA | Long Range Garden Monitoring System · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/185761-flora-long-range-garden-monitoring-system"/>
+<id>hackaday:185761</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Local weather station + soil moisture sensing to give you access to the most important metrics to keep your garden/greenhouse healthy.</summary>
+</entry>
+<entry>
+<title>JASPER : FTIR · Component Abuse Challenge</title>
+<link href="https://hackaday.io/project/202423-jasper-ftir"/>
+<id>hackaday:202423</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Featuring a ZnSe beam splitter and a pyroelectric detector, the FTIR spectrometer ensures precise molecular analysis with reliability</summary>
+</entry>
+<entry>
+<title>L2 Camera · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/174394-l2-camera"/>
+<id>hackaday:174394</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Fully manual twin-lens reflex instant film camera</summary>
 </entry>
 <entry>
 <title>Live-A-Little · Hackaday Prize 2021</title>
@@ -231,11 +421,11 @@
 <summary>My PDP-1 Replica (PiDP-1) from Obsolescence Guaranteed has arrived and I want to do something cool with it.</summary>
 </entry>
 <entry>
-<title>MicroSynth: Part Biz Card, Part Synth, All Analog · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181914-microsynth-part-biz-card-part-synth-all-analog"/>
-<id>hackaday:181914</id>
+<title>M4-Breadstick (Retired) → Raspberry Breadstick · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180819-m4-breadstick-retired-raspberry-breadstick"/>
+<id>hackaday:180819</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>A Tiny, Low Cost, Super Simple Synth for Fun and Learning</summary>
+<summary>A long and thin development board, with spaced out I/O pins to minimize the length and number of jumper wires required.</summary>
 </entry>
 <entry>
 <title>Mini weather station Efekta with e-paper display · Hackaday Prize 2021</title>
@@ -243,6 +433,20 @@
 <id>hackaday:177911</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>Wireless device for measuring temperature, humidity and pressure with a e-paper display, with a weather forecast, batteries -operated</summary>
+</entry>
+<entry>
+<title>Modular differential probe · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181065-modular-differential-probe"/>
+<id>hackaday:181065</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>100 MHz differential probe for oscilloscopes, with modular accessories to suit both high and low voltage use.</summary>
+</entry>
+<entry>
+<title>Need an Electrical Slip Ring? · Component Abuse Challenge</title>
+<link href="https://hackaday.io/project/204428-need-an-electrical-slip-ring"/>
+<id>hackaday:204428</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Hint: You likely have one in your spare parts bin</summary>
 </entry>
 <entry>
 <title>NES Radar | 8-Bit Flight Tracking · Retrocomputing Contest</title>
@@ -259,6 +463,49 @@
 <summary>An always-on digital assistant that fits on a desk/nightstand/mirror/wall/fridge. Weather, alarm, timer, calendar, habit tracker, to-do list</summary>
 </entry>
 <entry>
+<title>NRI Model 832 Digital Computer Recreation · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/205500-nri-model-832-digital-computer-recreation"/>
+<id>hackaday:205500</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Created in 1972, the Model 832 was designed as part of a training program to teach both digital electronics and computer operations.</summary>
+</entry>
+<entry>
+<title>Openthing 2 - RepTrap · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/192032-openthing-2-reptrap"/>
+<id>hackaday:192032</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Openthing 2 RepTrap is a detection device and camera trigger for capturing images of relatively small animals, including lizards, frogs etc.</summary>
+</entry>
+<entry>
+<title>PECS Communication Board · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/180642-pecs-communication-board"/>
+<id>hackaday:180642</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>It&#x27;s a Picture Exchange Communication System (PECS) for my non verbal Son</summary>
+</entry>
+<entry>
+<title>PlasMa Mini-Mainframe Simulator · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/193884-plasma-mini-mainframe-simulator"/>
+<id>hackaday:193884</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A simulator homage to old-school mini/mainframe systems with real lights and switches</summary>
+</entry>
+<entry>
+<title>Polyformer - Ideal Filament Recycler · Hackaday Prize 2022</title>
+<link href="https://hackaday.io/project/185304-polyformer-ideal-filament-recycler"/>
+<id>hackaday:185304</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>The ideal machine for recycling plastic bottles into 3D printer filament. 
+Team Members: Reiten Cheng (Project Founder), Swaleh Owais</summary>
+</entry>
+<entry>
+<title>RCKid · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/205276-rckid"/>
+<id>hackaday:205276</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>The first truly personal device for kids — designed to grow with them from drawing sprites to writing C++</summary>
+</entry>
+<entry>
 <title>Relatively Universal ROM Programmer · Hackaday Prize 2023</title>
 <link href="https://hackaday.io/project/192273-relatively-universal-rom-programmer"/>
 <id>hackaday:192273</id>
@@ -266,11 +513,32 @@
 <summary>EPROM programmer too expensive? This isn&#x27;t!</summary>
 </entry>
 <entry>
-<title>Sesenta: Open source tileable  acoustic camera · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/192750-sesenta-open-source-tileable-acoustic-camera"/>
-<id>hackaday:192750</id>
+<title>RepRaTS 3D Printable E-Scooter · Hackaday Prize 2021</title>
+<link href="https://hackaday.io/project/181326-reprats-3d-printable-e-scooter"/>
+<id>hackaday:181326</id>
 <updated>2026-12-10T00:00:00Z</updated>
-<summary>Modular open-source microphone array for the development of acoustic camera, direction of arrival and beamforming algorithm exploration</summary>
+<summary>An electric scooter that can be made entirely from printed parts and off the shelf components without any power tools!</summary>
+</entry>
+<entry>
+<title>RHYTHM · Retrocomputing Contest</title>
+<link href="https://hackaday.io/project/206597-rhythm"/>
+<id>hackaday:206597</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>Open-source Hi-res Digital Audio Player</summary>
+</entry>
+<entry>
+<title>Roktrack - Pylon Guided Mower · Hackaday Prize 2023</title>
+<link href="https://hackaday.io/project/190977-roktrack-pylon-guided-mower"/>
+<id>hackaday:190977</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A mower not only for your yard, but also for your community.</summary>
+</entry>
+<entry>
+<title>SAO DEMO Controller V2 · Supercon 8 Add-On Contest</title>
+<link href="https://hackaday.io/project/198034-sao-demo-controller-v2"/>
+<id>hackaday:198034</id>
+<updated>2026-12-10T00:00:00Z</updated>
+<summary>A small inline SAO with an RP2040 used to demo SAOs that require smarts, but do not have it built-in.</summary>
 </entry>
 <entry>
 <title>Simple Universal Modem · Hackaday Prize 2022</title>
@@ -294,276 +562,10 @@
 <summary>An affordable Open Source Weather Station for Everyone</summary>
 </entry>
 <entry>
-<title>Tardygrade · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180210-tardygrade"/>
-<id>hackaday:180210</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<summary>3D printed quadruped with a tiny BOM</summary>
-</entry>
-<entry>
 <title>Valkyrie High Temp 3d-Printer · Hackaday Prize 2022</title>
 <link href="https://hackaday.io/project/185208-valkyrie-high-temp-3d-printer"/>
 <id>hackaday:185208</id>
 <updated>2026-12-10T00:00:00Z</updated>
 <summary>A Premium DIY High-Temp 3d Printer</summary>
-</entry>
-<entry>
-<title>Vectron VGA · Retrocomputing Contest</title>
-<link href="https://hackaday.io/project/171984-vectron-vga"/>
-<id>hackaday:171984</id>
-<updated>2026-12-10T00:00:00Z</updated>
-<summary>Vectron VGA generates a 640x480@60Hz 3-bit color VGA signal and is designed to interface with the Vectron 64 6502-CPU based computer.</summary>
-</entry>
-<entry>
-<title>Null-G: a 3D-printed phone stand that cancels gravity · Zero-G Hacks</title>
-<link href="https://devpost.com/software/null-g-a-single-material-fdm-quasi-zero-stiffness-stage"/>
-<id>devpost:null-g-a-single-material-fdm-quasi-zero-stiffness-stage</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A one-piece, PETG-compliant mechanism with a flat force-deflection curve over a 5.1 mm window, so a phone placed on it has no fixed height. The load is tuned with a printed ratchet; no glue or screws. · 🏆 1st Place</summary>
-</entry>
-<entry>
-<title>ESP32 3-Channel Power Logger · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/187504-esp32-3-channel-power-logger"/>
-<id>hackaday:187504</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Power logger based on the INA3221 chip with TFT Display, SD card and battery (charging and monitoring) support</summary>
-</entry>
-<entry>
-<title>EtherCAT servodrive · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181058-ethercat-servodrive"/>
-<id>hackaday:181058</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Free CoE (CAN over EtherCAT) CiA402 servodrive on STM32. For open motor controllers like ODrive, STMBL, or your next thing.</summary>
-</entry>
-<entry>
-<title>Ethersweep · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/187187-ethersweep"/>
-<id>hackaday:187187</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>An Open Source Ethernet controllable stepper motor. Easy interfacing with JSON and UDP from any device on the network in any language.</summary>
-</entry>
-<entry>
-<title>Holo clock · One Hertz Challenge</title>
-<link href="https://hackaday.io/project/3499-holo-clock"/>
-<id>hackaday:3499</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A 3d printed stepper motor clock</summary>
-</entry>
-<entry>
-<title>Minamil: a minimal CNC mill - HaDPrize 2021 · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181173-minamil-a-minimal-cnc-mill-hadprize-2021"/>
-<id>hackaday:181173</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Minamil: a minimal 3-axis CNC mill that works. Build from laser-cut hardboard with a screwdriver (mostly). Mill fine-pitch PCBs.</summary>
-</entry>
-<entry>
-<title>OMOTE  - DIY Universal Remote · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/191752-omote-diy-universal-remote"/>
-<id>hackaday:191752</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Open-Source Infrared Remote Using ESP32 and LVGL</summary>
-</entry>
-<entry>
-<title>REDACTED - The First Fully Open Bipedal Robot · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181799-redacted-the-first-fully-open-bipedal-robot"/>
-<id>hackaday:181799</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>TLDR: REDACTED is the first bipedal robot with an actual fully open-source software AND hardware stack.</summary>
-</entry>
-<entry>
-<title>Turning a broken 2 ton robot into a CNC-machine · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/190511-turning-a-broken-2-ton-robot-into-a-cnc-machine"/>
-<id>hackaday:190511</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Resurrecting a 2 ton cast iron beast from the dead and turning it into a CNC milling machine</summary>
-</entry>
-<entry>
-<title>A little CSK satellite for a bright workstation · Green Powered Challenge</title>
-<link href="https://hackaday.io/project/190199-a-little-csk-satellite-for-a-bright-workstation"/>
-<id>hackaday:190199</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Circuit sculpture: a table-top satellite model that shines and measures light (and is environmentally friendly).</summary>
-</entry>
-<entry>
-<title>Agrofelis Robot · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/192733-agrofelis-robot"/>
-<id>hackaday:192733</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>The Agrofelis Robot is a multipurpose agricultural robot which is energy dense programmable AI-Ready and precision agriculture capable.</summary>
-</entry>
-<entry>
-<title>Assistive Robotic Manipulator and 6-DoF Controller · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181205-assistive-robotic-manipulator-and-6-dof-controller"/>
-<id>hackaday:181205</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A low-cost, 3D printable assistive robotic arm prototype.</summary>
-</entry>
-<entry>
-<title>Backup Battery Pack · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/170192-backup-battery-pack"/>
-<id>hackaday:170192</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A Li-ion battery pack which can be charged from an 18V solar panel and can output 230VAC through an Inverter.</summary>
-</entry>
-<entry>
-<title>Bed leveling sensor · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/185096-bed-leveling-sensor"/>
-<id>hackaday:185096</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Give you amazing first layers</summary>
-</entry>
-<entry>
-<title>Beehive Monitoring and Tracking · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/187089-beehive-monitoring-and-tracking"/>
-<id>hackaday:187089</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Add and monitor sensors in a beehive to follow bees life.</summary>
-</entry>
-<entry>
-<title>Brushless Motor and Driver Business Card Kit · Business Card Contest 2024</title>
-<link href="https://hackaday.io/project/196576-brushless-motor-and-driver-business-card-kit"/>
-<id>hackaday:196576</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Learn how to build your own brushless motor and control it with a Brushless Biz Card!</summary>
-</entry>
-<entry>
-<title>Burning Pictures on a Compact Disc Surface · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/186303-burning-pictures-on-a-compact-disc-surface"/>
-<id>hackaday:186303</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>No LightScribe, no LabelTag. No hardware hacks or gimmicks. A regular CD-RW drive and a regular compact disk.</summary>
-</entry>
-<entry>
-<title>DIY SW , MW , Retro look Radio with ESP32/Si5351 · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/171475-diy-sw-mw-retro-look-radio-with-esp32si5351"/>
-<id>hackaday:171475</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>This radio receiver is capable of receiving all MW and SW bandwidth, and can also operate as an SDR receiver, so with the help of PC and app</summary>
-</entry>
-<entry>
-<title>ESP32 Replacement Alarm Panel for Home Assistant · Home Sweet Home Automation 2024</title>
-<link href="https://hackaday.io/project/195194-esp32-replacement-alarm-panel-for-home-assistant"/>
-<id>hackaday:195194</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Replace your old alarm system panel with a new board with up to 42 zones that will integrate with Home Assistant</summary>
-</entry>
-<entry>
-<title>fastLOGIC! open-source (industrial) logic control · Home Sweet Home Automation 2024</title>
-<link href="https://hackaday.io/project/194762-fastlogic-open-source-industrial-logic-control"/>
-<id>hackaday:194762</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>An affordable Arduino-based board designed for fast (industrial) logic control, ideal for building small-scale automation and control</summary>
-</entry>
-<entry>
-<title>Green BMS · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181453-green-bms"/>
-<id>hackaday:181453</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Open source Bluetooth Smart Battery Management System</summary>
-</entry>
-<entry>
-<title>Jumperless · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/191238-jumperless"/>
-<id>hackaday:191238</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>a jumperless (solderless) breadboard</summary>
-</entry>
-<entry>
-<title>KEEP CLEAR · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/180723-keep-clear"/>
-<id>hackaday:180723</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Bicycle rear warning sign activated by ultra sonic sensor</summary>
-</entry>
-<entry>
-<title>LibreServo · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/182523-libreservo"/>
-<id>hackaday:182523</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>LibreServo is a project with the goal of easily converting any standard size servo into the smartest servo possible.</summary>
-</entry>
-<entry>
-<title>mutantC V4 - Easy to Build, Modular Handheld PC · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181347-mutantc-v4-easy-to-build-modular-handheld-pc"/>
-<id>hackaday:181347</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A small Handheld PC with a physical 56 key keyboard, 4inch Display and Expansion header for add-on boards (Like Arduino Shield).</summary>
-</entry>
-<entry>
-<title>OMNi · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181888-omni"/>
-<id>hackaday:181888</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A modular, semi-autonomous, omnidirectional robot for telepresent applications</summary>
-</entry>
-<entry>
-<title>One Handed Manual Solder Feeder · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/185813-one-handed-manual-solder-feeder"/>
-<id>hackaday:185813</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>A contraption to help feed solder efficiently single handed.</summary>
-</entry>
-<entry>
-<title>Open Concentrating PV Solar Tracker Controller · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/185130-open-concentrating-pv-solar-tracker-controller"/>
-<id>hackaday:185130</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Achieve better than 0.1° sun tracking accuracy with a compass a tilt sensor and a shading beam sun sensor.</summary>
-</entry>
-<entry>
-<title>Raspberry Pi Zero W Smart Glasses · Hackaday Prize 2021</title>
-<link href="https://hackaday.io/project/181167-raspberry-pi-zero-w-smart-glasses"/>
-<id>hackaday:181167</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>It&#x27;s a display in front of your eyes that runs Linux. You can do pretty much anything with it.</summary>
-</entry>
-<entry>
-<title>RPI TinynumberHat9 · One Hertz Challenge</title>
-<link href="https://hackaday.io/project/202651-rpi-tinynumberhat9"/>
-<id>hackaday:202651</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Tiny displays, big numbers, on a tiny Raspberry Pi Zero</summary>
-</entry>
-<entry>
-<title>SDR dock 1.0 · Hackaday Prize 2023</title>
-<link href="https://hackaday.io/project/192534-sdr-dock-10"/>
-<id>hackaday:192534</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Raspberry pi based open source device with SDR and easy to use controls for exploring RF signals and data.</summary>
-</entry>
-<entry>
-<title>Sensitive Arduino Lightning detector with TA7642 · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/181408-sensitive-arduino-lightning-detector-with-ta7642"/>
-<id>hackaday:181408</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>How to make a Sensitive homemade Lightning detector based on cheap AM Receiver IC TA7642 and Arduino Nano</summary>
-</entry>
-<entry>
-<title>Solar harvesting Wi-Fi camera · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/186782-solar-harvesting-wi-fi-camera"/>
-<id>hackaday:186782</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Compact and waterproof camera based on ESP32 usable for short periods of time, powered by solar energy.</summary>
-</entry>
-<entry>
-<title>TEST-O the Test Robot Addon · Supercon 8 Add-On Contest</title>
-<link href="https://hackaday.io/project/198571-test-o-the-test-robot-addon"/>
-<id>hackaday:198571</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Robot buddy addon that can test diodes and continuity.</summary>
-</entry>
-<entry>
-<title>The Airman Rocket · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/185204-the-airman-rocket"/>
-<id>hackaday:185204</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>fin controlled rocket using PID implemented on a teensy 4.1. completely 3d printed airframe, open source educational kit</summary>
-</entry>
-<entry>
-<title>Toshiba T3200SXC fix/upgrade: new PSU, LCD, WiFi · Hackaday Prize 2022</title>
-<link href="https://hackaday.io/project/186447-toshiba-t3200sxc-fixupgrade-new-psu-lcd-wifi"/>
-<id>hackaday:186447</id>
-<updated>2026-12-09T00:00:00Z</updated>
-<summary>Restoration of 31-year old first* portable with color TFT screen. Re-designed PSU, adaptor for new LCD, WiFi with untouched chassis</summary>
 </entry>
 </feed>
